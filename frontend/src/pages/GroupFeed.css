@@ -1,0 +1,444 @@
+:root {
+  --surface: #f5f7fb;
+  --card: #ffffff;
+  --border: rgba(15, 23, 42, 0.08);
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --accent: #2563eb;
+  --accent-soft: rgba(37, 99, 235, 0.12);
+  --shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.group-feed {
+  min-height: 100vh;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.08), transparent 50%),
+    var(--surface);
+  color: var(--text);
+  font-family: 'Inter', 'Noto Sans JP', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.feed-hero {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.75rem 2rem;
+  background: var(--card);
+  border-radius: 32px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.feed-hero__text h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.feed-hero__text .muted {
+  margin-top: 0.4rem;
+  color: var(--text-muted);
+}
+
+.hero-meta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+  color: var(--text-muted);
+}
+
+.hero-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  font-size: 0.9rem;
+}
+
+.group-feed .pill-button {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.85rem 1.4rem;
+  background: var(--card);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.group-feed .hero-actions .icon-button {
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  background: var(--card);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.feed-tabs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.85rem;
+}
+
+.feed-tab {
+  text-align: left;
+  padding: 1rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.feed-tab.is-active {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.feed-tab__label {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.feed-tab__desc {
+  margin: 0.35rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.feed-panel {
+  background: var(--card);
+  border-radius: 28px;
+  border: 1px solid var(--border);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.group-feed .state-card {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 24px;
+  border: 1px dashed rgba(100, 116, 139, 0.5);
+  color: var(--text-muted);
+}
+
+.group-feed .state-card--loading {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.group-feed .state-card--error {
+  border-color: rgba(239, 68, 68, 0.4);
+  color: #dc2626;
+}
+
+.group-feed .state-card__actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.group-feed .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 0.7rem 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.group-feed .btn.ghost {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.group-feed .spinner {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 4px solid rgba(37, 99, 235, 0.2);
+  border-top-color: var(--accent);
+  animation: spin 0.8s linear infinite;
+}
+
+.activity-list,
+.content-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.activity-card,
+.content-card {
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  padding: 1.25rem 1.5rem;
+  background: var(--card);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+  text-align: left;
+}
+
+.content-card {
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.content-card:hover {
+  transform: translateY(-3px);
+}
+
+.activity-card__header,
+.content-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.activity-description,
+.content-info p {
+  margin: 0.4rem 0 0;
+  color: var(--text-muted);
+}
+
+.activity-meta,
+.round-meta {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  padding: 0.6rem 0;
+  color: var(--text);
+}
+
+.content-actions {
+  display: flex;
+  gap: 1rem;
+  color: var(--text-muted);
+}
+
+.round-meta span::after {
+  content: '•';
+  margin: 0 0.4rem;
+  color: var(--text-muted);
+}
+
+.round-meta span:last-child::after {
+  content: '';
+  margin: 0;
+}
+
+.embed-panel {
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  padding: 1rem;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+/* Group Quick Actions */
+.group-quick-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.5rem;
+  background: var(--card);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.group-action-btn {
+  flex: 1;
+  min-width: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.9rem 0.5rem;
+  border: none;
+  background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+  border-radius: 14px;
+  color: #334155;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.group-action-btn i {
+  font-size: 1.35rem;
+  color: #2563eb;
+}
+
+.group-action-btn:hover {
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+  transform: translateY(-2px);
+}
+
+.group-action-btn:active {
+  transform: translateY(0);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Members List Panel */
+.members-list-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.members-count {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--accent-soft);
+  border-radius: 12px;
+  width: fit-content;
+}
+
+.members-count__number {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.members-count__label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.member-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--card);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  width: 100%;
+}
+
+.member-card:hover {
+  background: #f8fafc;
+  border-color: var(--accent);
+  transform: translateX(4px);
+}
+
+.member-card__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e2e8f0, #cbd5e1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.member-card__avatar i {
+  font-size: 1.5rem;
+  color: #64748b;
+}
+
+.member-card__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.member-card__name {
+  font-weight: 600;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.member-card__meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+.member-card__arrow {
+  color: var(--text-muted);
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.badge--owner {
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  color: #92400e;
+}
+
+.badge--admin {
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  color: #1e40af;
+}
+
+@media (max-width: 768px) {
+  .feed-hero {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+
+  .feed-panel {
+    padding: 1.25rem;
+  }
+
+  .group-quick-actions {
+    gap: 0.5rem;
+  }
+
+  .group-action-btn {
+    min-width: 70px;
+    padding: 0.75rem 0.35rem;
+    font-size: 0.75rem;
+  }
+
+  .group-action-btn i {
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "SG Tracker - Strokes Gained Tracker",
+  "short_name": "SG Tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "description": "Strokes Gained（ストロークス・ゲインド）分析でゴルフの弱点を数値化。PGAツアーでも使われるデータ分析手法で、効率的なスコアアップを実現。",
+  "lang": "ja",
+  "categories": [
+    "sports",
+    "fitness",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

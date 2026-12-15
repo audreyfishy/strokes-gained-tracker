@@ -1,0 +1,99 @@
+/* サーバーステータス表示 (コールドスタート検出) */
+
+.server-status-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.server-status-content {
+  background: white;
+  border-radius: 16px;
+  padding: 24px 32px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.server-status-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e5e7eb;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.server-status-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.server-status-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.server-status-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* ダークモード対応 */
+@media (prefers-color-scheme: dark) {
+  .server-status-content {
+    background: #1f2937;
+  }
+  
+  .server-status-title {
+    color: #f9fafb;
+  }
+  
+  .server-status-subtitle {
+    color: #9ca3af;
+  }
+  
+  .server-status-spinner {
+    border-color: #374151;
+    border-top-color: #60a5fa;
+  }
+}

@@ -1,0 +1,710 @@
+/* Training.css - シンプルで楽なトレーニング記録画面 */
+
+.training-shell {
+  display: grid;
+  gap: 0.5rem;
+}
+
+/* ========== Header Section ========== */
+.training-header {
+  background: linear-gradient(135deg, rgba(248, 251, 255, 0.95), rgba(232, 244, 255, 0.9));
+  border: 1px solid rgba(61, 184, 255, 0.28);
+  border-radius: 1rem;
+  padding: 1.2rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.training-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.sync-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0284c7;
+  background: rgba(14, 165, 233, 0.1);
+  border: 1.5px solid rgba(14, 165, 233, 0.35);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.sync-btn:hover:not(:disabled) {
+  background: rgba(14, 165, 233, 0.18);
+  border-color: rgba(14, 165, 233, 0.5);
+  transform: translateY(-1px);
+}
+
+.sync-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.sync-btn i {
+  font-size: 1rem;
+}
+
+.sync-btn i.spinning {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.training-status-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.training-status-banner {
+  border-radius: 0.9rem;
+  padding: 0.85rem 1.1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid transparent;
+}
+
+.training-status-banner.info {
+  background: rgba(14, 165, 233, 0.12);
+  border-color: rgba(14, 165, 233, 0.25);
+  color: #0369a1;
+}
+
+.training-status-banner.warning {
+  background: rgba(251, 191, 36, 0.15);
+  border-color: rgba(251, 191, 36, 0.35);
+  color: #92400e;
+}
+
+.training-status-banner.error {
+  background: rgba(248, 113, 113, 0.15);
+  border-color: rgba(248, 113, 113, 0.35);
+  color: #b91c1c;
+}
+
+.training-header h2 {
+  margin: 0 0 0.3rem;
+  font-size: 1.4rem;
+  color: #0b1f33;
+}
+
+.training-header p {
+  margin: 0;
+  color: rgba(11, 31, 51, 0.7);
+  line-height: 1.4;
+  font-size: 0.9rem;
+}
+
+.training-date-selector {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.date-input {
+  padding: 0.5rem 0.75rem;
+  border: 1.5px solid rgba(14, 165, 233, 0.3);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: #0b1f33;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.date-input:focus {
+  outline: none;
+  border-color: rgba(14, 165, 233, 0.6);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+}
+
+.date-display {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0284c7;
+  white-space: nowrap;
+}
+
+/* ========== Quick Input Section ========== */
+.quick-input-section {
+  background: white;
+  border-radius: 1rem;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid rgba(15, 60, 141, 0.08);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.quick-input-section h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: #0b1f33;
+}
+
+.quick-input-form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.quick-input-group {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 0.75rem 0.5rem;
+  align-items: end;
+}
+
+.quick-input-group> :nth-child(4) {
+  grid-column: 1 / -1;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: stretch;
+}
+
+.form-group label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+  text-align: left;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1.5px solid rgba(100, 116, 139, 0.2);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  background: white !important;
+  color: #0b1f33;
+  caret-color: #0284c7;
+}
+
+.form-group input::placeholder {
+  color: rgba(100, 116, 139, 0.35);
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: rgba(14, 165, 233, 0.5);
+  background: white;
+  caret-color: #0284c7;
+}
+
+/* ========== Suggestions Dropdown ========== */
+.input-with-suggestions {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: stretch;
+}
+
+.input-with-suggestions label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+  text-align: left;
+}
+
+.input-with-suggestions input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1.5px solid rgba(100, 116, 139, 0.2);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  background: white !important;
+  color: #0b1f33;
+  caret-color: #0284c7;
+}
+
+.input-with-suggestions input::placeholder {
+  color: rgba(100, 116, 139, 0.35);
+}
+
+.input-with-suggestions input:focus {
+  outline: none;
+  border-color: rgba(14, 165, 233, 0.5);
+  background: white;
+  caret-color: #0284c7;
+}
+
+.suggestions-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 0.25rem;
+  background: white;
+  border: 1px solid rgba(15, 60, 141, 0.15);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.suggestion-item {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  background: white;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  border-bottom: 1px solid rgba(15, 60, 141, 0.05);
+}
+
+.suggestion-item:last-child {
+  border-bottom: none;
+}
+
+.suggestion-item:hover {
+  background: rgba(14, 165, 233, 0.05);
+}
+
+.suggestion-name {
+  font-weight: 600;
+  color: #0b1f33;
+  margin-bottom: 0.25rem;
+}
+
+.suggestion-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: rgba(11, 31, 51, 0.6);
+}
+
+.suggestion-count {
+  color: #0284c7;
+  font-weight: 600;
+}
+
+/* ========== Add Button ========== */
+/* ========== Clear & Add Button Group ========== */
+.form-actions-row {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* ========== Clear Button ========== */
+.clear-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  color: #dc2626;
+  border: 1.5px solid rgba(220, 38, 38, 0.25);
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  height: fit-content;
+  white-space: nowrap;
+}
+
+.clear-btn:hover {
+  background: rgba(220, 38, 38, 0.05);
+  border-color: rgba(220, 38, 38, 0.5);
+  transform: translateY(-1px);
+}
+
+.clear-btn:active {
+  transform: translateY(0);
+}
+
+/* ========== Add Button ========== */
+.add-btn {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  color: white;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  height: fit-content;
+}
+
+.add-btn:hover {
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.add-btn:active {
+  transform: translateY(0);
+}
+
+.add-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ========== Success Flash ========== */
+@keyframes success-flash {
+  0% {
+    border-color: rgba(15, 60, 141, 0.08);
+  }
+
+  30% {
+    border-color: #22c55e;
+    box-shadow: 0 0 12px rgba(34, 197, 94, 0.3);
+  }
+
+  100% {
+    border-color: rgba(15, 60, 141, 0.08);
+    box-shadow: none;
+  }
+}
+
+.quick-input-form.success-flash {
+  animation: success-flash 0.6s ease-out;
+}
+
+/* ========== Today's Exercises ========== */
+.todays-exercises {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.todays-exercises h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  color: #0b1f33;
+}
+
+/* ========== Exercise Timeline ========== */
+.exercise-timeline {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.exercise-item {
+  background: white;
+  border: 1px solid rgba(15, 60, 141, 0.08);
+  border-radius: 6px;
+  padding: 0.3rem 0.5rem;
+  padding-right: 1.6rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15rem 0.4rem;
+  position: relative;
+}
+
+.exercise-item:hover {
+  border-color: rgba(14, 165, 233, 0.3);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: rgba(14, 165, 233, 0.02);
+}
+
+.exercise-item.editing {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.08);
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+}
+
+.exercise-interval {
+  font-size: 0.6rem;
+  color: rgba(11, 31, 51, 0.4);
+  text-align: center;
+  padding: 0.1rem 0;
+}
+
+.exercise-name {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #0b1f33;
+  flex: 1 1 100%;
+}
+
+.exercise-details {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.exercise-reps,
+.exercise-weight {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #0b1f33;
+  padding: 0.05rem 0.3rem;
+  background: rgba(14, 165, 233, 0.1);
+  border-radius: 3px;
+  white-space: nowrap;
+}
+
+.exercise-weight {
+  background: rgba(139, 92, 246, 0.1);
+  color: #7c3aed;
+}
+
+.exercise-time {
+  font-size: 0.6rem;
+  color: rgba(11, 31, 51, 0.5);
+}
+
+.exercise-notes {
+  font-size: 0.6rem;
+  color: rgba(11, 31, 51, 0.7);
+  font-style: italic;
+}
+
+.delete-btn {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  color: #dc2626;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: absolute;
+  top: 0.3rem;
+  right: 0.3rem;
+}
+
+.delete-btn:hover {
+  background: rgba(239, 68, 68, 0.2);
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+/* ========== Empty State ========== */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: rgba(11, 31, 51, 0.6);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  background: rgba(248, 251, 255, 0.5);
+  border: 2px dashed rgba(61, 184, 255, 0.3);
+  border-radius: 1.3rem;
+}
+
+.empty-state p {
+  margin: 0.5rem 0;
+}
+
+/* ========== Reading Modal ========== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.reading-modal {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.8rem;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.reading-modal h3 {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  color: #0b1f33;
+}
+
+.reading-modal-desc {
+  margin: 0 0 1rem;
+  color: rgba(11, 31, 51, 0.7);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.reading-modal-example {
+  margin: 0 0 1.5rem;
+  padding: 0.75rem 1rem;
+  background: rgba(14, 165, 233, 0.05);
+  border-left: 3px solid rgba(14, 165, 233, 0.4);
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: rgba(11, 31, 51, 0.8);
+}
+
+.reading-modal-example code {
+  background: rgba(14, 165, 233, 0.1);
+  padding: 0.15rem 0.4rem;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.reading-modal-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}
+
+.reading-modal .form-group {
+  margin-bottom: 0;
+}
+
+.reading-modal .primary-btn,
+.reading-modal .ghost-btn {
+  padding: 0.6rem 1.5rem;
+  font-size: 0.9rem;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  .training-shell {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .training-header {
+    padding: 1rem;
+    gap: 0.75rem;
+  }
+
+  .training-header-actions {
+    flex-shrink: 0;
+    min-width: 0;
+  }
+
+  .sync-btn {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  .training-date-selector {
+    gap: 0.3rem;
+  }
+
+  .date-input {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.9rem;
+  }
+
+  .date-display {
+    font-size: 0.85rem;
+  }
+
+  .training-date {
+    font-size: 0.95rem;
+  }
+
+  .quick-input-section {
+    padding: 0.75rem 1rem;
+  }
+
+  .quick-input-group {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .quick-input-group> :nth-child(1) {
+    grid-column: span 2;
+  }
+
+  .quick-input-group> :nth-child(4) {
+    grid-column: span 2;
+  }
+
+  .form-actions-row {
+    grid-column: span 2;
+    width: 100%;
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .add-btn {
+    flex: 2;
+  }
+
+  .clear-btn {
+    flex: 1;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .exercise-item {
+    padding: 0.4rem 0.5rem;
+    gap: 0.3rem;
+  }
+
+  .exercise-name {
+    font-size: 0.75rem;
+  }
+
+  .exercise-interval {
+    font-size: 0.55rem;
+  }
+
+  .exercise-content {
+    flex-wrap: wrap;
+    padding: 0.5rem 0.6rem;
+    gap: 0.4rem;
+  }
+
+  .exercise-name {
+    min-width: auto;
+    font-size: 0.85rem;
+  }
+
+  .suggestions-dropdown {
+    max-height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .exercise-item {
+    padding: 0.35rem 0.5rem;
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "default": [
+    {"rank": 1, "player": "Scottie Scheffler", "sg_off_tee": 1.10, "sg_approach": 1.20, "sg_around_green": 0.35, "sg_putting": 0.10, "sg_total": 2.75},
+    {"rank": 2, "player": "Rory McIlroy", "sg_off_tee": 0.95, "sg_approach": 0.55, "sg_around_green": 0.20, "sg_putting": 0.15, "sg_total": 1.85},
+    {"rank": 3, "player": "Xander Schauffele", "sg_off_tee": 0.60, "sg_approach": 0.80, "sg_around_green": 0.25, "sg_putting": 0.35, "sg_total": 2.00},
+    {"rank": 4, "player": "Viktor Hovland", "sg_off_tee": 0.70, "sg_approach": 0.65, "sg_around_green": 0.10, "sg_putting": 0.20, "sg_total": 1.65},
+    {"rank": 5, "player": "Collin Morikawa", "sg_off_tee": 0.35, "sg_approach": 1.05, "sg_around_green": 0.15, "sg_putting": 0.05, "sg_total": 1.60},
+    {"rank": 6, "player": "Jon Rahm", "sg_off_tee": 0.80, "sg_approach": 0.45, "sg_around_green": 0.10, "sg_putting": 0.20, "sg_total": 1.55},
+    {"rank": 7, "player": "Patrick Cantlay", "sg_off_tee": 0.60, "sg_approach": 0.40, "sg_around_green": 0.20, "sg_putting": 0.25, "sg_total": 1.45},
+    {"rank": 8, "player": "Tommy Fleetwood", "sg_off_tee": 0.30, "sg_approach": 0.55, "sg_around_green": 0.40, "sg_putting": 0.10, "sg_total": 1.35},
+    {"rank": 9, "player": "Max Homa", "sg_off_tee": 0.45, "sg_approach": 0.50, "sg_around_green": 0.10, "sg_putting": 0.25, "sg_total": 1.30},
+    {"rank": 10, "player": "Hideki Matsuyama", "sg_off_tee": 0.20, "sg_approach": 0.90, "sg_around_green": 0.25, "sg_putting": -0.05, "sg_total": 1.30}
+  ]
+}
+
+

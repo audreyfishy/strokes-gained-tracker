@@ -1,0 +1,18 @@
+# Ignore credentials and local secrets
+firebase-credentials.json
+.env
+../SGデータ/
+
+# Trash folder for temporary/unused files
+_trash/
+
+# Output and log files
+output*.txt
+reimport_output.txt
+*.log
+*.csv
+
+# Backup JSON files
+data/courses.json.backup_*
+data/courses.json.backup_jga_*
+data/sg_reference_data.json.backup

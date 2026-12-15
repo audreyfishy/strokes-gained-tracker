@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="google-site-verification" content="w9YeNxLZn_S0_IoKNGfjNzr9DHaNWgsFGcxRW_Cp6es" />
+
+  <!-- Default Title (will be overwritten by Helmet) -->
+  <title>SG Tracker | 競技ゴルファーのためのSG分析ウェブアプリ</title>
+
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="SG Tracker" />
+  <meta name="description" content="SG Tracker（SGトラッカー／ストロークスゲインドトラッカー）は競技ゴルファーのためのStrokes Gained分析ウェブアプリ。PGAツアーでも使われるデータ分析手法で、ゴルフの弱点を数値化し効率的なスコアアップを実現。" />
+  <meta name="keywords" content="SG Tracker, SGトラッカー, Strokes Gained, ストロークスゲインド, ストロークスゲインドトラッカー, ゴルフ, 競技ゴルフ, SG分析, ゴルフアプリ, SG Tracker golf, スコア分析, ゴルフ上達" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sg-tracker-prod.web.app/" />
+  <meta property="og:title" content="SG Tracker | 競技ゴルファーのためのSG分析ウェブアプリ" />
+  <meta property="og:description"
+    content="SG Tracker（SGトラッカー／ストロークスゲインドトラッカー）は競技ゴルファーのためのStrokes Gained分析ウェブアプリ。ゴルフの弱点を数値化し効率的なスコアアップを実現。" />
+  <meta property="og:image" content="https://sg-tracker-prod.web.app/SGTan.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://sg-tracker-prod.web.app/" />
+  <meta name="twitter:title" content="SG Tracker | 競技ゴルファーのためのSG分析ウェブアプリ" />
+  <meta name="twitter:description"
+    content="SG Tracker（SGトラッカー／ストロークスゲインドトラッカー）は競技ゴルファーのためのStrokes Gained分析ウェブアプリ。ゴルフの弱点を数値化し効率的なスコアアップを実現。" />
+  <meta name="twitter:image" content="https://sg-tracker-prod.web.app/SGTan.png" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "SG Tracker",
+    "alternateName": ["Strokes Gained Tracker", "SGトラッカー", "ストロークスゲインドトラッカー"],
+    "description": "SG Tracker（SGトラッカー／ストロークスゲインドトラッカー）は競技ゴルファーのためのStrokes Gained分析ウェブアプリ。PGAツアーでも使われるデータ分析手法で、ゴルフの弱点を数値化し効率的なスコアアップを実現。",
+    "url": "https://sg-tracker-prod.web.app/",
+    "logo": "https://sg-tracker-prod.web.app/SGTan.png",
+    "image": "https://sg-tracker-prod.web.app/SGTan.png",
+    "applicationCategory": "SportsApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "JPY"
+    },
+    "featureList": [
+      "Strokes Gained分析（5カテゴリ）",
+      "散布図分析",
+      "距離別SG分析",
+      "ラウンド記録",
+      "トレンド分析",
+      "練習記録",
+      "グループ機能"
+    ],
+    "author": {
+      "@type": "Organization",
+      "name": "Strokes Gained Tracker",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://sg-tracker-prod.web.app/SGTan.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  }
+  </script>
+
+  <!-- Organization Schema for Logo -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SG Tracker",
+    "url": "https://sg-tracker-prod.web.app/",
+    "logo": "https://sg-tracker-prod.web.app/SGTan.png",
+    "sameAs": [
+      "https://sg-tracker-prod.web.app/"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Customer Service",
+      "availableLanguage": "Japanese"
+    }
+  }
+  </script>
+
+  <link rel="manifest" href="/manifest.json" />
+  <!-- Legacy support -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <!-- Google & Android high-res icon -->
+  <link rel="icon" type="image/png" sizes="192x192" href="/logo-192.png">
+  <!-- iOS Icon -->
+  <link rel="apple-touch-icon" href="/logo-192.png" />
+
+  <!-- Preconnect to important origins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+
+  <!-- Google Analytics - Deferred Loading -->
+  <script>
+    // Load Google Analytics after page is interactive
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BLM9FFDN37';
+        document.head.appendChild(script);
+
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-BLM9FFDN37');
+      }, 2000); // Wait 2 seconds after page load
+    });
+  </script>
+</body>
+
+</html>

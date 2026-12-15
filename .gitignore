@@ -1,0 +1,100 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+/dist
+
+# Vite / build
+.vite/
+dist/
+build/
+
+# caches
+.cache/
+
+# OS
+.DS_Store
+
+# binary artifacts
+*.so
+*.dll
+*.dylib
+
+# database
+*.sqlite3
+*.db
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Test outputs
+test-results/
+playwright-report/
+playwright/.cache/
+/tmp/
+*.tmp
+*.log
+
+# Temporary test files
+/frontend/tests/playwright/*.tmp
+/frontend/tests/playwright/*.log
+
+# Script output files
+output*.txt
+reimport_output.txt
+*.output
+/backend/output*.txt
+
+# One-off scripts (not part of main codebase)
+recalculate_all_sg.py
+recalculate_all_imports.py
+reimport_all_users.py
+reimport_fast.py
+/backend/recalculate_all_imports.py
+/backend/reimport_all_users.py
+/backend/reimport_fast.py
+
+# Data migration/debug scripts (one-off)
+/backend/check_mihon.py
+/backend/check_rounds.py
+/backend/copy_to_mihon.py
+/backend/fix_visibility.py
+/backend/import_excel_correct.py
+/backend/import_sample_data.py
+
+# Test spec files (one-off debugging)
+/frontend/tests/playwright/check_import.spec.ts
+/frontend/tests/playwright/debug_stats.spec.ts
+/frontend/tests/playwright/round-detail.spec.ts
+
+# Trash folder for temporary/unused files
+_trash/
+*/_trash/
+
+# Auto-generated documentation
+.qoder/
+
+# Firebase hosting cache and generated artifacts
+frontend/.firebase/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+
+# Production data (never commit)
+firestore_backup/
+output_csv/
+output_excel/
+*.xlsx
+*.csv

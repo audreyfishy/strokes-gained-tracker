@@ -1,0 +1,55 @@
+/**
+ * ExampleButton Component Styles - CSS Modules Example
+ * 
+ * このファイルはCSS Modulesの使用例です
+ * クラス名は自動的にユニーク化され、グローバルスコープを汚染しません
+ */
+
+.button {
+  /* この .button クラスは、このコンポーネント専用です */
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+
+  /* 共通スタイルの .c-btn より優先されます (@layer components) */
+}
+
+.primary {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: white;
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(59, 130, 246, 0.3);
+}
+
+.secondary {
+  background: white;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+.secondary:hover {
+  border-color: #64748b;
+  background: #f8fafc;
+}
+
+.large {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+.small {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}

@@ -1,0 +1,2531 @@
+/* RoundDetail.css - Shots.cssの雰囲気を参考にしたラウンド詳細画面スタイル */
+
+/* 全ての要素にbox-sizing: border-boxを適用 */
+.round-detail *,
+.round-detail *::before,
+.round-detail *::after,
+.tracker-optimized *,
+.tracker-optimized *::before,
+.tracker-optimized *::after {
+  box-sizing: border-box;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* mainタグのデフォルトスタイルを上書き */
+main:has(.round-detail) {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.round-detail {
+  min-height: 100vh;
+  background: #ffffff;
+  padding-bottom: 1rem;
+  overflow-x: visible;
+  max-width: 100vw;
+  width: 100%;
+}
+
+.tracker-optimized {
+  overflow-x: visible;
+  max-width: 1200px;
+  width: 100%;
+  background: #ffffff !important;
+  /* Override default gray */
+}
+
+/* ========== Header ========== */
+.tracker-optimized .tracker-header {
+  background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+  color: white;
+  padding: 0.35rem 0.75rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 0;
+  gap: 0.5rem;
+  max-width: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.tracker-optimized .header-badge {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+/* 互換: 既存クラスが他所で使われていても崩さない */
+.tracker-optimized .header-title {
+  flex-shrink: 0;
+}
+
+.header-title h1 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.header-title p {
+  font-size: 0.7rem;
+  margin: 0.15rem 0 0;
+  opacity: 0.9;
+}
+
+/* RoundDetail専用ステータスバッジ（他CSSと競合防止） */
+.status-badge-rd {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 10px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.status-badge-rd.draft {
+  background: white !important;
+  color: #64748b !important;
+  border: 1.5px solid rgba(100, 116, 139, 0.25) !important;
+}
+
+.status-badge-rd.completed {
+  background: #22c55e !important;
+  color: white !important;
+  border: none !important;
+}
+
+.tracker-optimized .header-actions {
+  flex: 1;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between;
+  gap: 0.5rem;
+  align-items: center;
+  min-width: 0;
+  margin-left: 0;
+  width: 100%;
+}
+
+.tracker-optimized .btn-action {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 0.35rem 0.6rem;
+  /* Increased horizontal padding for text */
+  border-radius: 8px;
+  font-size: clamp(0.65rem, 2vw, 0.75rem);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 0;
+  flex: 1;
+  justify-content: center;
+  height: 32px;
+}
+
+.tracker-optimized .btn-action i {
+  font-size: 0.9rem;
+  flex: 0 0 auto;
+}
+
+.tracker-optimized .btn-action span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tracker-optimized .btn-action:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.btn-back {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-back:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ========== Hole Carousel ========== */
+.hole-carousel {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+  /* Centering like main-content */
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+.hole-carousel::-webkit-scrollbar {
+  height: 4px;
+}
+
+.hole-carousel::-webkit-scrollbar-thumb {
+  background: rgba(14, 165, 233, 0.3);
+  border-radius: 2px;
+}
+
+.hole-btn {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid rgba(100, 116, 139, 0.2);
+  background: white;
+  color: #64748b;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  scroll-snap-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.hole-btn.active {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  color: white;
+  border-color: #0284c7;
+  transform: scale(1.15);
+  box-shadow: 0 3px 10px rgba(14, 165, 233, 0.35);
+}
+
+.hole-btn.complete {
+  background: rgba(16, 185, 129, 0.1);
+  border-color: rgba(16, 185, 129, 0.3);
+  color: #10b981;
+}
+
+/* ========== Main Content ========== */
+.main-content {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  overflow-x: visible;
+  max-width: 100%;
+  width: 100%;
+  /* Centering on all screen sizes */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ========== Round Summary Panel ========== */
+.round-summary-panel {
+  background: linear-gradient(135deg, rgba(248, 251, 255, 0.95), rgba(232, 244, 255, 0.9));
+  border: 1px solid rgba(61, 184, 255, 0.28);
+  border-radius: 12px;
+  padding: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 0.75rem;
+  overflow-x: visible;
+  max-width: 100%;
+  width: 100%;
+
+  /* パネル内コンテンツを中央寄せ（中で横スクロールする場合も見た目を中央に） */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.summary-table {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+  width: 100%;
+  padding-right: 0;
+
+  /* 視覚的な中央寄せ（scrollable のため margin:auto を明示） */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.table-row {
+  display: flex;
+  align-items: center;
+  min-height: 24px;
+  max-width: 100%;
+  flex-wrap: nowrap;
+}
+
+.row-label {
+  width: 40px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #0284c7;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: right;
+  padding-right: 0.3rem;
+  flex-shrink: 0;
+}
+
+.table-cell {
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 0 0.8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.table-cell.par-value {
+  background: rgba(14, 165, 233, 0.1);
+  color: #0284c7;
+  font-weight: 700;
+}
+
+/* Hole numbers in summary table - サイズ調整とクリーン化 */
+.table-cell.hole-number {
+  width: 26px !important;
+  height: 26px !important;
+  font-size: 0.65rem !important;
+  background: transparent;
+  color: #0ea5e9;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  /* クリッピング防止と中央配置 */
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  padding: 0 !important;
+  margin: 0 0.8px !important;
+}
+
+.table-cell.hole-number:hover {
+  background: rgba(14, 165, 233, 0.08);
+}
+
+.table-cell.hole-number.complete {
+  color: #10b981;
+  background: rgba(16, 185, 129, 0.08);
+  /* Minimal green tint */
+}
+
+.table-cell.hole-number.active {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  color: white;
+  transform: scale(1.15);
+  box-shadow: 0 4px 10px rgba(14, 165, 233, 0.35);
+  border-radius: 6px;
+  z-index: 2;
+  /* 浮き上がり強調 */
+}
+
+.table-cell.to-par-value {
+  font-weight: 800;
+  background: white;
+  border: 1px solid rgba(100, 116, 139, 0.1);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.table-cell.to-par-value.over {
+  background: white;
+  color: #0f172a;
+  border-color: rgba(30, 58, 138, 0.6);
+}
+
+.table-cell.to-par-value.under {
+  background: white;
+  color: #10b981;
+  border-color: rgba(220, 38, 38, 0.6);
+}
+
+.table-cell.to-par-value.even {
+  background: white;
+  color: #0284c7;
+  border-color: rgba(14, 165, 233, 0.6);
+}
+
+.table-cell.to-par-value.not-played {
+  background: white;
+  color: #64748b;
+  border-color: rgba(100, 116, 139, 0.2);
+}
+
+.table-cell.to-par-value.active {
+  transform: scale(1.1);
+  box-shadow: 0 2px 8px rgba(14, 165, 233, 0.3);
+}
+
+.table-cell.red-text {
+  color: #dc2626 !important;
+}
+
+.row-total {
+  width: 30px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.66rem;
+  font-weight: 700;
+  background: rgba(14, 165, 233, 0.1);
+  border-radius: 4px;
+  margin-left: 3px;
+  color: #0284c7;
+  border: 1px solid rgba(14, 165, 233, 0.2);
+  flex-shrink: 0;
+}
+
+.row-total-spacer {
+  width: 30px;
+  height: 26px;
+  margin-left: 3px;
+  flex-shrink: 0;
+}
+
+/* ========== Hole Detail Panel ========== */
+.hole-detail-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  max-width: 100%;
+  width: 100%;
+
+  /* パネル内で中央に揃える */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hole-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.hole-detail-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.hole-num {
+  font-size: 1.8rem;
+  color: #0ea5e9;
+}
+
+.hole-par {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.hole-stats {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.stat-chip {
+  background: rgba(14, 165, 233, 0.1);
+  color: #0284c7;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.stat-chip.fairway-hit {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.stat-chip.fairway-miss {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+.stat-chip.gir {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.stat-chip.no-gir {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+/* ========== Shot History Detail ========== */
+.shot-history-detail {
+  margin-top: 1rem;
+}
+
+.shot-history-detail h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 0.75rem 0;
+}
+
+.shot-item-detail {
+  display: grid;
+  grid-template-columns: 32px 1fr 80px;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.75rem;
+  background: rgba(241, 245, 249, 0.6);
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+}
+
+.shot-number-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: #64748b;
+  color: white;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.7rem;
+  flex-shrink: 0;
+}
+
+.shot-number-simple {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #64748b;
+  text-align: center;
+}
+
+.shot-info {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.shot-text-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  flex: 1;
+}
+
+.shot-club {
+  font-weight: 700;
+  color: #0f172a;
+  font-size: 0.85rem;
+}
+
+.shot-details {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+.shot-distance,
+.shot-lie {
+  font-weight: 500;
+}
+
+.shot-penalty {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+/* レイアップ結果表示 (インライン化) */
+.layup-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.7rem;
+  background: rgba(14, 165, 233, 0.08);
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  color: #0284c7;
+  border: 1px solid rgba(14, 165, 233, 0.15);
+}
+
+.layup-badge-label {
+  color: #64748b;
+  font-weight: 400;
+}
+
+.layup-badge-value {
+  font-weight: 700;
+}
+
+/* to the pin 散布図表示 */
+.pin-shot-result {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.pin-shot-diagram {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pin-diagram {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  width: 120px;
+  height: 120px;
+}
+
+.shot-sg {
+  font-weight: 600;
+  text-align: right;
+  font-size: 0.8rem;
+}
+
+.shot-sg.positive {
+  color: #10b981;
+}
+
+.shot-sg.negative {
+  color: #ef4444;
+}
+
+.shot-sg.neutral {
+  color: #64748b;
+}
+
+/* ========== Hole Statistics ========== */
+.hole-statistics {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(100, 116, 139, 0.1);
+}
+
+.hole-statistics h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 0.75rem 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background: rgba(14, 165, 233, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(14, 165, 233, 0.1);
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* ========== Loading & Error States ========== */
+.loading-container,
+.error-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-size: 1.125rem;
+  color: #64748b;
+}
+
+/* ========== Responsive - Tablet and larger ========== */
+@media (min-width: 768px) {
+  .main-content {
+    max-width: 600px;
+    /* モバイルUIに適した幅に制限 */
+    margin: 0 auto;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem;
+    /* Explicit gap between sections */
+  }
+
+  /* Force all direct children to be full width to prevent side-by-side */
+  .main-content>* {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 auto !important;
+  }
+
+
+  .hole-detail-panel {
+    margin-top: 0;
+
+    /* Summary Table: 375px想定で横スクロールなしに収める */
+    .summary-table {
+      padding-right: 0.35rem;
+    }
+
+    .row-label {
+      width: 32px;
+      font-size: 0.6rem;
+      padding-right: 0.2rem;
+    }
+
+    .table-cell {
+      width: 24px;
+      height: 24px;
+      font-size: 0.62rem;
+      margin: 0 0.6px;
+    }
+
+    .row-total {
+      width: 30px;
+      height: 24px;
+      font-size: 0.66rem;
+      margin-left: 3px;
+    }
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .hole-carousel {
+    flex-wrap: nowrap;
+    /* Revert wrapping */
+    justify-content: center;
+    /* Center buttons */
+    overflow-x: auto;
+    padding: 1rem;
+    gap: 0.5rem;
+  }
+}
+
+/* ========== Mobile ========== */
+@media (max-width: 767px) {
+  .main-content {
+    flex-direction: column;
+    /* Mobile: no max-width, full width, no margin auto (no white box) */
+    max-width: 100%;
+    margin: 0;
+    padding: 0.5rem;
+  }
+
+  .shot-item-detail {
+    grid-template-columns: 28px 1fr 70px;
+    gap: 0.5rem;
+    padding: 0.6rem;
+    font-size: 0.75rem;
+  }
+
+  .shot-number-badge {
+    width: 24px;
+    height: 24px;
+    font-size: 0.65rem;
+  }
+
+  .stat-item {
+    padding: 0.4rem 0.6rem;
+  }
+
+  .stat-label {
+    font-size: 0.7rem;
+  }
+
+  .stat-value {
+    font-size: 0.8rem;
+  }
+}
+
+/* Hide scrollbar for better mobile experience */
+.shot-history-detail::-webkit-scrollbar {
+  width: 4px;
+}
+
+.shot-history-detail::-webkit-scrollbar-thumb {
+  background: rgba(14, 165, 233, 0.2);
+  border-radius: 2px;
+}
+
+
+/* ========== Scorecard Summary ========== */
+.scorecard-summary {
+  background: white;
+  padding: 0.75rem;
+  margin: 0;
+  border-bottom: 1px solid #e2e8f0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
+
+.scorecard-table {
+  min-width: 100%;
+  font-size: 0.7rem;
+}
+
+.scorecard-section {
+  margin-bottom: 0.75rem;
+}
+
+.scorecard-section:last-of-type {
+  margin-bottom: 0.5rem;
+}
+
+.scorecard-row {
+  display: grid;
+  grid-template-columns: 45px repeat(9, 1fr) 50px;
+  gap: 2px;
+  margin-bottom: 2px;
+}
+
+.scorecard-row.header-row {
+  font-weight: 700;
+  background: #f1f5f9;
+}
+
+.scorecard-row.score-row {
+  background: #dbeafe;
+}
+
+.cell {
+  padding: 0.35rem 0.2rem;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  font-size: 0.75rem;
+}
+
+.cell.label-cell {
+  background: #f8fafc;
+  font-weight: 600;
+  color: #475569;
+  justify-content: flex-start;
+  padding-left: 0.4rem;
+  font-size: 0.7rem;
+}
+
+.cell.total-cell {
+  background: #f1f5f9;
+  font-weight: 700;
+  color: #1e293b;
+  border: 2px solid #cbd5e1;
+}
+
+.cell.score-filled {
+  background: #3b82f6;
+  color: white;
+  font-weight: 700;
+}
+
+.scorecard-totals {
+  display: flex;
+  justify-content: space-around;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.total-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.total-label {
+  font-size: 0.65rem;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.total-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+/* Responsive adjustments for very small screens */
+@media (max-width: 360px) {
+  .scorecard-row {
+    grid-template-columns: 40px repeat(9, 1fr) 45px;
+  }
+
+  .cell {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.15rem;
+  }
+
+  .cell.label-cell {
+    font-size: 0.65rem;
+  }
+}
+
+/* ========================================
+   Scorecard Summary - Vertical Layout (Holes as Rows)
+   ======================================== */
+
+.scorecard-summary-vertical {
+  margin: 1rem 0;
+  padding: 0;
+  /* White frame */
+  overflow-x: visible;
+  max-width: 100%;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  /* Ensure rounded corners clip content */
+}
+
+.scorecard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  overflow-x: visible;
+  max-width: 100%;
+  width: 100%;
+}
+
+/* Scorecard Title Bar */
+.scorecard-title-bar {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  border-radius: 12px 12px 0 0;
+}
+
+.scorecard-title-bar .course-name {
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  word-break: break-all;
+  width: 100%;
+}
+
+.scorecard-loop-info {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.75rem;
+  font-weight: 500;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.scorecard-title-bar .play-date {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.7rem;
+  font-weight: 400;
+}
+
+/* Combined Scorecard Section */
+.scorecard-combined {
+  border-radius: 0;
+}
+
+/* Section Container */
+.scorecard-section {
+  background: white;
+  border-radius: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow-x: visible;
+  overflow-y: hidden;
+  max-width: 100%;
+  width: 100%;
+}
+
+.scorecard-section:first-child {
+  border-radius: 12px 12px 0 0;
+}
+
+.sg-categories-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 4px 10px;
+  border-top: 1px solid #f1f5f9;
+  border-radius: 0 0 12px 12px;
+  flex-wrap: nowrap;
+  gap: 4px;
+  width: 100%;
+}
+
+.sg-category-label {
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+
+.sg-category-item {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.sg-summary-label {
+  color: #64748b;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin: 0;
+}
+
+.sg-summary-value {
+  color: #1e293b;
+  font-weight: 500;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.sg-summary-value.positive {
+  color: #10b981;
+}
+
+.sg-summary-value.negative {
+  color: #ef4444;
+}
+
+.section-header {
+  background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+  padding: 8px 20px;
+}
+
+.section-header h3 {
+  margin: 0;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Table Wrapper */
+.scorecard-table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0;
+  max-width: 100%;
+  width: 100%;
+}
+
+/* Table Styles */
+.scorecard-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  min-width: 320px;
+  table-layout: fixed;
+}
+
+.scorecard-table thead {
+  background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+}
+
+.scorecard-table thead tr th {
+  padding: 6px 4px;
+  text-align: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.65rem;
+  white-space: nowrap;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.scorecard-table thead tr th:last-child {
+  border-right: none;
+}
+
+/* Column Widths */
+.col-hole {
+  width: 50px;
+  min-width: 50px;
+}
+
+.col-par {
+  width: 40px;
+  min-width: 40px;
+}
+
+.col-yard {
+  width: 60px;
+  min-width: 60px;
+}
+
+.col-score {
+  width: 45px;
+  min-width: 45px;
+}
+
+.col-putt {
+  width: 50px;
+  min-width: 50px;
+}
+
+.col-fw {
+  width: 45px;
+  min-width: 45px;
+}
+
+.col-gir {
+  width: 45px;
+  min-width: 45px;
+}
+
+.col-sg {
+  width: 60px;
+  min-width: 60px;
+}
+
+.col-penalty {
+  width: 50px;
+  min-width: 50px;
+}
+
+.col-bunker {
+  width: 60px;
+  min-width: 60px;
+}
+
+/* Compact Table for Combined Scorecard */
+.scorecard-compact thead tr th {
+  padding: 3px 1px;
+  font-size: 0.65rem;
+}
+
+.scorecard-compact tbody td {
+  padding: 2px 1px;
+  font-size: 0.65rem;
+  line-height: 1.2;
+}
+
+/* ヘッダーの「打」列（col-score + col-symbol の結合） */
+.scorecard-compact .col-score-header {
+  text-align: center;
+  width: 18%;
+}
+
+/* Hole列を小さく (最大2桁) */
+.scorecard-compact .col-hole-sm {
+  width: 10%;
+  min-width: 18px;
+  font-weight: 600;
+}
+
+/* 記号列 */
+.scorecard-compact .col-symbol {
+  width: 8%;
+  min-width: 16px;
+}
+
+.scorecard-compact .col-par,
+.scorecard-compact .col-score,
+.scorecard-compact .col-putt {
+  width: 10%;
+  min-width: 20px;
+}
+
+.scorecard-compact .col-yard {
+  width: 12%;
+  min-width: 28px;
+}
+
+.scorecard-compact .col-fw,
+.scorecard-compact .col-gir {
+  width: 10%;
+  min-width: 20px;
+}
+
+.scorecard-compact .col-sg {
+  width: 12%;
+  min-width: 32px;
+}
+
+/* スコア色 (TO PAR表と同じ) */
+.scorecard-compact .score-eagle {
+  color: #dc2626 !important;
+  font-weight: 700;
+}
+
+.scorecard-compact .score-birdie {
+  color: #dc2626 !important;
+  font-weight: 700;
+}
+
+.scorecard-compact .score-bogey {
+  color: #3b82f6 !important;
+  font-weight: 600;
+}
+
+.scorecard-compact .score-double {
+  color: #1d4ed8 !important;
+  font-weight: 700;
+}
+
+/* Subtotal Row (OUT/IN) */
+.row-subtotal {
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+  font-weight: 600;
+  border-top: 1px solid #cbd5e1;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.row-subtotal td {
+  color: #334155;
+  padding: 2px 1px;
+  font-size: 0.75rem;
+}
+
+.row-subtotal .subtotal-label {
+  background: #0ea5e9;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 0;
+  border-radius: 2px;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.row-subtotal .subtotal-score,
+.row-subtotal .subtotal-sg {
+  font-weight: 700;
+}
+
+/* Total Row (18H合計) - 競合回避のため専用クラス名 */
+.scorecard-total-row {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%) !important;
+  font-weight: 700;
+  border-top: 2px solid #0ea5e9;
+}
+
+.scorecard-total-row td {
+  color: white !important;
+  padding: 3px 1px;
+  font-size: 0.75rem;
+}
+
+.scorecard-total-row .total-label {
+  background: #0ea5e9;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 0;
+  border-radius: 2px;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.scorecard-total-row .total-score {
+  font-weight: 700;
+}
+
+.scorecard-total-row .total-sg {
+  font-weight: 700;
+}
+
+/* Body Rows */
+.scorecard-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s;
+}
+
+.scorecard-table tbody tr:hover {
+  background-color: #f0f9ff;
+}
+
+.scorecard-table tbody td {
+  padding: 6px 4px;
+  text-align: center;
+  color: #374151;
+  font-size: 0.8rem;
+}
+
+/* Row States */
+.row-complete {
+  background-color: rgba(240, 249, 255, 0.3);
+}
+
+.row-incomplete {
+  background-color: #fafafa;
+  color: #9ca3af;
+}
+
+/* 18H Total Row */
+.row-total-18h {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  border-top: 3px solid #6d28d9;
+}
+
+/* Score Cell Styling */
+.score-birdie {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.score-bogey {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* SG Value Coloring */
+.sg-positive {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.sg-negative {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.sg-neutral {
+  color: #6b7280;
+}
+
+/* TO PAR Coloring for Subtotals and Totals */
+.to-par-over {
+  color: #3b82f6 !important;
+  /* Blue for over par (+) */
+  font-weight: 600 !important;
+}
+
+.to-par-under {
+  color: #ef4444 !important;
+  /* Red for under par (-) */
+  font-weight: 600 !important;
+}
+
+.to-par-over-total {
+  color: #2563eb !important;
+  /* Slightly darker blue for total */
+  font-weight: 700 !important;
+}
+
+.to-par-under-total {
+  color: #dc2626 !important;
+  /* Slightly darker red for total */
+  font-weight: 700 !important;
+}
+
+/* SG Value Coloring for Scorecard */
+.col-sg.positive {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.col-sg.negative {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.col-sg.neutral {
+  color: #6b7280;
+}
+
+.col-sg.black {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+/* ========================================
+   Total Summary Section
+   ======================================== */
+
+.round-total-summary {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  overflow-x: visible;
+  max-width: 100%;
+  width: 100%;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.summary-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.summary-card.primary {
+  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+}
+
+.summary-card.primary .card-label,
+.summary-card.primary .card-value {
+  color: white;
+}
+
+.summary-card.highlight {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.summary-card.highlight .card-label,
+.summary-card.highlight .card-value {
+  color: white;
+}
+
+.card-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: 500;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card-value {
+  font-size: 1.5rem;
+  color: #1f2937;
+  font-weight: 700;
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+
+@media (max-width: 768px) {
+  .scorecard-table {
+    font-size: 0.75rem;
+  }
+
+  .scorecard-table thead tr th {
+    padding: 5px 3px;
+    font-size: 0.7rem;
+  }
+
+  .scorecard-table tbody td {
+    padding: 5px 3px;
+    font-size: 0.75rem;
+  }
+
+  .col-hole {
+    width: 40px;
+    min-width: 40px;
+  }
+
+  .col-par,
+  .col-score,
+  .col-putt {
+    width: 38px;
+    min-width: 38px;
+  }
+
+  .col-fw,
+  .col-gir {
+    width: 38px;
+    min-width: 38px;
+  }
+
+  .col-yard,
+  .col-sg,
+  .col-penalty,
+  .col-bunker {
+    width: 45px;
+    min-width: 45px;
+  }
+
+  .summary-grid {
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 10px;
+  }
+
+  .card-value {
+    font-size: 1.3rem;
+  }
+
+  .round-total-summary {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .scorecard-table {
+    font-size: 0.7rem;
+  }
+
+  .scorecard-table tbody td {
+    padding: 4px 2px;
+  }
+
+  .col-hole {
+    width: 35px;
+    min-width: 35px;
+  }
+
+  .col-par,
+  .col-score,
+  .col-putt,
+  .col-fw,
+  .col-gir {
+    width: 32px;
+    min-width: 32px;
+  }
+
+  .col-yard,
+  .col-sg,
+  .col-penalty,
+  .col-bunker {
+    width: 40px;
+    min-width: 40px;
+  }
+
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-header h3 {
+    font-size: 0.9rem;
+  }
+
+  .card-value {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .round-detail {
+    padding-bottom: 0.5rem;
+  }
+
+  .tracker-optimized .tracker-header {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.35rem 0.6rem;
+  }
+
+  .tracker-optimized .header-actions {
+    width: 90%;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-evenly;
+    flex-wrap: nowrap;
+    gap: 0.3rem;
+  }
+
+  .tracker-optimized .btn-action {
+    /* 画面が狭いときはボタン幅を揃えて、左右余白も均等に見せる */
+    flex: 1 1 0;
+    min-width: 0;
+    justify-content: center;
+    padding: 0.28rem 0.45rem;
+    font-size: 0.66rem;
+    gap: 0.25rem;
+  }
+
+  .tracker-optimized .btn-action span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .tracker-optimized .btn-action i {
+    font-size: 0.8rem;
+  }
+
+  .hole-carousel {
+    padding: 0.5rem 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .hole-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .scorecard-summary-vertical {
+    margin: 0.75rem 0;
+  }
+
+  .main-content {
+    padding: 0.5rem;
+    gap: 0.5rem;
+  }
+
+  /* Summaryをスコアカードのように横幅いっぱいに使う（フルブリード） */
+  .round-summary-panel {
+    border-radius: 12px;
+  }
+
+  /* 同セレクタが重複していたのでここでモバイル用にまとめて調整 */
+  .round-summary-panel {
+    padding: 0.6rem;
+    margin-bottom: 0.5rem;
+  }
+
+  /* 420px以下では合計幅を確実に収める（右端見切れ・無駄な横スクロール防止） */
+  .row-label {
+    width: 32px;
+    font-size: 0.6rem;
+    padding-right: 0.2rem;
+  }
+
+  .table-cell {
+    width: 24px;
+    height: 24px;
+    font-size: 0.62rem;
+    margin: 0 0.5px;
+    border-radius: 3px;
+  }
+
+  .row-total {
+    width: 26px;
+    height: 24px;
+    font-size: 0.62rem;
+    margin-left: 2px;
+    border-radius: 3px;
+  }
+
+  .hole-detail-panel {
+    padding: 0.75rem;
+    margin-top: 0.75rem;
+  }
+
+  .round-total-summary {
+    gap: 1rem;
+    margin-top: 12px;
+  }
+
+  .summary-grid {
+    gap: 8px;
+  }
+
+  .summary-card {
+    padding: 0.85rem;
+  }
+
+  .chart-card {
+    padding: 0.65rem;
+  }
+
+  .chart-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .chart-title {
+    font-size: 0.95rem;
+  }
+
+  .chart-count {
+    font-size: 0.7rem;
+  }
+
+  .distance-sg-chart {
+    padding-bottom: 6px;
+  }
+
+  .chart-container {
+    height: 260px;
+  }
+
+  .selected-shot-detail {
+    padding: 0.65rem;
+    margin-top: 0.75rem;
+  }
+}
+
+/* ========================================
+   Distance-based SG Bar Chart
+   ======================================== */
+
+.summary-title {
+  display: none;
+  /* 個別のカードタイトルを使用するため非表示 */
+}
+
+.distance-sg-chart {
+  width: 100%;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.sg-bar-chart {
+  width: 100%;
+  display: block;
+  border-radius: 6px;
+  background: white;
+}
+
+/* Mobile responsive for SG bar chart */
+@media (max-width: 768px) {
+  .distance-sg-chart {
+    padding: 1px;
+  }
+}
+
+/* Secondary SG charts under distance SG */
+/* 二次チャート（散布図・レイアップ棒） */
+
+.chart-card {
+  margin-top: 1rem;
+  background: white;
+  border-radius: 12px;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  position: relative;
+  overflow: hidden;
+  max-width: 100%;
+  width: 100%;
+}
+
+/* ヘッダー部分にアクセントとしてグラデーションを使用 */
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(to right, #0ea5e9, #ec4899) 1;
+}
+
+.chart-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.chart-count {
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.chart-container {
+  width: 100%;
+  height: 300px;
+  position: relative;
+  /* 背景SVGの位置合わせのため */
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* 散布図の背景円形グリッド */
+.scatter-background {
+  position: absolute;
+  top: 20px;
+  /* ScatterChartのmargin.topと合わせる */
+  left: 20px;
+  /* ScatterChartのmargin.leftと合わせる */
+  right: 20px;
+  /* ScatterChartのmargin.rightと合わせる */
+  bottom: 20px;
+  /* ScatterChartのmargin.bottomと合わせる */
+  z-index: 0;
+  pointer-events: none;
+}
+
+.scatter-background svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* 選択されたショットの詳細表示エリア */
+.selected-shot-detail {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  animation: fadeIn 0.3s ease-in-out;
+  overflow: hidden;
+  max-width: 100%;
+  width: 100%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.detail-header {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  font-size: 0.9rem;
+  align-items: center;
+}
+
+.detail-hole {
+  color: #0ea5e9;
+}
+
+.detail-club {
+  background: #e2e8f0;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: #475569;
+}
+
+.detail-metrics {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+}
+
+.metric .label {
+  font-size: 0.7rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.metric .value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+/* ショットリスト（レイアップ詳細用） */
+.shot-list-scroll {
+  max-height: 150px;
+  overflow-y: auto;
+  margin-top: 0.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.shot-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.shot-list-item:last-child {
+  border-bottom: none;
+}
+
+.shot-id {
+  font-weight: 600;
+  color: #0ea5e9;
+  width: 50px;
+}
+
+.shot-club-sm {
+  background: #e2e8f0;
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+  font-size: 0.7rem;
+  color: #475569;
+  width: 40px;
+  text-align: center;
+}
+
+.shot-err {
+  font-family: monospace;
+  font-weight: 600;
+  color: #334155;
+  text-align: right;
+  flex: 1;
+}
+
+/* ツールチップ */
+.custom-tooltip {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #e2e8f0;
+  padding: 0.5rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-size: 0.75rem;
+}
+
+.custom-tooltip p {
+  margin: 0.2rem 0;
+  color: #334155;
+}
+
+.text-positive {
+  color: #10b981 !important;
+  font-weight: 700;
+}
+
+.text-negative {
+  color: #ef4444 !important;
+  font-weight: 700;
+}
+
+/* ========== Pin Shot Chart ========== */
+.pin-shot-legend {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.65rem;
+  color: #64748b;
+}
+
+.legend-title {
+  font-weight: 600;
+  color: #334155;
+}
+
+.legend-items {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.pin-shot-chart-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  aspect-ratio: 1;
+  max-width: min(400px, 100%);
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.pin-shot-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.pin-shot-svg circle:hover {
+  filter: brightness(1.1);
+}
+
+/* ========== Modal Styles ========== */
+.tracker-optimized .modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.4);
+  display: flex;
+  align-items: flex-start;
+  /* 中央ではなく上端合わせに変更 */
+  justify-content: center;
+  z-index: 2000;
+  /* ヘッダー(1300)より上に表示 */
+  padding: 2rem 1rem;
+  /* 上部に十分な余白を確保 */
+  overflow-y: auto;
+}
+
+.tracker-optimized .modal-content {
+  background: #ffffff;
+  border-radius: 12px;
+  /* 白枠が大きすぎるのでコンパクトに */
+  max-width: 360px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  max-height: calc(100vh - 2rem);
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+}
+
+.tracker-optimized .modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid rgba(14, 165, 233, 0.15);
+  flex-shrink: 0;
+}
+
+.modal-header h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #0b1f33;
+  font-weight: 600;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  color: #64748b;
+  cursor: pointer;
+  padding: 0.25rem;
+  transition: color 0.2s;
+  line-height: 1;
+}
+
+.modal-close:hover {
+  color: #0b1f33;
+}
+
+.tracker-optimized .modal-body {
+  padding: 1rem;
+  color: #334155;
+  line-height: 1.6;
+  overflow-y: auto;
+  flex: 1 1 auto;
+}
+
+.modal-body p {
+  margin: 0 0 0.75rem;
+  text-align: left;
+  /* モーダル内の段落を左揃えに */
+}
+
+.modal-body p:last-child {
+  margin-bottom: 0;
+}
+
+.tracker-optimized .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid rgba(14, 165, 233, 0.15);
+  flex-shrink: 0;
+}
+
+.tracker-optimized .modal-actions .primary-btn,
+.tracker-optimized .modal-actions .ghost-btn {
+  margin: 0;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+/* Make action buttons equal width */
+.tracker-optimized .modal-actions>button {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+@media (max-width: 480px) {
+  .tracker-optimized .modal-content {
+    width: calc(100% - 1.5rem);
+    margin: auto;
+  }
+
+  .tracker-optimized .modal-actions {
+    padding: 1rem;
+    gap: 0.75rem;
+    flex-direction: column-reverse;
+  }
+
+  .tracker-optimized .modal-actions>button {
+    width: 100%;
+    flex: none;
+    padding: 0.8rem;
+    font-size: 0.95rem;
+  }
+}
+
+.modal-actions .primary-btn {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  color: white;
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.25);
+}
+
+.modal-actions .primary-btn:hover {
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(14, 165, 233, 0.35);
+}
+
+.modal-actions .ghost-btn {
+  border: 1.5px solid rgba(14, 165, 233, 0.4);
+  background: rgba(14, 165, 233, 0.08);
+  color: #0284c7;
+}
+
+.modal-actions .ghost-btn:hover {
+  background: rgba(14, 165, 233, 0.15);
+  border-color: rgba(14, 165, 233, 0.6);
+}
+
+/* Share warning card - replaces the old yellow box */
+.share-warning-card {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  margin-top: 1rem;
+  padding: 0.65rem;
+  background: linear-gradient(180deg, #fff9eb 0%, #fffaf0 100%);
+  border: 1px solid rgba(250, 204, 21, 0.18);
+  border-radius: 8px;
+}
+
+.share-warning-icon {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.share-warning-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.share-warning-content {
+  flex: 1 1 auto;
+  color: #334155;
+  text-align: left;
+  /* リストは左揃えにする */
+}
+
+.share-warning-title {
+  font-weight: 700;
+  color: #92400e;
+  /* darker amber */
+  margin-bottom: 0.4rem;
+}
+
+.share-warning-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  justify-content: center;
+  /* タイトルとアイコンをカード内で中央揃え */
+}
+
+.share-warning-title .share-warning-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.share-warning-title .share-warning-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.share-warning-content ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #475569;
+  text-align: left;
+  /* 明示的に左寄せ */
+}
+
+/* 箇条書きのサイズをモーダル本文の段落と同じにする */
+.share-warning-content,
+.share-warning-content ul,
+.share-warning-content li {
+  font-size: 0.75rem;
+}
+
+@media (max-width: 420px) {
+  .share-warning-card {
+    padding: 0.55rem;
+    gap: 0.5rem;
+  }
+
+  .share-warning-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .share-warning-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* ========================================
+   Screenshot Mode
+   ======================================== */
+.tracker-optimized.screenshot-mode {
+  background: white !important;
+  padding: 40px 20px !important;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  z-index: 9999;
+  position: relative;
+}
+
+/* Hide everything by default in screenshot mode */
+.tracker-optimized.screenshot-mode>* {
+  display: none !important;
+}
+
+/* Show only the close button and main content */
+.tracker-optimized.screenshot-mode>.screenshot-close-btn {
+  display: flex !important;
+}
+
+.tracker-optimized.screenshot-mode>.main-content {
+  display: flex !important;
+  background: white !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: auto !important;
+  max-width: 800px !important;
+  box-shadow: none !important;
+}
+
+/* Inside main-content, hide everything except scorecard summary */
+/* ========================================
+   Redesigned Share Modal & QR Code
+   ======================================== */
+.share-branding {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.share-app-logo {
+  display: flex;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #0f172a;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+}
+
+.share-round-title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.share-url-box {
+  background: #f1f5f9;
+  padding: 0.75rem;
+  border-radius: 8px;
+  word-break: break-all;
+  font-size: 0.85rem;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+  width: 100%;
+}
+
+.loading-state {
+  margin-top: 1rem;
+  padding: 1rem;
+  text-align: center;
+  color: #64748b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.loading-spinner {
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 2px solid #cbd5e1;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.qr-code-display {
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+  margin: 0.5rem 0;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================================
+   QR Card Modal (Instagram Style)
+   ======================================== */
+.qr-card-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  /* Darker backdrop for focus */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 11000;
+  backdrop-filter: blur(8px);
+  animation: fadeIn 0.3s ease-out;
+  padding: 1rem;
+}
+
+.qr-card {
+  background: white;
+  width: 100%;
+  max-width: 320px;
+  border-radius: 24px;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.qr-card-close-btn {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  z-index: 11001;
+  /* Ensure close button is clickable */
+}
+
+.qr-card-close-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+.qr-card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.qr-brand-mark {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background-color: transparent;
+  background-image: url('/SGTan.png');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.qr-brand-text {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.qr-round-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: 100%;
+}
+
+.qr-round-name-main {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  text-align: center;
+  line-height: 1.3;
+  word-break: break-all;
+}
+
+.qr-round-name-sub {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #475569;
+  text-align: center;
+}
+
+.qr-code-area {
+  padding: 1rem;
+  background: white;
+  border-radius: 16px;
+  /* box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); Optional shadow for QR */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qr-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #64748b;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+}
+
+.qr-card-footer i {
+  font-size: 1rem;
+}

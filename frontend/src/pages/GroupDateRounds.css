@@ -1,0 +1,334 @@
+:root {
+  --surface: #f8fbff;
+  --card: #ffffff;
+  --border: rgba(15, 60, 141, 0.08);
+  --text: #0b1f33;
+  --text-muted: rgba(11, 31, 51, 0.65);
+  --accent: #0ea5e9;
+  --accent-soft: rgba(14, 165, 233, 0.12);
+  --shadow: 0 18px 40px rgba(15, 60, 141, 0.08);
+  --competition: #ef4444;
+  --practice: #10b981;
+}
+
+.group-date-rounds {
+  min-height: 100%;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: linear-gradient(180deg, #f8fbff 0%, #eef5ff 55%, #e7eff8 100%);
+  font-family: 'Inter', 'Noto Sans JP', system-ui, sans-serif;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+main:has(.group-date-rounds) {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0 calc(-1 * clamp(1rem, 5vw, 1.4rem)) 0;
+  width: calc(100% + 2 * clamp(1rem, 5vw, 1.4rem));
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+/* Header */
+.date-rounds-hero {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.75rem 2rem;
+  background: var(--card);
+  border-radius: 32px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.date-rounds-hero__nav {
+  display: flex;
+}
+
+.date-rounds-hero__text {
+  min-width: 0;
+}
+
+.date-rounds-hero__text h1 {
+  margin: 0;
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.muted {
+  margin: 0.4rem 0 0;
+  color: var(--text-muted);
+}
+
+.pill-button {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  padding: 0.7rem 1.2rem;
+  background: var(--card);
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.pill-button:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Date Selector */
+.date-selector {
+  background: var(--card);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.date-selector label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.date-selector input[type="date"] {
+  flex: 1;
+  max-width: 200px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: var(--surface);
+}
+
+/* Content Area */
+.rounds-content {
+  flex: 1;
+}
+
+/* Table */
+.rounds-table {
+  background: var(--card);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.rounds-table__header {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.5fr 80px 60px;
+  gap: 0.25rem;
+  padding: 0.75rem 1rem;
+  background: rgba(15, 60, 141, 0.02);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.rounds-table__row {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.5fr 80px 60px;
+  gap: 0.25rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background 0.15s;
+  align-items: center;
+}
+
+.rounds-table__row:last-child {
+  border-bottom: none;
+}
+
+.rounds-table__row:hover {
+  background: rgba(14, 165, 233, 0.04);
+}
+
+.date-rounds-col-name {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.player-avatar-sm {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.player-name {
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.date-rounds-col-round,
+.date-rounds-col-course {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.9rem;
+}
+
+.date-rounds-col-score {
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: right;
+  padding-right: 0.5rem;
+}
+
+.date-rounds-col-type {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.type-badge {
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.type-badge.competition {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--competition);
+}
+
+.type-badge.practice {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--practice);
+}
+
+/* State Cards */
+.state-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 4rem;
+  background: var(--card);
+  border-radius: 16px;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.state-card i {
+  font-size: 2rem;
+}
+
+.state-card--error {
+  color: var(--competition);
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .date-rounds-hero {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.25rem;
+    border-radius: 20px;
+  }
+
+  .date-rounds-hero__nav {
+    display: none;
+  }
+
+  .date-rounds-hero__text h1 {
+    font-size: 1.25rem;
+  }
+
+  .rounds-table__header,
+  .rounds-table__row {
+    grid-template-columns: 1fr 80px 60px;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    gap: 0.25rem;
+  }
+
+  .date-rounds-col-round,
+  .date-rounds-col-course {
+    display: none;
+  }
+
+  .rounds-table__header .date-rounds-col-round,
+  .rounds-table__header .date-rounds-col-course {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .eyebrow {
+    display: none;
+  }
+
+  .pill-button span {
+    display: none;
+  }
+
+  .pill-button {
+    padding: 0.6rem;
+    min-width: 36px;
+    justify-content: center;
+  }
+
+  .date-selector {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .date-selector input[type="date"] {
+    max-width: none;
+  }
+}

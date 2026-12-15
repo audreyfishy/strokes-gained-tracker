@@ -1,0 +1,441 @@
+[
+  {
+    "id": "course_706",
+    "name": "GDO茅ヶ崎ゴルフリンクス（旧茅ヶ崎ゴルフ倶楽部）",
+    "short_name": "",
+    "gora_course_id": "1407",
+    "prefecture": "神奈川県",
+    "prefecture_code": "JP-14",
+    "country_code": "JPN",
+    "postal_code": "253-0037",
+    "address": "茅ヶ崎市菱沼海岸9-38",
+    "address_note": "",
+    "phone_number": "",
+    "memo": "Imported via course sync (ref=1407)",
+    "loops": [
+      {
+        "id": "loop_706_1564",
+        "name": "OUT",
+        "short_name": "OUT",
+        "order": 1,
+        "holes_expected": 9,
+        "tees": [
+          {
+            "id": "tee_706_1564_7510",
+            "name": "バック",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 1
+          },
+          {
+            "id": "tee_706_1564_7511",
+            "name": "レギュラー",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 2
+          }
+        ],
+        "holes": [
+          {
+            "hole_number": 1,
+            "par": 4,
+            "yardages": {
+              "バック": 286,
+              "レギュラー": 286
+            },
+            "hdcp": 7
+          },
+          {
+            "hole_number": 2,
+            "par": 3,
+            "yardages": {
+              "バック": 150,
+              "レギュラー": 125
+            },
+            "hdcp": 15
+          },
+          {
+            "hole_number": 3,
+            "par": 5,
+            "yardages": {
+              "バック": 364,
+              "レギュラー": 325
+            },
+            "hdcp": 3
+          },
+          {
+            "hole_number": 4,
+            "par": 3,
+            "yardages": {
+              "バック": 116,
+              "レギュラー": 116
+            },
+            "hdcp": 17
+          },
+          {
+            "hole_number": 5,
+            "par": 4,
+            "yardages": {
+              "バック": 411,
+              "レギュラー": 325
+            },
+            "hdcp": 1
+          },
+          {
+            "hole_number": 6,
+            "par": 4,
+            "yardages": {
+              "バック": 342,
+              "レギュラー": 312
+            },
+            "hdcp": 13
+          },
+          {
+            "hole_number": 7,
+            "par": 5,
+            "yardages": {
+              "バック": 416,
+              "レギュラー": 416
+            },
+            "hdcp": 11
+          },
+          {
+            "hole_number": 8,
+            "par": 3,
+            "yardages": {
+              "バック": 195,
+              "レギュラー": 148
+            },
+            "hdcp": 9
+          },
+          {
+            "hole_number": 9,
+            "par": 5,
+            "yardages": {
+              "バック": 520,
+              "レギュラー": 467
+            },
+            "hdcp": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course_1262",
+    "name": "TOSHIN Lake Wood Golf Club（閉鎖）",
+    "short_name": "",
+    "gora_course_id": "240006",
+    "prefecture": "三重県",
+    "prefecture_code": "JP-24",
+    "country_code": "JPN",
+    "postal_code": "515-2601",
+    "address": "※",
+    "address_note": "",
+    "phone_number": "",
+    "memo": "Imported via course sync (ref=240006)",
+    "loops": [
+      {
+        "id": "loop_1262_2822",
+        "name": "OUT",
+        "short_name": "OUT",
+        "order": 1,
+        "holes_expected": 9,
+        "tees": [
+          {
+            "id": "tee_1262_2822_12971",
+            "name": "青マーク",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 1
+          },
+          {
+            "id": "tee_1262_2822_12972",
+            "name": "黄マーク",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 2
+          },
+          {
+            "id": "tee_1262_2822_12969",
+            "name": "白マーク",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 3
+          },
+          {
+            "id": "tee_1262_2822_12970",
+            "name": "赤マーク",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 4
+          }
+        ],
+        "holes": [
+          {
+            "hole_number": 1,
+            "par": 4,
+            "yardages": {
+              "青マーク": 454,
+              "黄マーク": 377,
+              "白マーク": 342,
+              "赤マーク": 279
+            },
+            "hdcp": 7
+          },
+          {
+            "hole_number": 2,
+            "par": 3,
+            "yardages": {
+              "青マーク": 159,
+              "黄マーク": 138,
+              "白マーク": 107,
+              "赤マーク": 86
+            },
+            "hdcp": 17
+          },
+          {
+            "hole_number": 3,
+            "par": 4,
+            "yardages": {
+              "青マーク": 416,
+              "黄マーク": 382,
+              "白マーク": 348,
+              "赤マーク": 328
+            },
+            "hdcp": 3
+          },
+          {
+            "hole_number": 4,
+            "par": 5,
+            "yardages": {
+              "青マーク": 527,
+              "黄マーク": 509,
+              "白マーク": 486,
+              "赤マーク": 433
+            },
+            "hdcp": 5
+          },
+          {
+            "hole_number": 5,
+            "par": 4,
+            "yardages": {
+              "青マーク": 396,
+              "黄マーク": 372,
+              "白マーク": 337,
+              "赤マーク": 337
+            },
+            "hdcp": 13
+          },
+          {
+            "hole_number": 6,
+            "par": 5,
+            "yardages": {
+              "青マーク": 566,
+              "黄マーク": 494,
+              "白マーク": 456,
+              "赤マーク": 392
+            },
+            "hdcp": 9
+          },
+          {
+            "hole_number": 7,
+            "par": 4,
+            "yardages": {
+              "青マーク": 372,
+              "黄マーク": 341,
+              "白マーク": 307,
+              "赤マーク": 307
+            },
+            "hdcp": 15
+          },
+          {
+            "hole_number": 8,
+            "par": 3,
+            "yardages": {
+              "青マーク": 205,
+              "黄マーク": 182,
+              "白マーク": 145,
+              "赤マーク": 101
+            },
+            "hdcp": 11
+          },
+          {
+            "hole_number": 9,
+            "par": 4,
+            "yardages": {
+              "青マーク": 452,
+              "黄マーク": 421,
+              "白マーク": 375,
+              "赤マーク": 340
+            },
+            "hdcp": 1
+          }
+        ]
+      },
+      {
+        "id": "loop_1262_2823",
+        "name": "IN",
+        "short_name": "IN",
+        "order": 2,
+        "holes_expected": 9,
+        "tees": [
+          {
+            "id": "tee_1262_2823_12975",
+            "name": "青マーク",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 1
+          },
+          {
+            "id": "tee_1262_2823_12976",
+            "name": "黄マーク",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 2
+          },
+          {
+            "id": "tee_1262_2823_12973",
+            "name": "白マーク",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 3
+          },
+          {
+            "id": "tee_1262_2823_12974",
+            "name": "赤マーク",
+            "color": "",
+            "rating": null,
+            "slope": null,
+            "order": 4
+          }
+        ],
+        "holes": [
+          {
+            "hole_number": 10,
+            "par": 4,
+            "yardages": {
+              "青マーク": 399,
+              "黄マーク": 354,
+              "白マーク": 320,
+              "赤マーク": 282
+            },
+            "hdcp": 18
+          },
+          {
+            "hole_number": 11,
+            "par": 4,
+            "yardages": {
+              "青マーク": 460,
+              "黄マーク": 408,
+              "白マーク": 375,
+              "赤マーク": 300
+            },
+            "hdcp": 2
+          },
+          {
+            "hole_number": 12,
+            "par": 4,
+            "yardages": {
+              "青マーク": 405,
+              "黄マーク": 370,
+              "白マーク": 346,
+              "赤マーク": 299
+            },
+            "hdcp": 16
+          },
+          {
+            "hole_number": 13,
+            "par": 5,
+            "yardages": {
+              "青マーク": 524,
+              "黄マーク": 504,
+              "白マーク": 476,
+              "赤マーク": 437
+            },
+            "hdcp": 10
+          },
+          {
+            "hole_number": 14,
+            "par": 3,
+            "yardages": {
+              "青マーク": 250,
+              "黄マーク": 201,
+              "白マーク": 178,
+              "赤マーク": 138
+            },
+            "hdcp": 8
+          },
+          {
+            "hole_number": 15,
+            "par": 4,
+            "yardages": {
+              "青マーク": 412,
+              "黄マーク": 396,
+              "白マーク": 378,
+              "赤マーク": 312
+            },
+            "hdcp": 14
+          },
+          {
+            "hole_number": 16,
+            "par": 4,
+            "yardages": {
+              "青マーク": 343,
+              "黄マーク": 316,
+              "白マーク": 289,
+              "赤マーク": 289
+            },
+            "hdcp": 12
+          },
+          {
+            "hole_number": 17,
+            "par": 3,
+            "yardages": {
+              "青マーク": 189,
+              "黄マーク": 184,
+              "白マーク": 170,
+              "赤マーク": 160
+            },
+            "hdcp": 4
+          },
+          {
+            "hole_number": 18,
+            "par": 5,
+            "yardages": {
+              "青マーク": 542,
+              "黄マーク": 510,
+              "白マーク": 483,
+              "赤マーク": 374
+            },
+            "hdcp": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course_1972",
+    "name": "Tmp Course",
+    "short_name": "",
+    "gora_course_id": "",
+    "prefecture": "",
+    "prefecture_code": "",
+    "country_code": "JP",
+    "postal_code": "",
+    "address": "",
+    "address_note": "",
+    "phone_number": "",
+    "memo": "",
+    "loops": []
+  }
+]

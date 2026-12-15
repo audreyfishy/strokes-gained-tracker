@@ -1,0 +1,283 @@
+/* Journals.css - ホームと統一感のある日誌ページデザイン */
+
+.journal-history-shell {
+  display: grid;
+  gap: 2rem;
+}
+
+/* ========== Header Section ========== */
+.journal-history-header {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  /* Subtle shadow */
+}
+
+.journal-history-header h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.4rem;
+  color: #0b1f33;
+}
+
+.journal-history-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.journal-history-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+/* ========== Filter Section ========== */
+.journal-filter {
+  background: white;
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid rgba(15, 60, 141, 0.08);
+}
+
+.journal-filter-form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.journal-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.journal-filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.journal-filter-field--wide {
+  grid-column: 1 / -1;
+}
+
+.journal-filter-field span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.journal-filter-field input,
+.journal-filter-field select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #0f172a;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.journal-filter-field input:focus,
+.journal-filter-field select:focus {
+  outline: none;
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.1);
+}
+
+.journal-filter-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+/* ========== Results Section ========== */
+.journal-results {
+  display: grid;
+  gap: 1rem;
+}
+
+.journal-results-meta {
+  color: #64748b;
+  font-size: 0.85rem;
+  text-align: right;
+}
+
+/* ========== Journal Table ========== */
+.journal-table-container {
+  overflow-x: auto;
+  border-radius: 1rem;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.journal-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 100%;
+}
+
+.journal-table th {
+  padding: 1rem 1rem;
+  /* Reduced padding */
+  border-bottom: 2px solid #f1f5f9;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.journal-table td {
+  padding: 1rem 0.75rem;
+  /* Reduced horizontal padding */
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+.journal-table-row {
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.journal-table-row:hover {
+  background-color: #f8fafc;
+}
+
+.journal-table-row:last-child td {
+  border-bottom: none;
+}
+
+/* Specific Columns */
+.journal-cell-date {
+  white-space: nowrap;
+  width: 1%;
+  /* Shrink to fit content */
+}
+
+.journal-date-text {
+  font-weight: 600;
+  color: #0f172a;
+  margin-right: 0.5rem;
+}
+
+.journal-weekday {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.journal-cell-actions {
+  white-space: nowrap;
+  width: 1%;
+  /* Min width */
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 100%;
+}
+
+.ghost-btn--sm {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.8rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-success {
+  color: #10b981;
+  font-size: 1.2rem;
+}
+
+.text-muted {
+  color: #cbd5e1;
+  font-size: 1.2rem;
+}
+
+/* ========== Empty State ========== */
+.journal-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #94a3b8;
+  background: white;
+  border-radius: 1rem;
+  border: 1px dashed #cbd5e1;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  .journal-history-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .journal-history-actions {
+    width: 100%;
+  }
+
+  .primary-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Table adjustments for mobile */
+  .journal-table th,
+  .journal-table td {
+    padding: 0.75rem 0.5rem;
+    /* Tighter padding */
+    font-size: 0.9rem;
+  }
+
+  .journal-table th {
+    font-size: 0.7rem;
+  }
+
+  .journal-date-text {
+    margin-right: 0.2rem;
+    font-size: 0.9rem;
+  }
+
+  .journal-weekday {
+    font-size: 0.75rem;
+  }
+
+  /* Hide 'Detail' button on mobile, keep 'Edit' icon */
+  .action-buttons .ghost-btn--sm span,
+  .action-buttons .ghost-btn--sm:first-child {
+    /* Hide the first button (Detail) entirely or text */
+    display: none;
+  }
+
+  /* Ensure reset button and filter button form a nice row */
+  .journal-filter-actions {
+    flex-direction: row;
+    /* Force row */
+    flex-wrap: nowrap;
+    /* Prevent wrap */
+    width: 100%;
+  }
+
+  .journal-filter-actions button {
+    flex: 1;
+    /* Equal width buttons */
+    justify-content: center;
+  }
+}

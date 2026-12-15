@@ -1,0 +1,177 @@
+/**
+ * ⚠️ DEPRECATED - このファイルは AdminHome.module.css への移行を推奨
+ * 
+ * このファイルのスタイルはグローバルスコープで、他のページと干渉する可能性があります。
+ * 新しいコードでは AdminHome.module.css を使用してください。
+ * 
+ * 移行方法: CSS_GUIDELINES.md を参照
+ */
+
+/* BEM風の命名で干渉を防止 */
+.adminHome__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.adminHome__hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  border-radius: 16px;
+  margin-bottom: 3rem;
+}
+
+.adminHome__heroTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 1rem 0;
+}
+
+.adminHome__heroSubtitle {
+  font-size: 1.25rem;
+  color: #718096;
+  margin: 0;
+}
+
+.adminHome__actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+/* ⚠️ DEPRECATED: 共通ボタンは .c-btn-primary を使用してください */
+.adminHome__primaryBtn {
+  padding: 1.5rem 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.adminHome__primaryBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.adminHome__infoCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.adminHome__infoCard {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  border: 1px solid rgba(102, 126, 234, 0.1);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.adminHome__infoCard h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 1rem 0;
+}
+
+.adminHome__infoCard p {
+  color: #4a5568;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .adminHome__container {
+    padding: 1rem;
+  }
+
+  .adminHome__hero {
+    padding: 2rem 1rem;
+  }
+
+  .adminHome__heroTitle {
+    font-size: 2rem;
+  }
+
+  .adminHome__heroSubtitle {
+    font-size: 1rem;
+  }
+
+  .adminHome__actions {
+    grid-template-columns: 1fr;
+  }
+
+  .adminHome__infoCards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========== 後方互換性のための古いクラス名（非推奨） ========== */
+/* ⚠️ これらは既存コードのために残していますが、新しいコードでは使用しないでください */
+.admin-home-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.admin-hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  border-radius: 16px;
+  margin-bottom: 3rem;
+}
+
+.admin-hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 1rem 0;
+}
+
+.admin-hero-subtitle {
+  font-size: 1.25rem;
+  color: #718096;
+  margin: 0;
+}
+
+.admin-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.admin-info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.info-card {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  border: 1px solid rgba(102, 126, 234, 0.1);
+  border-radius: 12px;
+  padding: 2rem;
+}
+

@@ -1,0 +1,828 @@
+.admin-user-detail-container {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.detail-header {
+  padding: 1rem;
+  margin-bottom: 0;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: color 0.2s;
+}
+
+.back-link:hover {
+  color: #764ba2;
+}
+
+.detail-header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+.tabs {
+  display: flex;
+  gap: 0;
+  background: white;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.tab {
+  padding: 1rem 2rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #718096;
+  cursor: pointer;
+  transition: color 0.2s;
+  position: relative;
+}
+
+.tab.active {
+  color: #667eea;
+}
+
+.tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.rounds-section,
+.journals-section {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rounds-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.round-card {
+  background: white;
+  border: none;
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.round-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  cursor: pointer;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  transition: background 0.2s;
+}
+
+.round-header:hover {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+}
+
+.round-info h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a202c;
+}
+
+.round-date {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #718096;
+}
+
+.round-summary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.total-strokes {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.expand-icon {
+  font-size: 0.875rem;
+  color: #a0aec0;
+  transition: transform 0.2s;
+}
+
+.round-details {
+  padding: 0.75rem;
+  border-top: 1px solid #e2e8f0;
+  background: white;
+}
+
+.round-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  border-radius: 0;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stat-item.total {
+  border-left: 2px solid #667eea;
+  border-right: 2px solid #764ba2;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #718096;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Statistics Grid */
+.statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.stat-box {
+  padding: 0.75rem;
+  background: #f7fafc;
+  border-left: 3px solid #667eea;
+  text-align: center;
+}
+
+.stat-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #718096;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.stat-big-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a202c;
+}
+
+.stat-big-value.positive {
+  color: #2f855a;
+}
+
+.stat-big-value.negative {
+  color: #c53030;
+}
+
+/* Shots Section */
+.shots-section {
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 0.5rem 0.75rem;
+  margin: 0 0 0.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-left: 4px solid;
+}
+
+.section-title.good {
+  color: #2f855a;
+  background: #c6f6d5;
+  border-color: #2f855a;
+}
+
+.section-title.bad {
+  color: #c53030;
+  background: #fed7d7;
+  border-color: #c53030;
+}
+
+.shots-compact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: white;
+}
+
+.shot-compact-item {
+  display: grid;
+  grid-template-columns: 40px 40px 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.8125rem;
+}
+
+.shot-compact-item:last-child {
+  border-bottom: none;
+}
+
+.shot-rank {
+  font-weight: 700;
+  color: #718096;
+  font-size: 0.75rem;
+}
+
+.shot-hole {
+  font-weight: 600;
+  color: #4a5568;
+  font-size: 0.75rem;
+}
+
+.shot-detail {
+  color: #2d3748;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Hole by Hole Section */
+.hole-by-hole-section {
+  margin-bottom: 0.75rem;
+}
+
+.scorecard-header {
+  padding: 0.75rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  border-bottom: 2px solid #667eea;
+}
+
+.course-name {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a202c;
+}
+
+.round-date-small {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #718096;
+}
+
+.hole-by-hole-table-container {
+  overflow-x: auto;
+  margin: 0 -0.5rem;
+  padding: 0 0.5rem;
+}
+
+.hole-by-hole-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+}
+
+.hole-by-hole-table thead th {
+  background: #f7fafc;
+  padding: 0.5rem 0.3rem;
+  text-align: center;
+  font-weight: 700;
+  color: #4a5568;
+  font-size: 0.7rem;
+  border-bottom: 2px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.hole-by-hole-table thead th:first-child {
+  text-align: center;
+  width: 50px;
+}
+
+.hole-by-hole-table tbody td {
+  padding: 0.4rem 0.3rem;
+  text-align: center;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.7rem;
+}
+
+.hole-number-cell {
+  font-weight: 700;
+  color: #4a5568;
+}
+
+.score-number-cell {
+  font-weight: 600;
+  color: #1a202c;
+}
+
+.score-cell {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.score-cell.diff-albatross {
+  color: #9f7aea;
+}
+
+.score-cell.diff-eagle {
+  color: #667eea;
+}
+
+.score-cell.diff-birdie {
+  color: #48bb78;
+}
+
+.score-cell.diff-par {
+  color: #718096;
+}
+
+.score-cell.diff-bogey {
+  color: #ed8936;
+}
+
+.score-cell.diff-double {
+  color: #e53e3e;
+}
+
+.score-cell.diff-triple {
+  color: #c53030;
+}
+
+.distance-cell {
+  color: #a0aec0;
+  font-size: 0.65rem;
+}
+
+.penalty-cell {
+  color: #e53e3e;
+  font-size: 0.7rem;
+}
+
+.subtotal-row {
+  background: #f7fafc;
+  font-weight: 600;
+}
+
+.subtotal-row td {
+  border-top: 2px solid #cbd5e0;
+  border-bottom: 2px solid #cbd5e0;
+  padding: 0.6rem 0.3rem;
+}
+
+.subtotal-label {
+  font-weight: 700;
+  color: #4a5568;
+}
+
+.subtotal-value {
+  font-weight: 700;
+  color: #667eea;
+}
+
+.subtotal-distance {
+  font-weight: 600;
+  color: #a0aec0;
+  font-size: 0.7rem;
+}
+
+.subtotal-penalty {
+  font-weight: 600;
+  color: #e53e3e;
+  font-size: 0.7rem;
+}
+
+.total-row {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  font-weight: 700;
+}
+
+.total-row td {
+  border-top: 3px solid #667eea;
+  border-bottom: none;
+  padding: 0.7rem 0.3rem;
+}
+
+.total-label {
+  font-weight: 700;
+  color: #667eea;
+  font-size: 0.8rem;
+}
+
+.total-value {
+  font-weight: 700;
+  color: #667eea;
+  font-size: 0.9rem;
+}
+
+.total-distance {
+  font-weight: 700;
+  color: #718096;
+  font-size: 0.75rem;
+}
+
+.total-penalty {
+  font-weight: 700;
+  color: #e53e3e;
+  font-size: 0.75rem;
+}
+
+.holes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.hole-item {
+  background: white;
+  border: none;
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.hole-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  transition: background 0.2s;
+}
+
+.hole-summary:hover {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+}
+
+.hole-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hole-label {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #1a202c;
+}
+
+.hole-par {
+  font-size: 0.875rem;
+  color: #718096;
+}
+
+.hole-expand-icon {
+  font-size: 0.875rem;
+  color: #a0aec0;
+}
+
+.shots-table-container {
+  padding: 1rem;
+  border-top: 1px solid #e2e8f0;
+  background: white;
+}
+
+.shots-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.shots-table th {
+  background: #f7fafc;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #4a5568;
+  font-size: 0.875rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.shots-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.875rem;
+  color: #2d3748;
+}
+
+.shots-table tbody tr:hover {
+  background: #f7fafc;
+}
+
+.shots-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.sg-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.8125rem;
+}
+
+.sg-badge.positive {
+  color: #2f855a;
+  background: #c6f6d5;
+}
+
+.sg-badge.negative {
+  color: #c53030;
+  background: #fed7d7;
+}
+
+.journals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.journal-item {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: box-shadow 0.2s;
+}
+
+.journal-item:hover {
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+}
+
+.journal-header {
+  margin-bottom: 1rem;
+}
+
+.journal-header h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a202c;
+}
+
+.journal-date {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #718096;
+}
+
+.journal-content {
+  color: #2d3748;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  margin-bottom: 1rem;
+}
+
+.journal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  padding: 0.25rem 0.75rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  color: #667eea;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.loading,
+.loading-small,
+.no-data {
+  text-align: center;
+  padding: 2rem;
+  color: #718096;
+}
+
+.loading-small {
+  padding: 1rem;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+  .admin-user-detail-container {
+    padding: 0;
+  }
+
+  .detail-header {
+    padding: 0.75rem;
+  }
+
+  .detail-header h1 {
+    font-size: 1.25rem;
+  }
+
+  .tabs {
+    gap: 0;
+  }
+
+  .tab {
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+  }
+
+  .round-details {
+    padding: 0.25rem;
+  }
+
+  .round-stats {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.25rem;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .stat-label {
+    font-size: 0.7rem;
+  }
+
+  .stat-value {
+    font-size: 1.5rem;
+  }
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .stat-box {
+    padding: 0.5rem;
+  }
+
+  .stat-title {
+    font-size: 0.65rem;
+  }
+
+  .stat-big-value {
+    font-size: 1.25rem;
+  }
+
+  .section-title {
+    font-size: 0.75rem;
+    padding: 0.5rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .shots-compact-list {
+    margin-bottom: 0.5rem;
+  }
+
+  .shot-compact-item {
+    grid-template-columns: 35px 35px 1fr auto;
+    gap: 0.25rem;
+    padding: 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  .shot-rank,
+  .shot-hole {
+    font-size: 0.7rem;
+  }
+
+  .sg-badge {
+    padding: 0.2rem 0.4rem;
+    font-size: 0.7rem;
+  }
+
+  .round-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 0.75rem;
+  }
+
+  .round-summary {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .shots-table {
+    font-size: 0.7rem;
+  }
+
+  .shots-table th,
+  .shots-table td {
+    padding: 0.4rem 0.3rem;
+  }
+
+  .shots-table th {
+    font-size: 0.7rem;
+  }
+
+  .hole-summary {
+    padding: 0.75rem;
+  }
+
+  .hole-label {
+    font-size: 0.9rem;
+  }
+
+  .hole-par {
+    font-size: 0.8rem;
+  }
+
+  .scorecard-header {
+    padding: 0.5rem;
+  }
+
+  .course-name {
+    font-size: 0.9rem;
+  }
+
+  .round-date-small {
+    font-size: 0.7rem;
+  }
+
+  .hole-by-hole-table-container {
+    margin: 0 -0.25rem;
+    padding: 0 0.25rem;
+  }
+
+  .hole-by-hole-table thead th {
+    padding: 0.4rem 0.2rem;
+    font-size: 0.6rem;
+  }
+
+  .hole-by-hole-table thead th:first-child {
+    width: 35px;
+  }
+
+  .hole-by-hole-table tbody td {
+    padding: 0.35rem 0.2rem;
+    font-size: 0.65rem;
+  }
+
+  .score-cell {
+    font-size: 0.8rem;
+  }
+
+  .distance-cell {
+    font-size: 0.6rem;
+  }
+
+  .penalty-cell {
+    font-size: 0.65rem;
+  }
+
+  .subtotal-row td,
+  .total-row td {
+    padding: 0.5rem 0.2rem;
+  }
+
+  .total-label {
+    font-size: 0.7rem;
+  }
+
+  .total-value {
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,500 @@
+.journal-edit-shell {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+.journal-edit-shell .journal-edit-header {
+  margin-bottom: 32px;
+}
+
+.journal-edit-shell .journal-edit-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary, #1a1a1a);
+  margin: 0 0 8px;
+}
+
+.journal-edit-shell .journal-edit-header p {
+  color: var(--text-secondary, #666);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.journal-edit-shell .journal-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* フォームセクション */
+.journal-edit-shell .form-section {
+  background: var(--surface-card, #fff);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  overflow: visible;
+  /* Modified for CustomSelect dropdown */
+}
+
+.journal-edit-shell .form-section__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary, #1a1a1a);
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-light, #eee);
+}
+
+.journal-edit-shell .form-section__title i {
+  font-size: 1.1rem;
+  color: var(--accent-primary, #3b82f6);
+}
+
+/* フォームフィールド */
+.journal-edit-shell .form-field {
+  margin-bottom: 16px;
+}
+
+.journal-edit-shell .form-field:last-child {
+  margin-bottom: 0;
+}
+
+.journal-edit-shell .form-field label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary, #555);
+  margin-bottom: 6px;
+}
+
+.journal-edit-shell .form-field input[type="text"],
+.journal-edit-shell .form-field input[type="number"],
+.journal-edit-shell .form-field input[type="time"],
+.journal-edit-shell .form-field input[type="date"],
+.journal-edit-shell .form-field select,
+.journal-edit-shell .form-field textarea,
+.journal-edit-shell .form-field .custom-select {
+  width: 100%;
+  max-width: 100%;
+  /* Safety to prevent horizontal overflow */
+  min-width: 0;
+  /* Allows shrinking in flex/grid */
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 1px solid var(--border-light, #ddd);
+  border-radius: 10px;
+  background: var(--surface-input, #ffffff);
+  color: var(--text-primary, #1a1a1a);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  -webkit-appearance: none;
+  /* Normalize appearance on iOS */
+  appearance: none;
+  /* Standard property */
+}
+
+.journal-edit-shell .form-field input:focus,
+.journal-edit-shell .form-field select:focus,
+.journal-edit-shell .form-field textarea:focus {
+  outline: none;
+  border-color: var(--accent-primary, #3b82f6);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.journal-edit-shell .form-field textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* トグルスタイル */
+.journal-edit-shell .form-field--toggle label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-primary, #1a1a1a);
+}
+
+.journal-edit-shell .form-field--toggle input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--accent-primary, #3b82f6);
+  cursor: pointer;
+}
+
+/* グリッドレイアウト */
+.journal-edit-shell .form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.journal-edit-shell .form-grid--2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+@media (max-width: 600px) {
+  .journal-edit-shell .form-grid--2 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .journal-edit-shell .form-field input[type="time"],
+  .journal-edit-shell .form-field input[type="date"] {
+    min-height: 48px;
+    /* Easier to tap on mobile */
+  }
+}
+
+/* チェックボックスグループ */
+.journal-edit-shell .form-checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.journal-edit-shell .form-checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: var(--text-primary, #1a1a1a);
+  cursor: pointer;
+  padding: 8px 12px;
+  background: var(--surface-subtle, #f5f5f5);
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.journal-edit-shell .form-checkbox-item:hover {
+  background: var(--surface-hover, #eee);
+}
+
+.journal-edit-shell .form-checkbox-item input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent-primary, #3b82f6);
+}
+
+/* アクションボタン */
+.journal-edit-shell .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+}
+
+.journal-edit-shell .primary-btn {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.journal-edit-shell .primary-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(59, 130, 246, 0.35);
+}
+
+.journal-edit-shell .primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.journal-edit-shell .ghost-btn {
+  background: transparent;
+  color: var(--text-secondary, #666);
+  border: 1px solid var(--border-light, #ddd);
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.journal-edit-shell .ghost-btn:hover {
+  background: var(--surface-hover, #f5f5f5);
+  border-color: var(--border-medium, #ccc);
+}
+
+/* ダークモード対応 */
+@media (prefers-color-scheme: dark) {
+  .journal-edit-shell .form-section {
+    background: var(--surface-card-dark, #2a2a2a);
+  }
+
+  .journal-edit-shell .form-section__title {
+    color: var(--text-primary-dark, #f0f0f0);
+    border-bottom-color: var(--border-dark, #444);
+  }
+
+  .journal-edit-shell .form-field label {
+    color: var(--text-secondary-dark, #aaa);
+  }
+
+  .journal-edit-shell .form-field input,
+  .journal-edit-shell .form-field select,
+  .journal-edit-shell .form-field textarea {
+    background: var(--surface-input-dark, #333);
+    border-color: var(--border-dark, #444);
+    color: var(--text-primary-dark, #f0f0f0);
+  }
+
+  .journal-edit-shell .form-checkbox-item {
+    background: var(--surface-subtle-dark, #333);
+    color: var(--text-primary-dark, #f0f0f0);
+  }
+
+  .journal-edit-shell .form-checkbox-item:hover {
+    background: var(--surface-hover-dark, #3a3a3a);
+  }
+
+  .journal-edit-shell .ghost-btn {
+    color: var(--text-secondary-dark, #aaa);
+    border-color: var(--border-dark, #444);
+  }
+
+  .journal-edit-shell .ghost-btn:hover {
+    background: var(--surface-hover-dark, #333);
+  }
+}
+
+/* セクションの状態スタイル */
+.journal-edit-shell .form-section--morning {
+  border-left: 4px solid #f59e0b;
+}
+
+.journal-edit-shell .form-section--evening {
+  border-left: 4px solid #3b82f6;
+}
+
+.journal-edit-shell .form-section--completed {
+  border-color: #22c55e;
+  background: linear-gradient(to right, rgba(34, 197, 94, 0.02), transparent);
+}
+
+.journal-edit-shell .form-section--pending {
+  opacity: 0.8;
+}
+
+/* バッジスタイル */
+.journal-edit-shell .completed-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.8rem;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background-color: #dcfce7;
+  color: #166534;
+  margin-left: auto;
+  font-weight: 500;
+}
+
+.journal-edit-shell .pending-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.8rem;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background-color: #f3f4f6;
+  color: #4b5563;
+  margin-left: auto;
+  font-weight: 500;
+}
+
+/* 追加ボタン */
+.journal-edit-shell .secondary-btn {
+  background: white;
+  color: var(--text-secondary, #666);
+  border: 1px solid var(--border-medium, #ccc);
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.journal-edit-shell .secondary-btn:hover {
+  background: var(--surface-hover, #f5f5f5);
+  border-color: var(--text-secondary, #999);
+  color: var(--text-primary, #333);
+}
+
+.journal-edit-shell .complete-btn {
+  border-color: #22c55e;
+  color: #16a34a;
+  background: #f0fdf4;
+}
+
+.journal-edit-shell .complete-btn:hover {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/* ダークモード対応追加 */
+@media (prefers-color-scheme: dark) {
+  .journal-edit-shell .form-section--completed {
+    background: linear-gradient(to right, rgba(34, 197, 94, 0.05), transparent);
+  }
+
+  .journal-edit-shell .completed-badge {
+    background-color: rgba(22, 163, 74, 0.2);
+    color: #4ade80;
+  }
+
+  .journal-edit-shell .pending-badge {
+    background-color: rgba(75, 85, 99, 0.4);
+    color: #d1d5db;
+  }
+
+  .journal-edit-shell .secondary-btn {
+    background: transparent;
+    border-color: var(--border-dark, #444);
+    color: var(--text-secondary-dark, #aaa);
+  }
+
+  .journal-edit-shell .secondary-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-primary-dark, #eee);
+  }
+
+  .journal-edit-shell .complete-btn {
+    background: rgba(22, 163, 74, 0.1);
+    border-color: rgba(22, 163, 74, 0.5);
+    color: #4ade80;
+  }
+
+  .journal-edit-shell .complete-btn:hover {
+    background: rgba(22, 163, 74, 0.2);
+  }
+}
+
+/* Segmented Control (Visibility Switch) */
+.journal-edit-shell .form-segmented-control {
+  display: flex;
+  background: var(--surface-subtle, #f1f5f9);
+  padding: 4px;
+  border-radius: 12px;
+  gap: 4px;
+}
+
+.journal-edit-shell .segmented-btn {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-secondary, #64748b);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.journal-edit-shell .segmented-btn:hover {
+  color: var(--text-primary, #1e293b);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.journal-edit-shell .segmented-btn.active {
+  background: white;
+  color: var(--accent-primary, #3b82f6);
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.journal-edit-shell .field-help-text {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--text-secondary, #64748b);
+  text-align: right;
+}
+
+/* Dark Mode for Segmented Control */
+@media (prefers-color-scheme: dark) {
+  .journal-edit-shell .form-segmented-control {
+    background: var(--surface-subtle-dark, #1e293b);
+  }
+
+  .journal-edit-shell .segmented-btn {
+    color: var(--text-secondary-dark, #94a3b8);
+  }
+
+  .journal-edit-shell .segmented-btn:hover {
+    color: var(--text-primary-dark, #f1f5f9);
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .journal-edit-shell .segmented-btn.active {
+    background: var(--surface-card-dark, #334155);
+    color: var(--accent-primary, #60a5fa);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.journal-edit-shell .clickable-header {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.journal-edit-shell .clickable-header:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+  margin-left: -20px;
+  margin-right: -20px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.journal-edit-shell .clickable-header span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.journal-edit-shell .section-content {
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bold-label {
+  font-weight: 700 !important;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem !important;
+  margin-bottom: 8px;
+  color: var(--text-primary, #1a1a1a) !important;
+}

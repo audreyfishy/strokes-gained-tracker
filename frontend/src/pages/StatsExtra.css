@@ -1,0 +1,111 @@
+/* Interactive Legend Checkboxes */
+.pin-shot-legend-interactive {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  width: 100%;
+  align-items: center;
+}
+
+.pin-shot-legend-interactive .legend-title {
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-right: 0.5rem;
+}
+
+.pin-shot-legend-interactive .legend-items {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.75rem;
+  row-gap: 0.5rem;
+  justify-content: center;
+  flex: 1;
+}
+
+.heatmap-select-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.heatmap-range-select {
+  min-width: 160px;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.heatmap-select-row .chart-count {
+  margin-left: auto;
+}
+
+@media (max-width: 640px) {
+  .heatmap-select-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .heatmap-select-row .chart-count {
+    margin-left: 0;
+    text-align: right;
+  }
+}
+
+.legend-item-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: #475569;
+  cursor: pointer;
+  user-select: none;
+  padding: 4px 0;
+  transition: all 0.2s;
+}
+
+.legend-item-checkbox:hover {
+  opacity: 0.8 !important;
+}
+
+.hidden-checkbox {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.stats-table-container {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.stats-basic-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.stats-basic-table th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  background-color: #f8fafc;
+  color: #64748b;
+  font-weight: 600;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.stats-basic-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  white-space: nowrap;
+}
+
+.stats-basic-table tr:last-child td {
+  border-bottom: none;
+}

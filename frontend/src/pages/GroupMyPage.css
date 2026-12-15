@@ -1,0 +1,772 @@
+:root {
+  --surface: #f8fbff;
+  --card: #ffffff;
+  --border: rgba(15, 60, 141, 0.08);
+  --text: #0b1f33;
+  --text-muted: rgba(11, 31, 51, 0.65);
+  --accent: #0ea5e9;
+  --accent-soft: rgba(14, 165, 233, 0.12);
+  --shadow: 0 18px 40px rgba(15, 60, 141, 0.08);
+}
+
+main:has(.group-overview) {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0 calc(-1 * clamp(1rem, 5vw, 1.4rem)) 0;
+  width: calc(100% + 2 * clamp(1rem, 5vw, 1.4rem));
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+.group-overview {
+  min-height: 100%;
+  padding: clamp(1.4rem, 4vw, 2.6rem);
+  background: linear-gradient(180deg, #f8fbff 0%, #eef5ff 55%, #e7eff8 100%);
+  font-family: 'Inter', 'Noto Sans JP', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.group-overview .overview-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  width: 100%;
+}
+
+.group-overview .overview-hero__nav {
+  margin-bottom: 0.25rem;
+}
+
+.group-overview .pill-button {
+  border: 1.5px solid rgba(14, 165, 233, 0.4);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 600;
+  font-size: 0.8rem;
+  background: rgba(14, 165, 233, 0.08);
+  color: var(--accent);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.group-overview .pill-button:hover,
+.group-overview .pill-button:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(14, 165, 233, 0.15);
+}
+
+.group-overview .hero-header-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.group-overview .back-circle-btn {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(14, 165, 233, 0.3);
+  background: rgba(14, 165, 233, 0.05);
+  /* very light blue */
+  color: var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.group-overview .back-circle-btn:hover {
+  background: rgba(14, 165, 233, 0.12);
+  transform: translateX(-2px);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.1);
+}
+
+.group-overview .overview-hero__text h1 {
+  margin: 0;
+  font-size: clamp(1.4rem, 3vw, 1.75rem);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.group-overview .hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.group-overview .hero-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(15, 60, 141, 0.06);
+  font-size: 0.75rem;
+}
+
+/* ========== Hero Sections (機能ボタングループ) ========== */
+.group-overview .hero-section {
+  margin-top: 0.85rem;
+}
+
+.group-overview .hero-section__label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 0 0 0.4rem 0.25rem;
+}
+
+.group-overview .hero-section__grid {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.group-overview .hero-section__grid--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.group-overview .hero-section__grid--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.group-overview .hero-section__grid--2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* プライマリーボタンスタイル（白背景＋グラデーション枠） */
+.group-overview .hero-nav-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  padding: 0.55rem 0.4rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.68rem;
+  transition: transform 0.16s ease, box-shadow 0.18s ease;
+  background: linear-gradient(#ffffff, #ffffff) padding-box,
+    var(--btn-gradient) border-box;
+  border: 1.5px solid transparent;
+  color: var(--btn-text);
+}
+
+.group-overview .hero-nav-btn i {
+  font-size: 1rem;
+}
+
+.group-overview .hero-nav-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--btn-shadow);
+  background: linear-gradient(#f8fbff, #f8fbff) padding-box,
+    var(--btn-gradient) border-box;
+}
+
+/* Blue - グループ機能 */
+.group-overview .hero-nav-btn--blue {
+  --btn-gradient: linear-gradient(135deg, #38bdf8, #3b82f6);
+  --btn-text: #0369a1;
+  --btn-shadow: 0 8px 18px rgba(59, 130, 246, 0.2);
+}
+
+/* Green - 記録する */
+.group-overview .hero-nav-btn--green {
+  --btn-gradient: linear-gradient(135deg, #22c55e, #16a34a);
+  --btn-text: #15803d;
+  --btn-shadow: 0 8px 18px rgba(34, 197, 94, 0.2);
+}
+
+/* Purple - 個人記録の振り返り */
+.group-overview .hero-nav-btn--purple {
+  --btn-gradient: linear-gradient(135deg, #a78bfa, #7c3aed);
+  --btn-text: #6d28d9;
+  --btn-shadow: 0 8px 18px rgba(139, 92, 246, 0.2);
+}
+
+/* Orange - 管理機能 */
+.group-overview .hero-nav-btn--orange {
+  --btn-gradient: linear-gradient(135deg, #fb923c, #f97316);
+  --btn-text: #c2410c;
+  --btn-shadow: 0 8px 18px rgba(249, 115, 22, 0.2);
+}
+
+/* ========== Section Jump (ページ内リンク) ========== */
+.group-overview .section-jump {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.35rem;
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.group-overview .section-jump__btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  padding: 0.45rem 0.3rem;
+  border-radius: 8px;
+  font-size: 0.62rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  background: linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(135deg, var(--accent), #60a5fa) border-box;
+  border: 1.5px solid transparent;
+  color: var(--accent);
+}
+
+.group-overview .section-jump__btn i {
+  font-size: 0.85rem;
+}
+
+.group-overview .section-jump__btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.18);
+  background: linear-gradient(#f8fbff, #f8fbff) padding-box,
+    linear-gradient(135deg, var(--accent), #60a5fa) border-box;
+}
+
+/* ========== Overview Grid ========== */
+.group-overview .overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  width: 100%;
+}
+
+.group-overview .overview-card {
+  background: var(--card);
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.group-overview .overview-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.group-overview .overview-card--calendar {
+  grid-column: 1 / -1;
+}
+
+.group-overview .overview-card--navigation {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.group-overview .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.card-header--stacked {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.group-overview .card-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin: 0 0 0.2rem;
+}
+
+.group-overview .link-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.group-overview .link-button i {
+  font-size: 1rem;
+}
+
+.group-overview .link-button span {
+  display: inline-flex;
+  align-items: center;
+}
+
+.group-overview .goal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.group-overview .goal-item {
+  padding: 1rem;
+  border-radius: 18px;
+  background: rgba(14, 165, 233, 0.08);
+}
+
+.group-overview .goal-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0 0 0.3rem;
+}
+
+.group-overview .goal-value {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.group-overview .goal-input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.5rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 60px;
+}
+
+.group-overview .goal-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.2);
+}
+
+.group-overview .goal-edit-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+
+.group-overview .calendar-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.group-overview .calendar-controls__label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.group-overview .calendar-controls__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.group-overview .icon-button {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #fff;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  /* Changed from grid to flex for better centering control */
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.group-overview .icon-button.ghost {
+  background: rgba(14, 165, 233, 0.12);
+  border-color: transparent;
+  color: var(--accent);
+}
+
+.group-overview .calendar-month {
+  font-weight: 700;
+  min-width: 0;
+  flex: 1 1 140px;
+  text-align: center;
+  padding: 0 0.5rem;
+}
+
+.group-overview .calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.group-overview .calendar-grid--header {
+  margin-bottom: 4px;
+}
+
+.group-overview .calendar-cell {
+  aspect-ratio: 1;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+
+.group-overview .calendar-cell--header {
+  font-weight: 700;
+  background: rgba(15, 23, 42, 0.05);
+  border: none;
+}
+
+.group-overview .calendar-cell--empty {
+  background: transparent;
+  border: none;
+}
+
+.group-overview .calendar-day--today {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.group-overview .calendar-day__date {
+  font-weight: 600;
+}
+
+.group-overview .calendar-day__status {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.group-overview .calendar-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.group-overview .calendar-dot--morning {
+  background: #f97316;
+}
+
+.group-overview .calendar-dot--evening {
+  background: #0ea5e9;
+}
+
+/* クリック可能な日付セル */
+.group-overview .calendar-day--clickable {
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.group-overview .calendar-day--clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.15);
+  background: rgba(14, 165, 233, 0.06);
+}
+
+.group-overview .calendar-day--clickable:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* 日誌が記録されている日付 */
+/* データがある日付 */
+.group-overview .calendar-day--has-data {
+  border-color: var(--accent);
+  background: rgba(14, 165, 233, 0.03);
+}
+
+.group-overview .calendar-indicators {
+  display: flex;
+  gap: 3px;
+  margin-top: 4px;
+  height: 6px;
+  /* レイアウト崩れ防止 */
+}
+
+.group-overview .indicator {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.group-overview .indicator--morning {
+  background-color: #f97316;
+  /* Orange-500 */
+}
+
+.group-overview .indicator--evening {
+  background-color: #3b82f6;
+  /* Blue-500 */
+}
+
+.group-overview .indicator--round {
+  background-color: #10b981;
+  /* Emerald-500 */
+}
+
+.group-overview .calendar-day--clickable:active {
+  transform: scale(0.98);
+  background: rgba(14, 165, 233, 0.1);
+}
+
+@media (max-width: 600px) {
+  .group-overview .calendar-controls {
+    align-items: stretch;
+  }
+
+  .group-overview .calendar-controls__actions {
+    justify-content: space-between;
+  }
+
+  .group-overview .calendar-month {
+    flex: 1 1 auto;
+    font-size: 0.95rem;
+  }
+
+  .group-overview .icon-button {
+    width: 34px;
+    height: 34px;
+  }
+
+  .group-overview .overview-anchor-nav {
+    flex-direction: column;
+  }
+
+  .group-overview .anchor-chip {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.group-overview .condition-legend {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.group-overview .legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.group-overview .state-card {
+  padding: 2rem;
+  text-align: center;
+  border-radius: 20px;
+  border: 1px dashed rgba(100, 116, 139, 0.5);
+  color: var(--text-muted);
+}
+
+.group-overview .summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.group-overview .summary-tile {
+  padding: 1rem;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.03);
+}
+
+.group-overview .muted-label {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.group-overview .summary-value {
+  margin: 0.4rem 0 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.group-overview .alert-banner {
+  padding: 1rem 1.25rem;
+  border-radius: 18px;
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .group-overview .overview-hero {
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .group-overview {
+    padding: 1rem;
+  }
+
+  .group-overview .overview-card {
+    padding: 1rem;
+  }
+
+  .group-overview .hero-quick-nav {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Alert Card */
+.group-overview .alert-card {
+  grid-column: 1 / -1;
+  background-color: #fff4f4;
+  /* red-50 equivalent */
+  border: 1px solid #fee2e2;
+  border-left: 4px solid #ef4444;
+  /* red-500 */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: auto;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  /* Critical fix: Override user card column direction */
+}
+
+.group-overview .alert-card:hover {
+  background-color: #fef2f2;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(239, 68, 68, 0.1);
+}
+
+.group-overview .alert-content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.group-overview .alert-content i {
+  font-size: 1.2rem;
+  color: #ef4444;
+  flex-shrink: 0;
+}
+
+.group-overview .alert-content div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.group-overview .alert-content h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #991b1b;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.group-overview .alert-content p {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #b91c1c;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.group-overview .alert-card .create-btn {
+  background: #fee2e2;
+  color: #ef4444;
+  border: none;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-left: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.group-overview .alert-card:hover .create-btn {
+  background: #fecaca;
+  color: #b91c1c;
+}
+
+.group-overview .review-sections-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.group-overview .review-section-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.group-overview .review-section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin: 0 0 0.2rem 0.2rem;
+  border-left: 3px solid var(--accent);
+  padding-left: 0.5rem;
+}
+
+/* Gray out upcoming buttons */
+.group-overview .hero-nav-btn.is-upcoming {
+  filter: grayscale(100%);
+  background: rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.1);
+  color: var(--text-muted);
+}

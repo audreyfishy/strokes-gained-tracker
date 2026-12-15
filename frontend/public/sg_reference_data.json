@@ -1,0 +1,2142 @@
+[
+  {
+    "distance": 1,
+    "lie": "fairway",
+    "expected_strokes": 2.2
+  },
+  {
+    "distance": 8,
+    "lie": "fairway",
+    "expected_strokes": 2.25
+  },
+  {
+    "distance": 15,
+    "lie": "fairway",
+    "expected_strokes": 2.3
+  },
+  {
+    "distance": 20,
+    "lie": "fairway",
+    "expected_strokes": 2.4
+  },
+  {
+    "distance": 25,
+    "lie": "fairway",
+    "expected_strokes": 2.45
+  },
+  {
+    "distance": 30,
+    "lie": "fairway",
+    "expected_strokes": 2.5
+  },
+  {
+    "distance": 35,
+    "lie": "fairway",
+    "expected_strokes": 2.55
+  },
+  {
+    "distance": 40,
+    "lie": "fairway",
+    "expected_strokes": 2.6
+  },
+  {
+    "distance": 45,
+    "lie": "fairway",
+    "expected_strokes": 2.62
+  },
+  {
+    "distance": 50,
+    "lie": "fairway",
+    "expected_strokes": 2.65
+  },
+  {
+    "distance": 55,
+    "lie": "fairway",
+    "expected_strokes": 2.67
+  },
+  {
+    "distance": 60,
+    "lie": "fairway",
+    "expected_strokes": 2.7
+  },
+  {
+    "distance": 65,
+    "lie": "fairway",
+    "expected_strokes": 2.72
+  },
+  {
+    "distance": 70,
+    "lie": "fairway",
+    "expected_strokes": 2.73
+  },
+  {
+    "distance": 75,
+    "lie": "fairway",
+    "expected_strokes": 2.74
+  },
+  {
+    "distance": 80,
+    "lie": "fairway",
+    "expected_strokes": 2.75
+  },
+  {
+    "distance": 85,
+    "lie": "fairway",
+    "expected_strokes": 2.77
+  },
+  {
+    "distance": 90,
+    "lie": "fairway",
+    "expected_strokes": 2.78
+  },
+  {
+    "distance": 95,
+    "lie": "fairway",
+    "expected_strokes": 2.79
+  },
+  {
+    "distance": 100,
+    "lie": "fairway",
+    "expected_strokes": 2.8
+  },
+  {
+    "distance": 105,
+    "lie": "fairway",
+    "expected_strokes": 2.81
+  },
+  {
+    "distance": 110,
+    "lie": "fairway",
+    "expected_strokes": 2.83
+  },
+  {
+    "distance": 115,
+    "lie": "fairway",
+    "expected_strokes": 2.84
+  },
+  {
+    "distance": 120,
+    "lie": "fairway",
+    "expected_strokes": 2.85
+  },
+  {
+    "distance": 125,
+    "lie": "fairway",
+    "expected_strokes": 2.86
+  },
+  {
+    "distance": 130,
+    "lie": "fairway",
+    "expected_strokes": 2.88
+  },
+  {
+    "distance": 135,
+    "lie": "fairway",
+    "expected_strokes": 2.9
+  },
+  {
+    "distance": 140,
+    "lie": "fairway",
+    "expected_strokes": 2.91
+  },
+  {
+    "distance": 145,
+    "lie": "fairway",
+    "expected_strokes": 2.93
+  },
+  {
+    "distance": 150,
+    "lie": "fairway",
+    "expected_strokes": 2.95
+  },
+  {
+    "distance": 155,
+    "lie": "fairway",
+    "expected_strokes": 2.97
+  },
+  {
+    "distance": 160,
+    "lie": "fairway",
+    "expected_strokes": 2.98
+  },
+  {
+    "distance": 165,
+    "lie": "fairway",
+    "expected_strokes": 3.0
+  },
+  {
+    "distance": 170,
+    "lie": "fairway",
+    "expected_strokes": 3.03
+  },
+  {
+    "distance": 175,
+    "lie": "fairway",
+    "expected_strokes": 3.06
+  },
+  {
+    "distance": 180,
+    "lie": "fairway",
+    "expected_strokes": 3.08
+  },
+  {
+    "distance": 185,
+    "lie": "fairway",
+    "expected_strokes": 3.11
+  },
+  {
+    "distance": 190,
+    "lie": "fairway",
+    "expected_strokes": 3.13
+  },
+  {
+    "distance": 195,
+    "lie": "fairway",
+    "expected_strokes": 3.16
+  },
+  {
+    "distance": 200,
+    "lie": "fairway",
+    "expected_strokes": 3.19
+  },
+  {
+    "distance": 205,
+    "lie": "fairway",
+    "expected_strokes": 3.22
+  },
+  {
+    "distance": 210,
+    "lie": "fairway",
+    "expected_strokes": 3.26
+  },
+  {
+    "distance": 215,
+    "lie": "fairway",
+    "expected_strokes": 3.29
+  },
+  {
+    "distance": 220,
+    "lie": "fairway",
+    "expected_strokes": 3.32
+  },
+  {
+    "distance": 225,
+    "lie": "fairway",
+    "expected_strokes": 3.35
+  },
+  {
+    "distance": 230,
+    "lie": "fairway",
+    "expected_strokes": 3.39
+  },
+  {
+    "distance": 235,
+    "lie": "fairway",
+    "expected_strokes": 3.42
+  },
+  {
+    "distance": 240,
+    "lie": "fairway",
+    "expected_strokes": 3.45
+  },
+  {
+    "distance": 245,
+    "lie": "fairway",
+    "expected_strokes": 3.49
+  },
+  {
+    "distance": 250,
+    "lie": "fairway",
+    "expected_strokes": 3.52
+  },
+  {
+    "distance": 255,
+    "lie": "fairway",
+    "expected_strokes": 3.55
+  },
+  {
+    "distance": 260,
+    "lie": "fairway",
+    "expected_strokes": 3.58
+  },
+  {
+    "distance": 265,
+    "lie": "fairway",
+    "expected_strokes": 3.6
+  },
+  {
+    "distance": 270,
+    "lie": "fairway",
+    "expected_strokes": 3.63
+  },
+  {
+    "distance": 275,
+    "lie": "fairway",
+    "expected_strokes": 3.66
+  },
+  {
+    "distance": 280,
+    "lie": "fairway",
+    "expected_strokes": 3.69
+  },
+  {
+    "distance": 285,
+    "lie": "fairway",
+    "expected_strokes": 3.71
+  },
+  {
+    "distance": 290,
+    "lie": "fairway",
+    "expected_strokes": 3.74
+  },
+  {
+    "distance": 295,
+    "lie": "fairway",
+    "expected_strokes": 3.76
+  },
+  {
+    "distance": 300,
+    "lie": "fairway",
+    "expected_strokes": 3.78
+  },
+  {
+    "distance": 310,
+    "lie": "fairway",
+    "expected_strokes": 3.81
+  },
+  {
+    "distance": 320,
+    "lie": "fairway",
+    "expected_strokes": 3.84
+  },
+  {
+    "distance": 330,
+    "lie": "fairway",
+    "expected_strokes": 3.86
+  },
+  {
+    "distance": 340,
+    "lie": "fairway",
+    "expected_strokes": 3.88
+  },
+  {
+    "distance": 350,
+    "lie": "fairway",
+    "expected_strokes": 3.92
+  },
+  {
+    "distance": 360,
+    "lie": "fairway",
+    "expected_strokes": 3.95
+  },
+  {
+    "distance": 370,
+    "lie": "fairway",
+    "expected_strokes": 3.99
+  },
+  {
+    "distance": 380,
+    "lie": "fairway",
+    "expected_strokes": 4.03
+  },
+  {
+    "distance": 390,
+    "lie": "fairway",
+    "expected_strokes": 4.07
+  },
+  {
+    "distance": 400,
+    "lie": "fairway",
+    "expected_strokes": 4.11
+  },
+  {
+    "distance": 410,
+    "lie": "fairway",
+    "expected_strokes": 4.13
+  },
+  {
+    "distance": 420,
+    "lie": "fairway",
+    "expected_strokes": 4.15
+  },
+  {
+    "distance": 430,
+    "lie": "fairway",
+    "expected_strokes": 4.18
+  },
+  {
+    "distance": 440,
+    "lie": "fairway",
+    "expected_strokes": 4.2
+  },
+  {
+    "distance": 450,
+    "lie": "fairway",
+    "expected_strokes": 4.25
+  },
+  {
+    "distance": 460,
+    "lie": "fairway",
+    "expected_strokes": 4.29
+  },
+  {
+    "distance": 470,
+    "lie": "fairway",
+    "expected_strokes": 4.35
+  },
+  {
+    "distance": 480,
+    "lie": "fairway",
+    "expected_strokes": 4.4
+  },
+  {
+    "distance": 490,
+    "lie": "fairway",
+    "expected_strokes": 4.46
+  },
+  {
+    "distance": 500,
+    "lie": "fairway",
+    "expected_strokes": 4.53
+  },
+  {
+    "distance": 510,
+    "lie": "fairway",
+    "expected_strokes": 4.69
+  },
+  {
+    "distance": 520,
+    "lie": "fairway",
+    "expected_strokes": 4.85
+  },
+  {
+    "distance": 530,
+    "lie": "fairway",
+    "expected_strokes": 4.91
+  },
+  {
+    "distance": 540,
+    "lie": "fairway",
+    "expected_strokes": 4.97
+  },
+  {
+    "distance": 550,
+    "lie": "fairway",
+    "expected_strokes": 5.01
+  },
+  {
+    "distance": 560,
+    "lie": "fairway",
+    "expected_strokes": 5.05
+  },
+  {
+    "distance": 570,
+    "lie": "fairway",
+    "expected_strokes": 5.07
+  },
+  {
+    "distance": 580,
+    "lie": "fairway",
+    "expected_strokes": 5.1
+  },
+  {
+    "distance": 590,
+    "lie": "fairway",
+    "expected_strokes": 5.12
+  },
+  {
+    "distance": 600,
+    "lie": "fairway",
+    "expected_strokes": 5.13
+  },
+  {
+    "distance": 1,
+    "lie": "green",
+    "expected_strokes": 1.0
+  },
+  {
+    "distance": 3,
+    "lie": "green",
+    "expected_strokes": 1.04
+  },
+  {
+    "distance": 4,
+    "lie": "green",
+    "expected_strokes": 1.13
+  },
+  {
+    "distance": 5,
+    "lie": "green",
+    "expected_strokes": 1.23
+  },
+  {
+    "distance": 6,
+    "lie": "green",
+    "expected_strokes": 1.34
+  },
+  {
+    "distance": 7,
+    "lie": "green",
+    "expected_strokes": 1.42
+  },
+  {
+    "distance": 8,
+    "lie": "green",
+    "expected_strokes": 1.5
+  },
+  {
+    "distance": 9,
+    "lie": "green",
+    "expected_strokes": 1.56
+  },
+  {
+    "distance": 10,
+    "lie": "green",
+    "expected_strokes": 1.61
+  },
+  {
+    "distance": 15,
+    "lie": "green",
+    "expected_strokes": 1.78
+  },
+  {
+    "distance": 20,
+    "lie": "green",
+    "expected_strokes": 1.87
+  },
+  {
+    "distance": 30,
+    "lie": "green",
+    "expected_strokes": 1.98
+  },
+  {
+    "distance": 40,
+    "lie": "green",
+    "expected_strokes": 2.06
+  },
+  {
+    "distance": 50,
+    "lie": "green",
+    "expected_strokes": 2.14
+  },
+  {
+    "distance": 60,
+    "lie": "green",
+    "expected_strokes": 2.21
+  },
+  {
+    "distance": 90,
+    "lie": "green",
+    "expected_strokes": 2.4
+  },
+  {
+    "distance": 100,
+    "lie": "recovery",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 105,
+    "lie": "recovery",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 110,
+    "lie": "recovery",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 115,
+    "lie": "recovery",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 120,
+    "lie": "recovery",
+    "expected_strokes": 3.78
+  },
+  {
+    "distance": 125,
+    "lie": "recovery",
+    "expected_strokes": 3.78
+  },
+  {
+    "distance": 130,
+    "lie": "recovery",
+    "expected_strokes": 3.78
+  },
+  {
+    "distance": 135,
+    "lie": "recovery",
+    "expected_strokes": 3.78
+  },
+  {
+    "distance": 140,
+    "lie": "recovery",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 145,
+    "lie": "recovery",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 150,
+    "lie": "recovery",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 155,
+    "lie": "recovery",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 160,
+    "lie": "recovery",
+    "expected_strokes": 3.81
+  },
+  {
+    "distance": 165,
+    "lie": "recovery",
+    "expected_strokes": 3.81
+  },
+  {
+    "distance": 170,
+    "lie": "recovery",
+    "expected_strokes": 3.81
+  },
+  {
+    "distance": 175,
+    "lie": "recovery",
+    "expected_strokes": 3.81
+  },
+  {
+    "distance": 180,
+    "lie": "recovery",
+    "expected_strokes": 3.82
+  },
+  {
+    "distance": 185,
+    "lie": "recovery",
+    "expected_strokes": 3.83
+  },
+  {
+    "distance": 190,
+    "lie": "recovery",
+    "expected_strokes": 3.84
+  },
+  {
+    "distance": 195,
+    "lie": "recovery",
+    "expected_strokes": 3.86
+  },
+  {
+    "distance": 200,
+    "lie": "recovery",
+    "expected_strokes": 3.87
+  },
+  {
+    "distance": 205,
+    "lie": "recovery",
+    "expected_strokes": 3.88
+  },
+  {
+    "distance": 210,
+    "lie": "recovery",
+    "expected_strokes": 3.89
+  },
+  {
+    "distance": 215,
+    "lie": "recovery",
+    "expected_strokes": 3.91
+  },
+  {
+    "distance": 220,
+    "lie": "recovery",
+    "expected_strokes": 3.92
+  },
+  {
+    "distance": 225,
+    "lie": "recovery",
+    "expected_strokes": 3.94
+  },
+  {
+    "distance": 230,
+    "lie": "recovery",
+    "expected_strokes": 3.95
+  },
+  {
+    "distance": 235,
+    "lie": "recovery",
+    "expected_strokes": 3.96
+  },
+  {
+    "distance": 240,
+    "lie": "recovery",
+    "expected_strokes": 3.97
+  },
+  {
+    "distance": 245,
+    "lie": "recovery",
+    "expected_strokes": 3.99
+  },
+  {
+    "distance": 250,
+    "lie": "recovery",
+    "expected_strokes": 4.0
+  },
+  {
+    "distance": 255,
+    "lie": "recovery",
+    "expected_strokes": 4.02
+  },
+  {
+    "distance": 260,
+    "lie": "recovery",
+    "expected_strokes": 4.03
+  },
+  {
+    "distance": 265,
+    "lie": "recovery",
+    "expected_strokes": 4.05
+  },
+  {
+    "distance": 270,
+    "lie": "recovery",
+    "expected_strokes": 4.07
+  },
+  {
+    "distance": 275,
+    "lie": "recovery",
+    "expected_strokes": 4.08
+  },
+  {
+    "distance": 280,
+    "lie": "recovery",
+    "expected_strokes": 4.1
+  },
+  {
+    "distance": 285,
+    "lie": "recovery",
+    "expected_strokes": 4.12
+  },
+  {
+    "distance": 290,
+    "lie": "recovery",
+    "expected_strokes": 4.15
+  },
+  {
+    "distance": 295,
+    "lie": "recovery",
+    "expected_strokes": 4.18
+  },
+  {
+    "distance": 300,
+    "lie": "recovery",
+    "expected_strokes": 4.2
+  },
+  {
+    "distance": 310,
+    "lie": "recovery",
+    "expected_strokes": 4.25
+  },
+  {
+    "distance": 320,
+    "lie": "recovery",
+    "expected_strokes": 4.31
+  },
+  {
+    "distance": 330,
+    "lie": "recovery",
+    "expected_strokes": 4.38
+  },
+  {
+    "distance": 340,
+    "lie": "recovery",
+    "expected_strokes": 4.44
+  },
+  {
+    "distance": 350,
+    "lie": "recovery",
+    "expected_strokes": 4.5
+  },
+  {
+    "distance": 360,
+    "lie": "recovery",
+    "expected_strokes": 4.56
+  },
+  {
+    "distance": 370,
+    "lie": "recovery",
+    "expected_strokes": 4.61
+  },
+  {
+    "distance": 380,
+    "lie": "recovery",
+    "expected_strokes": 4.66
+  },
+  {
+    "distance": 390,
+    "lie": "recovery",
+    "expected_strokes": 4.71
+  },
+  {
+    "distance": 400,
+    "lie": "recovery",
+    "expected_strokes": 4.75
+  },
+  {
+    "distance": 410,
+    "lie": "recovery",
+    "expected_strokes": 4.77
+  },
+  {
+    "distance": 420,
+    "lie": "recovery",
+    "expected_strokes": 4.79
+  },
+  {
+    "distance": 430,
+    "lie": "recovery",
+    "expected_strokes": 4.81
+  },
+  {
+    "distance": 440,
+    "lie": "recovery",
+    "expected_strokes": 4.84
+  },
+  {
+    "distance": 450,
+    "lie": "recovery",
+    "expected_strokes": 4.88
+  },
+  {
+    "distance": 460,
+    "lie": "recovery",
+    "expected_strokes": 4.93
+  },
+  {
+    "distance": 470,
+    "lie": "recovery",
+    "expected_strokes": 4.98
+  },
+  {
+    "distance": 480,
+    "lie": "recovery",
+    "expected_strokes": 5.04
+  },
+  {
+    "distance": 490,
+    "lie": "recovery",
+    "expected_strokes": 5.11
+  },
+  {
+    "distance": 500,
+    "lie": "recovery",
+    "expected_strokes": 5.17
+  },
+  {
+    "distance": 510,
+    "lie": "recovery",
+    "expected_strokes": 5.23
+  },
+  {
+    "distance": 520,
+    "lie": "recovery",
+    "expected_strokes": 5.3
+  },
+  {
+    "distance": 530,
+    "lie": "recovery",
+    "expected_strokes": 5.36
+  },
+  {
+    "distance": 540,
+    "lie": "recovery",
+    "expected_strokes": 5.42
+  },
+  {
+    "distance": 550,
+    "lie": "recovery",
+    "expected_strokes": 5.46
+  },
+  {
+    "distance": 560,
+    "lie": "recovery",
+    "expected_strokes": 5.5
+  },
+  {
+    "distance": 570,
+    "lie": "recovery",
+    "expected_strokes": 5.53
+  },
+  {
+    "distance": 580,
+    "lie": "recovery",
+    "expected_strokes": 5.55
+  },
+  {
+    "distance": 590,
+    "lie": "recovery",
+    "expected_strokes": 5.56
+  },
+  {
+    "distance": 600,
+    "lie": "recovery",
+    "expected_strokes": 5.58
+  },
+  {
+    "distance": 1,
+    "lie": "rough",
+    "expected_strokes": 2.49
+  },
+  {
+    "distance": 8,
+    "lie": "rough",
+    "expected_strokes": 2.52
+  },
+  {
+    "distance": 15,
+    "lie": "rough",
+    "expected_strokes": 2.54
+  },
+  {
+    "distance": 20,
+    "lie": "rough",
+    "expected_strokes": 2.59
+  },
+  {
+    "distance": 25,
+    "lie": "rough",
+    "expected_strokes": 2.64
+  },
+  {
+    "distance": 30,
+    "lie": "rough",
+    "expected_strokes": 2.69
+  },
+  {
+    "distance": 35,
+    "lie": "rough",
+    "expected_strokes": 2.74
+  },
+  {
+    "distance": 40,
+    "lie": "rough",
+    "expected_strokes": 2.78
+  },
+  {
+    "distance": 45,
+    "lie": "rough",
+    "expected_strokes": 2.82
+  },
+  {
+    "distance": 50,
+    "lie": "rough",
+    "expected_strokes": 2.85
+  },
+  {
+    "distance": 55,
+    "lie": "rough",
+    "expected_strokes": 2.88
+  },
+  {
+    "distance": 60,
+    "lie": "rough",
+    "expected_strokes": 2.91
+  },
+  {
+    "distance": 65,
+    "lie": "rough",
+    "expected_strokes": 2.92
+  },
+  {
+    "distance": 70,
+    "lie": "rough",
+    "expected_strokes": 2.93
+  },
+  {
+    "distance": 75,
+    "lie": "rough",
+    "expected_strokes": 2.95
+  },
+  {
+    "distance": 80,
+    "lie": "rough",
+    "expected_strokes": 2.96
+  },
+  {
+    "distance": 85,
+    "lie": "rough",
+    "expected_strokes": 2.97
+  },
+  {
+    "distance": 90,
+    "lie": "rough",
+    "expected_strokes": 2.99
+  },
+  {
+    "distance": 95,
+    "lie": "rough",
+    "expected_strokes": 3.01
+  },
+  {
+    "distance": 100,
+    "lie": "rough",
+    "expected_strokes": 3.02
+  },
+  {
+    "distance": 105,
+    "lie": "rough",
+    "expected_strokes": 3.03
+  },
+  {
+    "distance": 110,
+    "lie": "rough",
+    "expected_strokes": 3.04
+  },
+  {
+    "distance": 115,
+    "lie": "rough",
+    "expected_strokes": 3.06
+  },
+  {
+    "distance": 120,
+    "lie": "rough",
+    "expected_strokes": 3.08
+  },
+  {
+    "distance": 125,
+    "lie": "rough",
+    "expected_strokes": 3.09
+  },
+  {
+    "distance": 130,
+    "lie": "rough",
+    "expected_strokes": 3.11
+  },
+  {
+    "distance": 135,
+    "lie": "rough",
+    "expected_strokes": 3.13
+  },
+  {
+    "distance": 140,
+    "lie": "rough",
+    "expected_strokes": 3.15
+  },
+  {
+    "distance": 145,
+    "lie": "rough",
+    "expected_strokes": 3.17
+  },
+  {
+    "distance": 150,
+    "lie": "rough",
+    "expected_strokes": 3.19
+  },
+  {
+    "distance": 155,
+    "lie": "rough",
+    "expected_strokes": 3.21
+  },
+  {
+    "distance": 160,
+    "lie": "rough",
+    "expected_strokes": 3.23
+  },
+  {
+    "distance": 165,
+    "lie": "rough",
+    "expected_strokes": 3.25
+  },
+  {
+    "distance": 170,
+    "lie": "rough",
+    "expected_strokes": 3.27
+  },
+  {
+    "distance": 175,
+    "lie": "rough",
+    "expected_strokes": 3.29
+  },
+  {
+    "distance": 180,
+    "lie": "rough",
+    "expected_strokes": 3.31
+  },
+  {
+    "distance": 185,
+    "lie": "rough",
+    "expected_strokes": 3.34
+  },
+  {
+    "distance": 190,
+    "lie": "rough",
+    "expected_strokes": 3.37
+  },
+  {
+    "distance": 195,
+    "lie": "rough",
+    "expected_strokes": 3.4
+  },
+  {
+    "distance": 200,
+    "lie": "rough",
+    "expected_strokes": 3.42
+  },
+  {
+    "distance": 205,
+    "lie": "rough",
+    "expected_strokes": 3.45
+  },
+  {
+    "distance": 210,
+    "lie": "rough",
+    "expected_strokes": 3.48
+  },
+  {
+    "distance": 215,
+    "lie": "rough",
+    "expected_strokes": 3.5
+  },
+  {
+    "distance": 220,
+    "lie": "rough",
+    "expected_strokes": 3.53
+  },
+  {
+    "distance": 225,
+    "lie": "rough",
+    "expected_strokes": 3.67
+  },
+  {
+    "distance": 230,
+    "lie": "rough",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 235,
+    "lie": "rough",
+    "expected_strokes": 3.72
+  },
+  {
+    "distance": 240,
+    "lie": "rough",
+    "expected_strokes": 3.64
+  },
+  {
+    "distance": 245,
+    "lie": "rough",
+    "expected_strokes": 3.67
+  },
+  {
+    "distance": 250,
+    "lie": "rough",
+    "expected_strokes": 3.69
+  },
+  {
+    "distance": 255,
+    "lie": "rough",
+    "expected_strokes": 3.71
+  },
+  {
+    "distance": 260,
+    "lie": "rough",
+    "expected_strokes": 3.74
+  },
+  {
+    "distance": 265,
+    "lie": "rough",
+    "expected_strokes": 3.76
+  },
+  {
+    "distance": 270,
+    "lie": "rough",
+    "expected_strokes": 3.78
+  },
+  {
+    "distance": 275,
+    "lie": "rough",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 280,
+    "lie": "rough",
+    "expected_strokes": 3.83
+  },
+  {
+    "distance": 285,
+    "lie": "rough",
+    "expected_strokes": 3.85
+  },
+  {
+    "distance": 290,
+    "lie": "rough",
+    "expected_strokes": 3.87
+  },
+  {
+    "distance": 295,
+    "lie": "rough",
+    "expected_strokes": 3.88
+  },
+  {
+    "distance": 300,
+    "lie": "rough",
+    "expected_strokes": 3.9
+  },
+  {
+    "distance": 310,
+    "lie": "rough",
+    "expected_strokes": 3.92
+  },
+  {
+    "distance": 320,
+    "lie": "rough",
+    "expected_strokes": 3.95
+  },
+  {
+    "distance": 330,
+    "lie": "rough",
+    "expected_strokes": 3.98
+  },
+  {
+    "distance": 340,
+    "lie": "rough",
+    "expected_strokes": 4.02
+  },
+  {
+    "distance": 350,
+    "lie": "rough",
+    "expected_strokes": 4.06
+  },
+  {
+    "distance": 360,
+    "lie": "rough",
+    "expected_strokes": 4.11
+  },
+  {
+    "distance": 370,
+    "lie": "rough",
+    "expected_strokes": 4.16
+  },
+  {
+    "distance": 380,
+    "lie": "rough",
+    "expected_strokes": 4.21
+  },
+  {
+    "distance": 390,
+    "lie": "rough",
+    "expected_strokes": 4.25
+  },
+  {
+    "distance": 400,
+    "lie": "rough",
+    "expected_strokes": 4.3
+  },
+  {
+    "distance": 410,
+    "lie": "rough",
+    "expected_strokes": 4.32
+  },
+  {
+    "distance": 420,
+    "lie": "rough",
+    "expected_strokes": 4.34
+  },
+  {
+    "distance": 430,
+    "lie": "rough",
+    "expected_strokes": 4.37
+  },
+  {
+    "distance": 440,
+    "lie": "rough",
+    "expected_strokes": 4.39
+  },
+  {
+    "distance": 450,
+    "lie": "rough",
+    "expected_strokes": 4.44
+  },
+  {
+    "distance": 460,
+    "lie": "rough",
+    "expected_strokes": 4.48
+  },
+  {
+    "distance": 470,
+    "lie": "rough",
+    "expected_strokes": 4.54
+  },
+  {
+    "distance": 480,
+    "lie": "rough",
+    "expected_strokes": 4.59
+  },
+  {
+    "distance": 490,
+    "lie": "rough",
+    "expected_strokes": 4.65
+  },
+  {
+    "distance": 500,
+    "lie": "rough",
+    "expected_strokes": 4.72
+  },
+  {
+    "distance": 510,
+    "lie": "rough",
+    "expected_strokes": 4.79
+  },
+  {
+    "distance": 520,
+    "lie": "rough",
+    "expected_strokes": 4.85
+  },
+  {
+    "distance": 530,
+    "lie": "rough",
+    "expected_strokes": 4.91
+  },
+  {
+    "distance": 540,
+    "lie": "rough",
+    "expected_strokes": 4.97
+  },
+  {
+    "distance": 550,
+    "lie": "rough",
+    "expected_strokes": 5.01
+  },
+  {
+    "distance": 560,
+    "lie": "rough",
+    "expected_strokes": 5.05
+  },
+  {
+    "distance": 570,
+    "lie": "rough",
+    "expected_strokes": 5.07
+  },
+  {
+    "distance": 580,
+    "lie": "rough",
+    "expected_strokes": 5.1
+  },
+  {
+    "distance": 590,
+    "lie": "rough",
+    "expected_strokes": 5.12
+  },
+  {
+    "distance": 600,
+    "lie": "rough",
+    "expected_strokes": 5.13
+  },
+  {
+    "distance": 1,
+    "lie": "sand",
+    "expected_strokes": 2.41
+  },
+  {
+    "distance": 8,
+    "lie": "sand",
+    "expected_strokes": 2.44
+  },
+  {
+    "distance": 15,
+    "lie": "sand",
+    "expected_strokes": 2.47
+  },
+  {
+    "distance": 20,
+    "lie": "sand",
+    "expected_strokes": 2.53
+  },
+  {
+    "distance": 25,
+    "lie": "sand",
+    "expected_strokes": 2.59
+  },
+  {
+    "distance": 30,
+    "lie": "sand",
+    "expected_strokes": 2.67
+  },
+  {
+    "distance": 35,
+    "lie": "sand",
+    "expected_strokes": 2.76
+  },
+  {
+    "distance": 40,
+    "lie": "sand",
+    "expected_strokes": 2.82
+  },
+  {
+    "distance": 45,
+    "lie": "sand",
+    "expected_strokes": 2.9
+  },
+  {
+    "distance": 50,
+    "lie": "sand",
+    "expected_strokes": 2.98
+  },
+  {
+    "distance": 55,
+    "lie": "sand",
+    "expected_strokes": 3.07
+  },
+  {
+    "distance": 60,
+    "lie": "sand",
+    "expected_strokes": 3.15
+  },
+  {
+    "distance": 65,
+    "lie": "sand",
+    "expected_strokes": 3.17
+  },
+  {
+    "distance": 70,
+    "lie": "sand",
+    "expected_strokes": 3.19
+  },
+  {
+    "distance": 75,
+    "lie": "sand",
+    "expected_strokes": 3.22
+  },
+  {
+    "distance": 80,
+    "lie": "sand",
+    "expected_strokes": 3.24
+  },
+  {
+    "distance": 85,
+    "lie": "sand",
+    "expected_strokes": 3.24
+  },
+  {
+    "distance": 90,
+    "lie": "sand",
+    "expected_strokes": 3.23
+  },
+  {
+    "distance": 95,
+    "lie": "sand",
+    "expected_strokes": 3.23
+  },
+  {
+    "distance": 100,
+    "lie": "sand",
+    "expected_strokes": 3.23
+  },
+  {
+    "distance": 105,
+    "lie": "sand",
+    "expected_strokes": 3.23
+  },
+  {
+    "distance": 110,
+    "lie": "sand",
+    "expected_strokes": 3.22
+  },
+  {
+    "distance": 115,
+    "lie": "sand",
+    "expected_strokes": 3.21
+  },
+  {
+    "distance": 120,
+    "lie": "sand",
+    "expected_strokes": 3.21
+  },
+  {
+    "distance": 125,
+    "lie": "sand",
+    "expected_strokes": 3.21
+  },
+  {
+    "distance": 130,
+    "lie": "sand",
+    "expected_strokes": 3.21
+  },
+  {
+    "distance": 135,
+    "lie": "sand",
+    "expected_strokes": 3.22
+  },
+  {
+    "distance": 140,
+    "lie": "sand",
+    "expected_strokes": 3.22
+  },
+  {
+    "distance": 145,
+    "lie": "sand",
+    "expected_strokes": 3.23
+  },
+  {
+    "distance": 150,
+    "lie": "sand",
+    "expected_strokes": 3.25
+  },
+  {
+    "distance": 155,
+    "lie": "sand",
+    "expected_strokes": 3.26
+  },
+  {
+    "distance": 160,
+    "lie": "sand",
+    "expected_strokes": 3.28
+  },
+  {
+    "distance": 165,
+    "lie": "sand",
+    "expected_strokes": 3.3
+  },
+  {
+    "distance": 170,
+    "lie": "sand",
+    "expected_strokes": 3.33
+  },
+  {
+    "distance": 175,
+    "lie": "sand",
+    "expected_strokes": 3.36
+  },
+  {
+    "distance": 180,
+    "lie": "sand",
+    "expected_strokes": 3.4
+  },
+  {
+    "distance": 185,
+    "lie": "sand",
+    "expected_strokes": 3.43
+  },
+  {
+    "distance": 190,
+    "lie": "sand",
+    "expected_strokes": 3.47
+  },
+  {
+    "distance": 195,
+    "lie": "sand",
+    "expected_strokes": 3.51
+  },
+  {
+    "distance": 200,
+    "lie": "sand",
+    "expected_strokes": 3.55
+  },
+  {
+    "distance": 205,
+    "lie": "sand",
+    "expected_strokes": 3.58
+  },
+  {
+    "distance": 210,
+    "lie": "sand",
+    "expected_strokes": 3.62
+  },
+  {
+    "distance": 215,
+    "lie": "sand",
+    "expected_strokes": 3.66
+  },
+  {
+    "distance": 220,
+    "lie": "sand",
+    "expected_strokes": 3.7
+  },
+  {
+    "distance": 225,
+    "lie": "sand",
+    "expected_strokes": 3.74
+  },
+  {
+    "distance": 230,
+    "lie": "sand",
+    "expected_strokes": 3.77
+  },
+  {
+    "distance": 235,
+    "lie": "sand",
+    "expected_strokes": 3.8
+  },
+  {
+    "distance": 240,
+    "lie": "sand",
+    "expected_strokes": 3.84
+  },
+  {
+    "distance": 245,
+    "lie": "sand",
+    "expected_strokes": 3.86
+  },
+  {
+    "distance": 250,
+    "lie": "sand",
+    "expected_strokes": 3.88
+  },
+  {
+    "distance": 255,
+    "lie": "sand",
+    "expected_strokes": 3.91
+  },
+  {
+    "distance": 260,
+    "lie": "sand",
+    "expected_strokes": 3.93
+  },
+  {
+    "distance": 265,
+    "lie": "sand",
+    "expected_strokes": 3.95
+  },
+  {
+    "distance": 270,
+    "lie": "sand",
+    "expected_strokes": 3.96
+  },
+  {
+    "distance": 275,
+    "lie": "sand",
+    "expected_strokes": 3.98
+  },
+  {
+    "distance": 280,
+    "lie": "sand",
+    "expected_strokes": 4.0
+  },
+  {
+    "distance": 285,
+    "lie": "sand",
+    "expected_strokes": 4.01
+  },
+  {
+    "distance": 290,
+    "lie": "sand",
+    "expected_strokes": 4.02
+  },
+  {
+    "distance": 295,
+    "lie": "sand",
+    "expected_strokes": 4.03
+  },
+  {
+    "distance": 300,
+    "lie": "sand",
+    "expected_strokes": 4.04
+  },
+  {
+    "distance": 310,
+    "lie": "sand",
+    "expected_strokes": 4.08
+  },
+  {
+    "distance": 320,
+    "lie": "sand",
+    "expected_strokes": 4.12
+  },
+  {
+    "distance": 330,
+    "lie": "sand",
+    "expected_strokes": 4.19
+  },
+  {
+    "distance": 340,
+    "lie": "sand",
+    "expected_strokes": 4.26
+  },
+  {
+    "distance": 350,
+    "lie": "sand",
+    "expected_strokes": 4.33
+  },
+  {
+    "distance": 360,
+    "lie": "sand",
+    "expected_strokes": 4.41
+  },
+  {
+    "distance": 370,
+    "lie": "sand",
+    "expected_strokes": 4.48
+  },
+  {
+    "distance": 380,
+    "lie": "sand",
+    "expected_strokes": 4.55
+  },
+  {
+    "distance": 390,
+    "lie": "sand",
+    "expected_strokes": 4.62
+  },
+  {
+    "distance": 400,
+    "lie": "sand",
+    "expected_strokes": 4.69
+  },
+  {
+    "distance": 410,
+    "lie": "sand",
+    "expected_strokes": 4.71
+  },
+  {
+    "distance": 420,
+    "lie": "sand",
+    "expected_strokes": 4.73
+  },
+  {
+    "distance": 430,
+    "lie": "sand",
+    "expected_strokes": 4.76
+  },
+  {
+    "distance": 440,
+    "lie": "sand",
+    "expected_strokes": 4.78
+  },
+  {
+    "distance": 450,
+    "lie": "sand",
+    "expected_strokes": 4.83
+  },
+  {
+    "distance": 460,
+    "lie": "sand",
+    "expected_strokes": 4.87
+  },
+  {
+    "distance": 470,
+    "lie": "sand",
+    "expected_strokes": 4.93
+  },
+  {
+    "distance": 480,
+    "lie": "sand",
+    "expected_strokes": 4.98
+  },
+  {
+    "distance": 490,
+    "lie": "sand",
+    "expected_strokes": 5.04
+  },
+  {
+    "distance": 500,
+    "lie": "sand",
+    "expected_strokes": 5.11
+  },
+  {
+    "distance": 510,
+    "lie": "sand",
+    "expected_strokes": 5.18
+  },
+  {
+    "distance": 520,
+    "lie": "sand",
+    "expected_strokes": 5.24
+  },
+  {
+    "distance": 530,
+    "lie": "sand",
+    "expected_strokes": 5.3
+  },
+  {
+    "distance": 540,
+    "lie": "sand",
+    "expected_strokes": 5.36
+  },
+  {
+    "distance": 550,
+    "lie": "sand",
+    "expected_strokes": 5.4
+  },
+  {
+    "distance": 560,
+    "lie": "sand",
+    "expected_strokes": 5.44
+  },
+  {
+    "distance": 570,
+    "lie": "sand",
+    "expected_strokes": 5.46
+  },
+  {
+    "distance": 580,
+    "lie": "sand",
+    "expected_strokes": 5.49
+  },
+  {
+    "distance": 590,
+    "lie": "sand",
+    "expected_strokes": 5.5
+  },
+  {
+    "distance": 600,
+    "lie": "sand",
+    "expected_strokes": 5.52
+  },
+  {
+    "distance": 100,
+    "lie": "tee",
+    "expected_strokes": 2.92
+  },
+  {
+    "distance": 105,
+    "lie": "tee",
+    "expected_strokes": 2.93
+  },
+  {
+    "distance": 110,
+    "lie": "tee",
+    "expected_strokes": 2.95
+  },
+  {
+    "distance": 115,
+    "lie": "tee",
+    "expected_strokes": 2.97
+  },
+  {
+    "distance": 120,
+    "lie": "tee",
+    "expected_strokes": 2.99
+  },
+  {
+    "distance": 125,
+    "lie": "tee",
+    "expected_strokes": 2.99
+  },
+  {
+    "distance": 130,
+    "lie": "tee",
+    "expected_strokes": 2.97
+  },
+  {
+    "distance": 135,
+    "lie": "tee",
+    "expected_strokes": 2.97
+  },
+  {
+    "distance": 140,
+    "lie": "tee",
+    "expected_strokes": 2.97
+  },
+  {
+    "distance": 145,
+    "lie": "tee",
+    "expected_strokes": 2.97
+  },
+  {
+    "distance": 150,
+    "lie": "tee",
+    "expected_strokes": 2.99
+  },
+  {
+    "distance": 155,
+    "lie": "tee",
+    "expected_strokes": 2.99
+  },
+  {
+    "distance": 160,
+    "lie": "tee",
+    "expected_strokes": 2.99
+  },
+  {
+    "distance": 165,
+    "lie": "tee",
+    "expected_strokes": 3.01
+  },
+  {
+    "distance": 170,
+    "lie": "tee",
+    "expected_strokes": 3.02
+  },
+  {
+    "distance": 175,
+    "lie": "tee",
+    "expected_strokes": 3.04
+  },
+  {
+    "distance": 180,
+    "lie": "tee",
+    "expected_strokes": 3.05
+  },
+  {
+    "distance": 185,
+    "lie": "tee",
+    "expected_strokes": 3.07
+  },
+  {
+    "distance": 190,
+    "lie": "tee",
+    "expected_strokes": 3.09
+  },
+  {
+    "distance": 195,
+    "lie": "tee",
+    "expected_strokes": 3.11
+  },
+  {
+    "distance": 200,
+    "lie": "tee",
+    "expected_strokes": 3.12
+  },
+  {
+    "distance": 205,
+    "lie": "tee",
+    "expected_strokes": 3.13
+  },
+  {
+    "distance": 210,
+    "lie": "tee",
+    "expected_strokes": 3.14
+  },
+  {
+    "distance": 215,
+    "lie": "tee",
+    "expected_strokes": 3.16
+  },
+  {
+    "distance": 220,
+    "lie": "tee",
+    "expected_strokes": 3.17
+  },
+  {
+    "distance": 225,
+    "lie": "tee",
+    "expected_strokes": 3.19
+  },
+  {
+    "distance": 230,
+    "lie": "tee",
+    "expected_strokes": 3.21
+  },
+  {
+    "distance": 235,
+    "lie": "tee",
+    "expected_strokes": 3.23
+  },
+  {
+    "distance": 240,
+    "lie": "tee",
+    "expected_strokes": 3.25
+  },
+  {
+    "distance": 245,
+    "lie": "tee",
+    "expected_strokes": 3.3
+  },
+  {
+    "distance": 250,
+    "lie": "tee",
+    "expected_strokes": 3.35
+  },
+  {
+    "distance": 255,
+    "lie": "tee",
+    "expected_strokes": 3.4
+  },
+  {
+    "distance": 260,
+    "lie": "tee",
+    "expected_strokes": 3.45
+  },
+  {
+    "distance": 265,
+    "lie": "tee",
+    "expected_strokes": 3.5
+  },
+  {
+    "distance": 270,
+    "lie": "tee",
+    "expected_strokes": 3.55
+  },
+  {
+    "distance": 275,
+    "lie": "tee",
+    "expected_strokes": 3.6
+  },
+  {
+    "distance": 280,
+    "lie": "tee",
+    "expected_strokes": 3.65
+  },
+  {
+    "distance": 285,
+    "lie": "tee",
+    "expected_strokes": 3.67
+  },
+  {
+    "distance": 290,
+    "lie": "tee",
+    "expected_strokes": 3.68
+  },
+  {
+    "distance": 295,
+    "lie": "tee",
+    "expected_strokes": 3.7
+  },
+  {
+    "distance": 300,
+    "lie": "tee",
+    "expected_strokes": 3.71
+  },
+  {
+    "distance": 310,
+    "lie": "tee",
+    "expected_strokes": 3.75
+  },
+  {
+    "distance": 320,
+    "lie": "tee",
+    "expected_strokes": 3.79
+  },
+  {
+    "distance": 330,
+    "lie": "tee",
+    "expected_strokes": 3.83
+  },
+  {
+    "distance": 340,
+    "lie": "tee",
+    "expected_strokes": 3.86
+  },
+  {
+    "distance": 350,
+    "lie": "tee",
+    "expected_strokes": 3.89
+  },
+  {
+    "distance": 360,
+    "lie": "tee",
+    "expected_strokes": 3.92
+  },
+  {
+    "distance": 370,
+    "lie": "tee",
+    "expected_strokes": 3.94
+  },
+  {
+    "distance": 380,
+    "lie": "tee",
+    "expected_strokes": 3.96
+  },
+  {
+    "distance": 390,
+    "lie": "tee",
+    "expected_strokes": 3.98
+  },
+  {
+    "distance": 400,
+    "lie": "tee",
+    "expected_strokes": 3.99
+  },
+  {
+    "distance": 410,
+    "lie": "tee",
+    "expected_strokes": 4.0
+  },
+  {
+    "distance": 420,
+    "lie": "tee",
+    "expected_strokes": 4.02
+  },
+  {
+    "distance": 430,
+    "lie": "tee",
+    "expected_strokes": 4.05
+  },
+  {
+    "distance": 440,
+    "lie": "tee",
+    "expected_strokes": 4.08
+  },
+  {
+    "distance": 450,
+    "lie": "tee",
+    "expected_strokes": 4.12
+  },
+  {
+    "distance": 460,
+    "lie": "tee",
+    "expected_strokes": 4.17
+  },
+  {
+    "distance": 470,
+    "lie": "tee",
+    "expected_strokes": 4.22
+  },
+  {
+    "distance": 480,
+    "lie": "tee",
+    "expected_strokes": 4.28
+  },
+  {
+    "distance": 490,
+    "lie": "tee",
+    "expected_strokes": 4.35
+  },
+  {
+    "distance": 500,
+    "lie": "tee",
+    "expected_strokes": 4.41
+  },
+  {
+    "distance": 510,
+    "lie": "tee",
+    "expected_strokes": 4.47
+  },
+  {
+    "distance": 520,
+    "lie": "tee",
+    "expected_strokes": 4.54
+  },
+  {
+    "distance": 530,
+    "lie": "tee",
+    "expected_strokes": 4.6
+  },
+  {
+    "distance": 540,
+    "lie": "tee",
+    "expected_strokes": 4.65
+  },
+  {
+    "distance": 550,
+    "lie": "tee",
+    "expected_strokes": 4.7
+  },
+  {
+    "distance": 560,
+    "lie": "tee",
+    "expected_strokes": 4.74
+  },
+  {
+    "distance": 570,
+    "lie": "tee",
+    "expected_strokes": 4.77
+  },
+  {
+    "distance": 580,
+    "lie": "tee",
+    "expected_strokes": 4.79
+  },
+  {
+    "distance": 590,
+    "lie": "tee",
+    "expected_strokes": 4.8
+  },
+  {
+    "distance": 600,
+    "lie": "tee",
+    "expected_strokes": 4.82
+  }
+]

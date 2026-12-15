@@ -1,0 +1,160 @@
+/* GroupActivity.css - メンバー活動進捗ページ */
+
+.group-activity-shell {
+  display: grid;
+  gap: 2rem;
+}
+
+/* ========== Header Section ========== */
+.group-activity-header {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.group-activity-header h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.4rem;
+  color: #0b1f33;
+}
+
+.group-activity-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+
+/* Header Actions */
+.header-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+/* Update header button styles slightly */
+.group-activity-header button {
+  white-space: nowrap;
+}
+
+/* Spin Animation for Reload Icon */
+.spin {
+  animation: spin 1s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ========== Activity Table ========== */
+.activity-table-container {
+  overflow-x: auto;
+  border-radius: 1rem;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.activity-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 100%;
+}
+
+.activity-table th {
+  padding: 1rem 0.75rem;
+  border-bottom: 2px solid #f1f5f9;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.activity-table th:first-child,
+.activity-table td:first-child {
+  text-align: left;
+}
+
+.activity-table td {
+  padding: 1rem 0.75rem;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+.activity-table-row {
+  transition: background-color 0.15s ease;
+}
+
+.activity-table-row:hover {
+  background-color: #f8fafc;
+}
+
+.activity-table-row:last-child td {
+  border-bottom: none;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* ========== Empty State ========== */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #94a3b8;
+}
+
+.error-message {
+  color: #dc2626;
+  padding: 1rem;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  .group-activity-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-actions {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .group-activity-header button {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .activity-table th,
+  .activity-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .activity-table th {
+    font-size: 0.7rem;
+  }
+}

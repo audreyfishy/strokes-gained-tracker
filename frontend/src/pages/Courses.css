@@ -1,0 +1,145 @@
+/* Courses.css - ホームと統一感のあるコース管理デザイン */
+
+.course-admin {
+  display: grid;
+  gap: 2rem;
+}
+
+.course-admin > div:first-child {
+  background: linear-gradient(135deg, rgba(248, 251, 255, 0.95), rgba(232, 244, 255, 0.9));
+  border: 1px solid rgba(61, 184, 255, 0.28);
+  border-radius: 1.3rem;
+  padding: 1.8rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.course-admin h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.6rem;
+  color: #0b1f33;
+}
+
+.course-admin > div > p {
+  margin: 0 0 1.5rem;
+  color: rgba(11, 31, 51, 0.7);
+  line-height: 1.6;
+}
+
+/* ========== Search Section ========== */
+.course-search {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.course-search label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 0.6rem;
+}
+
+.course-search__row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.course-search input[type="search"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.65rem 0.9rem;
+  border: 1.5px solid rgba(100, 116, 139, 0.2);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.course-search input[type="search"]:focus {
+  outline: none;
+  border-color: rgba(14, 165, 233, 0.5);
+  background: rgba(14, 165, 233, 0.02);
+}
+
+.course-search__meta {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  color: rgba(11, 31, 51, 0.7);
+}
+
+/* ========== Course Grid ========== */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+/* ========== Course Card ========== */
+.course-card {
+  background: linear-gradient(135deg, rgba(248, 251, 255, 0.95), rgba(232, 244, 255, 0.9));
+  border: 1px solid rgba(61, 184, 255, 0.28);
+  border-radius: 1.3rem;
+  padding: 1.5rem;
+  display: grid;
+  gap: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+.course-card:hover {
+  border-color: rgba(61, 184, 255, 0.4);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.course-card h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0b1f33;
+  line-height: 1.4;
+}
+
+.course-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(11, 31, 51, 0.7);
+  line-height: 1.5;
+}
+
+.course-card .ghost-btn {
+  margin-top: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* ========== Empty State ========== */
+.course-admin > p:last-child {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: rgba(11, 31, 51, 0.6);
+  font-size: 0.95rem;
+  background: white;
+  border-radius: 1rem;
+  border: 1px solid rgba(15, 60, 141, 0.08);
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .course-search__row {
+    flex-direction: column;
+  }
+
+  .course-search input[type="search"] {
+    width: 100%;
+  }
+}

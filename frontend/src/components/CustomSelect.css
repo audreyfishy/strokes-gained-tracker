@@ -1,0 +1,233 @@
+.custom-select {
+  position: relative;
+  width: 100%;
+}
+
+.custom-select-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 36px;
+  padding: 0.5rem 0.75rem;
+  padding-right: 2rem;
+
+  /* Border and background */
+  background: white;
+  border: 1.5px solid rgba(100, 116, 139, 0.2);
+  border-radius: 6px;
+
+  /* Font */
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #0b1f33;
+
+  /* Interaction */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  user-select: none;
+}
+
+.custom-select-trigger:hover {
+  border-color: rgba(14, 165, 233, 0.4);
+  background-color: rgba(14, 165, 233, 0.02);
+}
+
+.custom-select-trigger:focus {
+  border-color: #0ea5e9;
+  background-color: rgba(14, 165, 233, 0.03);
+  box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.1);
+}
+
+.custom-select.open .custom-select-trigger {
+  border-color: #0ea5e9;
+  background-color: rgba(14, 165, 233, 0.03);
+}
+
+.custom-select.disabled .custom-select-trigger {
+  background-color: #f1f5f9;
+  border-color: #e2e8f0;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.custom-select-trigger.placeholder {
+  color: #94a3b8;
+}
+
+.custom-select-value {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.custom-select-arrow {
+  position: absolute;
+  right: 0.6rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  transition: transform 0.2s ease;
+  pointer-events: none;
+}
+
+.custom-select-arrow svg {
+  width: 14px;
+  height: 14px;
+}
+
+.custom-select.open .custom-select-arrow {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.custom-select-dropdown {
+  position: absolute;
+  top: calc(100% + 3px);
+  left: 0;
+  right: 0;
+  z-index: 2000;
+
+  /* Layout */
+  max-height: min(60vh, 360px);
+  overflow-y: auto;
+
+  /* Style */
+  background: white;
+  border: 1.5px solid rgba(14, 165, 233, 0.25);
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1),
+    0 3px 8px rgba(0, 0, 0, 0.05);
+
+  /* Reset */
+  margin: 0;
+  padding: 0.35rem 0;
+  list-style: none;
+
+  /* Animation */
+  animation: slideDown 0.15s ease;
+}
+
+.custom-select.open-up .custom-select-dropdown {
+  top: auto;
+  bottom: calc(100% + 3px);
+  animation: slideUp 0.15s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.custom-select-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+
+  /* Font */
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #0b1f33;
+
+  /* Interaction */
+  cursor: pointer;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.custom-select-option:hover,
+.custom-select-option.highlighted {
+  background: rgba(14, 165, 233, 0.08);
+  color: #0284c7;
+}
+
+.custom-select-option.selected {
+  background: rgba(14, 165, 233, 0.1);
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.custom-select-option.selected.highlighted {
+  background: rgba(14, 165, 233, 0.12);
+}
+
+.check-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0284c7;
+  margin-left: 0.35rem;
+}
+
+.check-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Scrollbar styling for dropdown */
+.custom-select-dropdown::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-select-dropdown::-webkit-scrollbar-track {
+  background: rgba(14, 165, 233, 0.05);
+  border-radius: 4px;
+}
+
+.custom-select-dropdown::-webkit-scrollbar-thumb {
+  background: rgba(14, 165, 233, 0.3);
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.custom-select-dropdown::-webkit-scrollbar-thumb:hover {
+  background: rgba(14, 165, 233, 0.5);
+}
+
+/* Keyboard focus indicator */
+.custom-select-option:focus {
+  outline: none;
+  background: rgba(14, 165, 233, 0.1);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .custom-select-trigger {
+    min-height: 40px;
+    font-size: 16px;
+    /* Prevents zoom on iOS */
+  }
+
+  .custom-select-option {
+    padding: 0.6rem 0.75rem;
+    font-size: 16px;
+  }
+
+  .custom-select-dropdown {
+    max-height: 60vh;
+  }
+}

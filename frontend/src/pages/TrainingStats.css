@@ -1,0 +1,161 @@
+/* TrainingStats.css */
+
+.training-stats-shell {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1.25rem;
+}
+
+.stats-header {
+  background: linear-gradient(135deg, rgba(248, 251, 255, 0.95), rgba(232, 244, 255, 0.9));
+  border: 1px solid rgba(61, 184, 255, 0.28);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.stats-header h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+  color: #0b1f33;
+}
+
+.stats-header p {
+  margin: 0;
+  color: rgba(11, 31, 51, 0.7);
+  font-size: 0.85rem;
+}
+
+.period-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.period-selector label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.period-selector select {
+  padding: 0.5rem 2rem 0.5rem 0.75rem;
+  border: 1.5px solid rgba(14, 165, 233, 0.3);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #0b1f33;
+  background: white;
+  cursor: pointer;
+  /* カスタムドロップダウン矢印 */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M2.5 4.5L6 8L9.5 4.5' stroke='%2364748b' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.6rem center;
+  background-size: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.period-selector select:hover {
+  border-color: rgba(14, 165, 233, 0.5);
+}
+
+.period-selector select:focus {
+  outline: none;
+  border-color: rgba(14, 165, 233, 0.7);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, rgba(248, 251, 255, 0.95), rgba(232, 244, 255, 0.9));
+  border: 1px solid rgba(61, 184, 255, 0.28);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+  border-color: rgba(61, 184, 255, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  color: #0b1f33;
+  font-weight: 700;
+}
+
+.stat-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stat-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0b1f33;
+}
+
+.stat-value.highlight {
+  color: #7c3aed;
+}
+
+.stat-footer {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(61, 184, 255, 0.15);
+  font-size: 0.85rem;
+  color: rgba(11, 31, 51, 0.7);
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 3rem 1rem;
+  color: rgba(11, 31, 51, 0.6);
+  background: rgba(248, 251, 255, 0.5);
+  border: 2px dashed rgba(61, 184, 255, 0.3);
+  border-radius: 1.3rem;
+}
+
+@media (max-width: 768px) {
+  .training-stats-shell {
+    padding: 1rem;
+  }
+
+  .stats-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

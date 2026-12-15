@@ -1,0 +1,21 @@
+# User-agent: *
+User-agent: *
+
+# システム・プライベート領域へのクロールを制限
+Disallow: /app/
+Disallow: /rounds/
+Disallow: /stats/
+Disallow: /handicap/
+Disallow: /journals/
+Disallow: /courses/
+Disallow: /training/
+Disallow: /account/
+Disallow: /groups/
+Disallow: /signup
+Disallow: /login
+Disallow: /reset-password
+
+# 指定のないパス（ルート、landing.html、sitemap.xmlなど）はデフォルトで許可されます
+
+# サイトマップ
+Sitemap: https://sg-tracker-prod.web.app/sitemap.xml

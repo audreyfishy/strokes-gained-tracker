@@ -1,0 +1,495 @@
+/* TrainingHistory.css */
+
+.training-history-shell {
+  display: grid;
+  gap: 2rem;
+  padding: 1.5rem;
+}
+
+/* ========== Header ========== */
+.history-header {
+  background: linear-gradient(135deg, rgba(248, 251, 255, 0.95), rgba(232, 244, 255, 0.9));
+  border: 1px solid rgba(61, 184, 255, 0.28);
+  border-radius: 1.3rem;
+  padding: 1.8rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.history-header h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.6rem;
+  color: #0b1f33;
+}
+
+.history-header p {
+  margin: 0;
+  color: rgba(11, 31, 51, 0.7);
+  line-height: 1.6;
+}
+
+/* ========== Period Presets ========== */
+.history-periods {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.period-chip {
+  border-radius: 999px;
+  border: 1.5px solid rgba(14, 165, 233, 0.35);
+  background: rgba(14, 165, 233, 0.12);
+  color: #0369a1;
+  font-weight: 600;
+  padding: 0.4rem 1.1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.period-chip.is-active {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 6px 16px rgba(14, 165, 233, 0.25);
+}
+
+.period-chip--custom {
+  border-style: dashed;
+  cursor: default;
+}
+
+/* ========== Filters ========== */
+.history-filters {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(15, 60, 141, 0.08);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.filter-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.filter-group input {
+  padding: 0.65rem 0.9rem;
+  border: 1.5px solid rgba(100, 116, 139, 0.2);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  background: white;
+  color: #0b1f33;
+}
+
+.filter-group input::placeholder {
+  color: rgba(100, 116, 139, 0.35);
+}
+
+.filter-group input:focus {
+  outline: none;
+  border-color: rgba(14, 165, 233, 0.5);
+  background: white;
+}
+
+/* ========== History List ========== */
+.history-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.history-count {
+  margin: 0;
+  color: rgba(11, 31, 51, 0.7);
+  font-size: 0.9rem;
+}
+
+.sessions-grid {
+  display: grid;
+  gap: 1.2rem;
+}
+
+/* ========== Session Card ========== */
+.session-card {
+  background: linear-gradient(135deg, rgba(248, 251, 255, 0.95), rgba(232, 244, 255, 0.9));
+  border: 1px solid rgba(61, 184, 255, 0.28);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.session-card:hover {
+  border-color: rgba(61, 184, 255, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(61, 184, 255, 0.15);
+}
+
+.session-header h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #0b1f33;
+  font-weight: 700;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.session-stats {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+  color: rgba(11, 31, 51, 0.7);
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ========== Exercise Group ========== */
+.session-exercises {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.exercise-group {
+  background: rgba(255, 255, 255, 0.65);
+  border-radius: 0.6rem;
+  border: 1px solid rgba(61, 184, 255, 0.12);
+  overflow: hidden;
+}
+
+.exercise-group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  background: rgba(14, 165, 233, 0.06);
+  border-bottom: 1px solid rgba(61, 184, 255, 0.1);
+}
+
+.exercise-group-header .exercise-name {
+  font-weight: 700;
+  color: #0b1f33;
+  font-size: 0.88rem;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.exercise-group-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.12);
+  color: #0369a1;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.exercise-group-sets {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.5rem 0.9rem;
+}
+
+.exercise-set-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px dashed rgba(61, 184, 255, 0.08);
+}
+
+.exercise-set-row:last-child {
+  border-bottom: none;
+}
+
+.exercise-set-reps {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  background: rgba(14, 165, 233, 0.1);
+  color: #0b1f33;
+  min-width: 3.2rem;
+  text-align: center;
+}
+
+.exercise-set-weight {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  background: rgba(139, 92, 246, 0.1);
+  color: #7c3aed;
+  min-width: 3.6rem;
+  text-align: center;
+}
+
+.exercise-set-time {
+  font-size: 0.75rem;
+  color: rgba(11, 31, 51, 0.45);
+  margin-left: auto;
+}
+
+/* Legacy: single exercise summary (kept for compatibility) */
+.exercise-summary {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.exercise-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.exercise-name {
+  font-weight: 600;
+  color: #0b1f33;
+  font-size: 0.95rem;
+}
+
+.exercise-time {
+  font-size: 0.8rem;
+  color: rgba(11, 31, 51, 0.5);
+}
+
+.exercise-details {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.exercise-reps,
+.exercise-weight {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+}
+
+.exercise-reps {
+  background: rgba(14, 165, 233, 0.1);
+  color: #0b1f33;
+}
+
+.exercise-weight {
+  background: rgba(139, 92, 246, 0.1);
+  color: #7c3aed;
+}
+
+/* ========== Empty State ========== */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: rgba(11, 31, 51, 0.6);
+  font-size: 0.95rem;
+  background: rgba(248, 251, 255, 0.5);
+  border: 2px dashed rgba(61, 184, 255, 0.3);
+  border-radius: 1.3rem;
+}
+
+/* ========== Buttons ========== */
+.primary-btn {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.primary-btn:hover {
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.ghost-btn {
+  background: transparent;
+  color: #64748b;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.65rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ghost-btn:hover {
+  background: rgba(100, 116, 139, 0.05);
+  border-color: rgba(100, 116, 139, 0.5);
+  color: #0b1f33;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  .training-history-shell {
+    padding: 1rem;
+  }
+
+  .history-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .history-header .primary-btn {
+    width: 100%;
+  }
+
+  .history-periods {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  }
+
+  .history-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .exercise-summary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .exercise-info {
+    width: 100%;
+  }
+
+  .session-card {
+    padding: 1rem;
+  }
+
+  .session-header {
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .session-header h3 {
+    font-size: 0.9rem;
+  }
+
+  .session-stats {
+    font-size: 0.75rem;
+  }
+
+  .exercise-group-header {
+    padding: 0.5rem 0.7rem;
+    gap: 0.35rem;
+  }
+
+  .exercise-group-header .exercise-name {
+    font-size: 0.85rem;
+  }
+
+  .exercise-group-badge {
+    font-size: 0.7rem;
+    padding: 0.12rem 0.4rem;
+  }
+
+  .exercise-group-sets {
+    padding: 0.35rem 0.7rem;
+    gap: 0.2rem;
+  }
+
+  .exercise-set-row {
+    gap: 0.35rem;
+    padding: 0.25rem 0;
+  }
+
+  .exercise-set-reps,
+  .exercise-set-weight {
+    font-size: 0.78rem;
+    padding: 0.12rem 0.4rem;
+    min-width: unset;
+  }
+
+  .exercise-set-time {
+    font-size: 0.68rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .session-card {
+    padding: 0.85rem;
+  }
+
+  .session-header h3 {
+    font-size: 0.82rem;
+  }
+
+  .session-stats {
+    font-size: 0.72rem;
+  }
+
+  .exercise-group-header {
+    padding: 0.4rem 0.6rem;
+  }
+
+  .exercise-group-header .exercise-name {
+    font-size: 0.82rem;
+  }
+
+  .exercise-group-badge {
+    font-size: 0.68rem;
+    padding: 0.1rem 0.35rem;
+  }
+
+  .exercise-group-sets {
+    padding: 0.3rem 0.6rem;
+  }
+
+  .exercise-set-reps,
+  .exercise-set-weight {
+    font-size: 0.75rem;
+    padding: 0.1rem 0.35rem;
+  }
+
+  .exercise-set-time {
+    font-size: 0.65rem;
+  }
+}
