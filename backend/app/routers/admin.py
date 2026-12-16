@@ -38,7 +38,7 @@ from app.utils.firestore_names import collection_ref
 
 logger = logging.getLogger(__name__)
 
-router = APIRouter(prefix="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin", tags=["管理者"])
+router = APIRouter(prefix="/admin", tags=["管理者"])
 
 
 # 和暦の元号と対応する西暦開始年
@@ -790,60 +790,6 @@ def generate_accounts_workbook(accounts: List[AccountImportInfo]) -> bytes:
     workbook.save(output)
     output.seek(0)
     return output.read()
-
-
-@router.post("/rounds/prune")
-async def prune_rounds_except_service_account(
-    current_user: User = Depends(get_current_user),
-    db: FirestoreClient = Depends(get_firestore_client)
-):
-    """strokes.gained.tracker@gmail.com を除くすべてのラウンドと関連データを削除"""
-    verify_admin(current_user)
-
-    allowed_user_docs = collection_ref(db, 'users').where('email', '==', 'strokes.gained.tracker@gmail.com').limit(1).get()
-    allowed_user_doc = list(allowed_user_docs)[0] if allowed_user_docs else None
-    allowed_user_id = allowed_user_doc.id if allowed_user_doc else None
-
-    rounds_ref = collection_ref(db, 'rounds')
-    rounds_docs = rounds_ref.get()
-    round_holes_repo = RoundHolesRepository(db)
-    round_shots_repo = RoundShotsRepository(db)
-
-    deleted_rounds = 0
-    skipped_rounds = 0
-
-    for round_doc in rounds_docs:
-        round_data = round_doc.to_dict() or {}
-        user_id = round_data.get('user_id')
-
-        if allowed_user_id and user_id == allowed_user_id:
-            skipped_rounds += 1
-            continue
-
-        round_id = round_doc.id
-        await round_holes_repo.delete_round_holes(round_id)
-        await round_shots_repo.delete_round_shots(round_id)
-        round_doc.reference.delete()
-        deleted_rounds += 1
-
-    if allowed_user_id:
-        message = (
-            f'{deleted_rounds}件のラウンドを削除しました。'
-            f' {allowed_user_id} (strokes.gained.tracker@gmail.com) のラウンドは保持されました。'
-        )
-    else:
-        message = (
-            f'{deleted_rounds}件のラウンドを削除しました。'
-            ' strokes.gained.tracker@gmail.com に一致するユーザーは見つかりませんでした。'
-        )
-
-    return {
-        'deleted_rounds': deleted_rounds,
-        'skipped_rounds': skipped_rounds,
-        'kept_user_id': allowed_user_id,
-        'kept_email': 'strokes.gained.tracker@gmail.com' if allowed_user_id else None,
-        'message': message,
-    }
 
 
 @router.get("/users")

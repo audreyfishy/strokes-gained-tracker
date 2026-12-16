@@ -336,7 +336,7 @@ def main():
         test.login()
         
         # 2. トラッカーページに移動
-        ROUND_ID = "DQxFaZfkFo0tGmvWUZmj"
+        ROUND_ID = os.environ['TEST_ROUND_ID']  # a round owned by the test account
         test.navigate_to_tracker(ROUND_ID)
         
         # 3. ショットを入力

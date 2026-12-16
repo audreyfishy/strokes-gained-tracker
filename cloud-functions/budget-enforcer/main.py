@@ -54,7 +54,7 @@ def stop_cloud_run(event, context):
 
 def _stop_cloud_run_service():
     """Cloud Run サービスを停止（スケールゼロ）"""
-    project_id = os.getenv('GCP_PROJECT_ID', 'sg-tracker-prod')
+    project_id = os.environ['GCP_PROJECT_ID']
     service_name = os.getenv('CLOUD_RUN_SERVICE', 'sg-tracker-backend')
     region = os.getenv('CLOUD_RUN_REGION', 'asia-northeast1')
 

@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { maskEmail } from '../utils/emailMasking';
 import toast from 'react-hot-toast';
+import { AUTH_EMAIL_SENDER } from '../lib/site';
 
 export function EmailVerificationBanner() {
   const { user, firebaseUser, sendVerificationEmail, refreshUser } = useAuth();
@@ -125,7 +126,7 @@ export function EmailVerificationBanner() {
         color: '#92400e'
       }}>
         <p style={{ margin: '0 0 0.25rem 0' }}>
-          📬 送信元: <strong>noreply@sg-tracker-prod.firebaseapp.com</strong>
+          📬 送信元: <strong>{AUTH_EMAIL_SENDER}</strong>
         </p>
         <p style={{ margin: 0 }}>
           ⚠️ メールが届かない場合は<strong>迷惑メールフォルダ</strong>もご確認ください

@@ -2,6 +2,7 @@
 """
 Seleniumを使用してショット入力機能をテストする
 """
+import os
 import time
 from selenium import webdriver
 from selenium.webdriver.common.by import By
@@ -56,7 +57,7 @@ try:
     
     # 2. トラッカーページへ移動
     print('\n📝 Step 2: トラッカーページへ移動')
-    ROUND_ID = 'DQxFaZfkFo0tGmvWUZmj'
+    ROUND_ID = os.environ['TEST_ROUND_ID']  # a round owned by the test account
     driver.get(f'{BASE_URL}/rounds/{ROUND_ID}/tracker')
     
     # ページの読み込みを待つ

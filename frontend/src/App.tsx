@@ -365,7 +365,7 @@ function AppRoutes() {
               }
             />
             <Route
-              path="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin"
+              path="/admin"
               element={
                 <ProtectedRoute requireAdmin={true}>
                   <AdminHome />
@@ -373,7 +373,7 @@ function AppRoutes() {
               }
             />
             <Route
-              path="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/import"
+              path="/admin/import"
               element={
                 <ProtectedRoute requireAdmin={true}>
                   <AdminImport />
@@ -381,7 +381,7 @@ function AppRoutes() {
               }
             />
             <Route
-              path="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users"
+              path="/admin/users"
               element={
                 <ProtectedRoute requireAdmin={true}>
                   <AdminUsers />
@@ -389,7 +389,7 @@ function AppRoutes() {
               }
             />
             <Route
-              path="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users/:userId"
+              path="/admin/users/:userId"
               element={
                 <ProtectedRoute requireAdmin={true}>
                   <AdminUserDetail />

@@ -19,7 +19,7 @@ export default defineConfig({
       VITE_E2E_BYPASS_AUTH: '1',
       VITE_E2E_STATS_FIXTURE: '1',
       VITE_FIRESTORE_ENV: 'dev',
-      VITE_DEV_USER_UID: 'user_ab12cd34',
+      VITE_DEV_USER_UID: 'test-dev-user',
     },
   },
   projects: [

@@ -36,7 +36,7 @@
 
 1. 「プロパティを追加」をクリック
 2. 「URLプレフィックス」を選択
-3. URLを入力: `https://sg-tracker-prod.web.app`
+3. URLを入力: `https://your-project-id.web.app`
 4. 「続行」をクリック
 
 #### 1.3 所有権の確認
@@ -48,7 +48,7 @@
 2. ファイルを `frontend/public/` フォルダに配置
 3. デプロイ後、以下のURLでアクセス可能になります:
    ```
-   https://sg-tracker-prod.web.app/googleXXXXXXXXXXXXXXXX.html
+   https://your-project-id.web.app/googleXXXXXXXXXXXXXXXX.html
    ```
 4. Search Consoleで「確認」をクリック
 
@@ -68,7 +68,7 @@
 
 URLでアクセス可能:
 ```
-https://sg-tracker-prod.web.app/sitemap.xml
+https://your-project-id.web.app/sitemap.xml
 ```
 
 #### 2.2 Search Console で送信
@@ -89,9 +89,9 @@ https://sg-tracker-prod.web.app/sitemap.xml
 1. Search Console の「URL検査」を開く
 2. 以下のURLを1つずつ検査:
    ```
-   https://sg-tracker-prod.web.app/
-   https://sg-tracker-prod.web.app/privacy-policy.html
-   https://sg-tracker-prod.web.app/terms-of-service.html
+   https://your-project-id.web.app/
+   https://your-project-id.web.app/privacy-policy.html
+   https://your-project-id.web.app/terms-of-service.html
    ```
 3. 各URLで「インデックス登録をリクエスト」をクリック
 
@@ -111,7 +111,7 @@ https://sg-tracker-prod.web.app/sitemap.xml
 
 ```
 # Sitemap
-Sitemap: https://sg-tracker-prod.web.app/sitemap.xml
+Sitemap: https://your-project-id.web.app/sitemap.xml
 ```
 
 ---
@@ -234,7 +234,7 @@ https://pagespeed.web.dev/
 以下のクエリで検索:
 
 ```
-site:sg-tracker-prod.web.app
+site:your-project-id.web.app
 ```
 
 結果が表示されればインデックス済み。

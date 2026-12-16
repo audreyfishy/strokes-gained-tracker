@@ -45,8 +45,8 @@
 ### 1.5 本番環境URL
 | サービス | URL |
 |---------|-----|
-| フロントエンド | https://sg-tracker-prod.web.app |
-| バックエンドAPI | https://sg-tracker-backend-69754657343.asia-northeast1.run.app |
+| フロントエンド | https://your-project-id.web.app |
+| バックエンドAPI | https://sg-tracker-backend-HASH.asia-northeast1.run.app |
 | ヘルスチェック | /health |
 | APIドキュメント | /api/docs |
 
@@ -901,7 +901,6 @@ def calculate_round_sg(round_id: str) -> dict:
 | メソッド | パス | 説明 |
 |---------|------|------|
 | POST | `/admin/import-excel` | Excelインポート |
-| POST | `/admin/rounds/prune` | ラウンド削除 |
 | GET | `/admin/download-users-xlsx` | ユーザーリストDL |
 
 ### 7.2 共通レスポンス形式

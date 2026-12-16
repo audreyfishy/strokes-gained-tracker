@@ -203,25 +203,3 @@ class JournalEntryRepository(BaseRepository[JournalEntry]):
                 total_putting_minutes / putting_days if putting_days > 0 else 0
             ),
         }
-
-    async def list_public_entries(
-        self,
-        limit: Optional[int] = 20,
-        offset: Optional[int] = None,
-    ) -> List[JournalEntry]:
-        """
-        公開日誌一覧を取得
-
-        Args:
-            limit: 取得件数制限
-            offset: オフセット
-
-        Returns:
-            日誌のリスト
-        """
-        return await self.list(
-            filters=[("visibility", "==", JournalVisibility.PUBLIC.value)],
-            order_by="-entry_date",
-            limit=limit,
-            offset=offset,
-        )

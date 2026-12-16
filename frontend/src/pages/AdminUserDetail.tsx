@@ -71,8 +71,8 @@ export default function AdminUserDetail() {
     setLoading(true);
     try {
       const [roundsRes, journalsRes] = await Promise.all([
-        apiClient.get(`/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users/${userId}/rounds`),
-        apiClient.get(`/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users/${userId}/journals`),
+        apiClient.get(`/admin/users/${userId}/rounds`),
+        apiClient.get(`/admin/users/${userId}/journals`),
       ]);
       setRounds(roundsRes.data.rounds);
       setJournals(journalsRes.data.journals);
@@ -94,7 +94,7 @@ export default function AdminUserDetail() {
     setShotsLoading(true);
     try {
       const response = await apiClient.get(
-        `/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users/${userId}/rounds/${roundId}/shots`
+        `/admin/users/${userId}/rounds/${roundId}/shots`
       );
       setShots(response.data.shots);
       setSelectedRoundId(roundId);
@@ -231,7 +231,7 @@ export default function AdminUserDetail() {
 
     try {
       await apiClient.put(
-        `/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users/${userId}/rounds/${roundId}/holes/${holeNumber}/score`,
+        `/admin/users/${userId}/rounds/${roundId}/holes/${holeNumber}/score`,
         { strokes: newScore }
       );
 
@@ -264,7 +264,7 @@ export default function AdminUserDetail() {
   return (
     <div className="admin-user-detail-container">
       <div className="detail-header">
-        <Link to="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users" className="back-link">
+        <Link to="/admin/users" className="back-link">
           ← ユーザー一覧に戻る
         </Link>
         <h1>ユーザー詳細</h1>

@@ -56,7 +56,7 @@ export default function AdminImport() {
     });
 
     try {
-      const response = await apiClient.post('/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/import-excel', formData, {
+      const response = await apiClient.post('/admin/import-excel', formData, {
         headers: {
           'Content-Type': 'multipart/form-data',
         },
@@ -84,7 +84,7 @@ export default function AdminImport() {
     }
 
     try {
-      const response = await apiClient.get('/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/download-users-xlsx', {
+      const response = await apiClient.get('/admin/download-users-xlsx', {
         params: {
           import_id: result.import_id,
         },

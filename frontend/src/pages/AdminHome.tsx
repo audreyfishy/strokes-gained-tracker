@@ -10,10 +10,10 @@ export default function AdminHome() {
       </section>
 
       <div className={styles.actions}>
-        <Link to="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users" className={styles.actionButton}>
+        <Link to="/admin/users" className={styles.actionButton}>
           ユーザー管理
         </Link>
-        <Link to="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/import" className={styles.actionButton}>
+        <Link to="/admin/import" className={styles.actionButton}>
           データインポート
         </Link>
       </div>

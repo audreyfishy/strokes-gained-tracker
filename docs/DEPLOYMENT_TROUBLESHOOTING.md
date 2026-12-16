@@ -163,7 +163,7 @@ git push origin main  # 自動デプロイ開始
 ```bash
 gcloud run services describe sg-tracker-backend \
   --region=asia-northeast1 \
-  --project=sg-tracker-prod \
+  --project=your-project-id \
   --format="value(status.latestReadyRevisionName,status.url)"
 ```
 
@@ -182,11 +182,11 @@ curl https://sg-tracker-backend-HASH.asia-northeast1.run.app/health
 # サービスの詳細確認
 gcloud run services describe sg-tracker-backend \
   --region=asia-northeast1 \
-  --project=sg-tracker-prod
+  --project=your-project-id
 
 # ログ確認
 gcloud logs read \
-  --project=sg-tracker-prod \
+  --project=your-project-id \
   --limit=50 \
   --filter="resource.type=cloud_run_revision AND resource.labels.service_name=sg-tracker-backend"
 
@@ -194,12 +194,12 @@ gcloud logs read \
 gcloud run revisions list \
   --service=sg-tracker-backend \
   --region=asia-northeast1 \
-  --project=sg-tracker-prod
+  --project=your-project-id
 
 # 環境変数とシークレットの確認
 gcloud run services describe sg-tracker-backend \
   --region=asia-northeast1 \
-  --project=sg-tracker-prod \
+  --project=your-project-id \
   --format="value(spec.template.spec.containers[0].env)"
 ```
 
@@ -208,10 +208,10 @@ gcloud run services describe sg-tracker-backend \
 ```bash
 # デプロイ
 cd frontend
-firebase deploy --only hosting --project sg-tracker-prod
+firebase deploy --only hosting --project your-project-id
 
 # ログ確認
-firebase hosting:sites:list --project sg-tracker-prod
+firebase hosting:sites:list --project your-project-id
 ```
 
 ### Git

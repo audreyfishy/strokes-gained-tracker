@@ -15,6 +15,34 @@ declare global {
   }
 }
 
+/** GA4 の測定 ID。未設定なら Google Analytics は一切読み込まない */
+const GA_MEASUREMENT_ID = import.meta.env.VITE_GA_MEASUREMENT_ID;
+
+/**
+ * Google Analytics を遅延読み込みする（VITE_GA_MEASUREMENT_ID 設定時のみ）
+ */
+export const initAnalytics = (): void => {
+  if (!GA_MEASUREMENT_ID || typeof window === 'undefined') return;
+
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+      document.head.appendChild(script);
+
+      window.dataLayer = window.dataLayer || [];
+      // gtag.js は配列ではなく arguments オブジェクトを要求する
+      window.gtag = function () {
+        // eslint-disable-next-line prefer-rest-params
+        window.dataLayer!.push(arguments);
+      };
+      window.gtag('js', new Date());
+      window.gtag('config', GA_MEASUREMENT_ID);
+    }, 2000);
+  });
+};
+
 /**
  * Google Analytics が有効かチェック
  */
@@ -28,12 +56,12 @@ export const isGAEnabled = (): boolean => {
  * @param title ページタイトル（オプション）
  */
 export const trackPageView = (path: string, title?: string): void => {
-  if (!isGAEnabled()) {
+  if (!GA_MEASUREMENT_ID || !isGAEnabled()) {
     console.debug('GA not loaded, skipping pageview:', path);
     return;
   }
 
-  window.gtag!('config', 'G-BLM9FFDN37', {
+  window.gtag!('config', GA_MEASUREMENT_ID, {
     page_path: path,
     page_title: title || document.title,
   });

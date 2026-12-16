@@ -2,7 +2,7 @@
 
 **最終更新**: 2025年11月29日  
 **APIバージョン**: v1  
-**ベースURL**: `https://sg-tracker-backend-69754657343.asia-northeast1.run.app/api/v1`
+**ベースURL**: `https://sg-tracker-backend-HASH.asia-northeast1.run.app/api/v1`
 
 ---
 
@@ -1054,21 +1054,6 @@ GET /admin/download-users-xlsx?import_id={import_id}
 ```
 
 **レスポンス**: Excel ファイル（.xlsx）
-
-### 11.3 ラウンド削除（Prune）
-
-```
-POST /admin/rounds/prune
-```
-
-**レスポンス** (200):
-```json
-{
-  "deleted_rounds": 45,
-  "preserved_users": ["admin@example.com"],
-  "message": "削除完了"
-}
-```
 
 ---
 

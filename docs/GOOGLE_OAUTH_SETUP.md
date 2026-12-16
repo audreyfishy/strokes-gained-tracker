@@ -7,9 +7,9 @@
 
 ## 前提条件
 
-1. **Google Cloud プロジェクト**: `sg-tracker-prod`
-2. **Firebase プロジェクト**: `sg-tracker-prod`
-3. **本番環境URL**: `https://sg-tracker-prod.web.app`
+1. **Google Cloud プロジェクト**: `your-project-id`
+2. **Firebase プロジェクト**: `your-project-id`
+3. **本番環境URL**: `https://your-project-id.web.app`
 4. **OAuth クライアントID**: Firebase Authentication で自動生成済み
 
 ---
@@ -22,16 +22,16 @@
 |------|------|
 | **アプリ名** | SG Tracker |
 | **アプリのロゴ** | `/public/favicon.svg` (準備済み) |
-| **アプリケーションのホームページ** | `https://sg-tracker-prod.web.app/` |
-| **プライバシーポリシーURL** | `https://sg-tracker-prod.web.app/privacy-policy.html` |
-| **利用規約URL** | `https://sg-tracker-prod.web.app/terms-of-service.html` |
+| **アプリケーションのホームページ** | `https://your-project-id.web.app/` |
+| **プライバシーポリシーURL** | `https://your-project-id.web.app/privacy-policy.html` |
+| **利用規約URL** | `https://your-project-id.web.app/terms-of-service.html` |
 
 ### 2. サポート連絡先
 
 | 項目 | 内容 |
 |------|------|
-| **サポートメール** | strokes.gained.tracker@gmail.com |
-| **開発者の連絡先メール** | strokes.gained.tracker@gmail.com |
+| **サポートメール** | support@example.com |
+| **開発者の連絡先メール** | support@example.com |
 
 ### 3. OAuth スコープ (要求する権限)
 
@@ -49,15 +49,15 @@ SG Trackerは以下のスコープのみを使用します:
 
 以下のドメインを承認済みドメインとして登録:
 
-- `sg-tracker-prod.web.app`
-- `sg-tracker-prod.firebaseapp.com`
+- `your-project-id.web.app`
+- `your-project-id.firebaseapp.com`
 
 ### 5. リダイレクトURI
 
 Firebase Authenticationが自動生成したリダイレクトURIを使用:
 
-- `https://sg-tracker-prod.web.app/__/auth/handler`
-- `https://sg-tracker-prod.firebaseapp.com/__/auth/handler`
+- `https://your-project-id.web.app/__/auth/handler`
+- `https://your-project-id.firebaseapp.com/__/auth/handler`
 
 ---
 
@@ -66,7 +66,7 @@ Firebase Authenticationが自動生成したリダイレクトURIを使用:
 ### ステップ 1: Google Cloud Console にアクセス
 
 1. [Google Cloud Console](https://console.cloud.google.com/) にアクセス
-2. プロジェクト `sg-tracker-prod` を選択
+2. プロジェクト `your-project-id` を選択
 
 ### ステップ 2: OAuth 同意画面の設定
 
@@ -79,39 +79,39 @@ Firebase Authenticationが自動生成したリダイレクトURIを使用:
 
 ```
 アプリ名: SG Tracker
-ユーザーサポートのメールアドレス: strokes.gained.tracker@gmail.com
+ユーザーサポートのメールアドレス: support@example.com
 アプリのロゴ: (120x120px の PNG/JPG をアップロード)
 ```
 
 #### アプリケーションのホームページ
 
 ```
-https://sg-tracker-prod.web.app/
+https://your-project-id.web.app/
 ```
 
 #### アプリのプライバシーポリシーのリンク
 
 ```
-https://sg-tracker-prod.web.app/privacy-policy.html
+https://your-project-id.web.app/privacy-policy.html
 ```
 
 #### アプリの利用規約のリンク
 
 ```
-https://sg-tracker-prod.web.app/terms-of-service.html
+https://your-project-id.web.app/terms-of-service.html
 ```
 
 #### 承認済みドメイン
 
 ```
-sg-tracker-prod.web.app
-sg-tracker-prod.firebaseapp.com
+your-project-id.web.app
+your-project-id.firebaseapp.com
 ```
 
 #### デベロッパーの連絡先情報
 
 ```
-strokes.gained.tracker@gmail.com
+support@example.com
 ```
 
 ### ステップ 4: スコープの確認
@@ -175,7 +175,7 @@ strokes.gained.tracker@gmail.com
 本番公開後、新規ユーザーでログインテスト:
 
 1. ブラウザのシークレットモードを開く
-2. `https://sg-tracker-prod.web.app/login` にアクセス
+2. `https://your-project-id.web.app/login` にアクセス
 3. 「Googleでログイン」をクリック
 4. 同意画面が正しく表示されることを確認
 
@@ -263,7 +263,7 @@ strokes.gained.tracker@gmail.com
    - 購入する場合: ドメインレジストラを教えてください
    - 購入しない場合: `.web.app` ドメインで継続します
 
-3. **サポート体制**: `strokes.gained.tracker@gmail.com` で問い合わせ対応できますか?
+3. **サポート体制**: `support@example.com` で問い合わせ対応できますか?
    - はい/いいえ
    - 別のメールアドレスを使用する場合は教えてください
 

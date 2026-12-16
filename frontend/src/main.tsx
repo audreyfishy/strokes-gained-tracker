@@ -6,6 +6,9 @@ import './styles/common.css'
 import 'bootstrap-icons/font/bootstrap-icons.css'
 
 import { HelmetProvider } from 'react-helmet-async';
+import { initAnalytics } from './utils/analytics';
+
+initAnalytics();
 
 const container = document.getElementById('root')!
 const root = createRoot(container)

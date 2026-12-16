@@ -1,6 +1,6 @@
 """
 Strokes Gained 計算サービス
-Mark Brodie の "Every Shot Counts" の手法に基づく
+Mark Broadie の "Every Shot Counts" の手法に基づく
 """
 import json
 import os
