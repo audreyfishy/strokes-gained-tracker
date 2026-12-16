@@ -56,6 +56,9 @@ const COLD_START_THRESHOLD_MS = 2500;
 const shouldBypassAuth = import.meta.env.VITE_E2E_BYPASS_AUTH === '1';
 const firestoreEnv = import.meta.env.VITE_FIRESTORE_ENV;
 
+/** User the app acts as when VITE_E2E_BYPASS_AUTH=1. AuthContext must use the same id, or owner-only UI is hidden. */
+export const DEV_USER_ID = import.meta.env.VITE_DEV_USER_UID || 'playwright-user';
+
 // Request interceptor to add auth token and measure time
 apiClient.interceptors.request.use(
   async (config) => {
@@ -70,7 +73,7 @@ apiClient.interceptors.request.use(
 
     // E2Eテスト時（dev環境のみ）X-Dev-Userヘッダーで認証をバイパス
     if (shouldBypassAuth && firestoreEnv === 'dev') {
-      config.headers['X-Dev-User'] = import.meta.env.VITE_DEV_USER_UID || 'playwright-user';
+      config.headers['X-Dev-User'] = DEV_USER_ID;
       return config;
     }
 
