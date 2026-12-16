@@ -30,7 +30,7 @@ a practice journal.
 
 | Area | Tech |
 |---|---|
-| Frontend | React 18, TypeScript, Vite, Tailwind CSS, Chart.js |
+| Frontend | React 19, TypeScript, Vite, Tailwind CSS, Chart.js |
 | Backend | FastAPI (Python 3.11+) |
 | Database | Cloud Firestore |
 | Auth | Firebase Authentication |
