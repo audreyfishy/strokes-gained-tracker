@@ -14,7 +14,7 @@ import {
   signOut
 } from 'firebase/auth';
 import { auth, googleProvider } from '../lib/firebase';
-import apiClient from '../lib/apiClient';
+import apiClient, { DEV_USER_ID } from '../lib/apiClient';
 import { analytics } from '../utils/analytics';
 
 interface User {
@@ -56,7 +56,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (shouldBypassAuth) {
       setFirebaseUser(null);
       setUser({
-        id: 'playwright-user',
+        id: DEV_USER_ID,
         email: 'playwright@example.com',
         display_name: 'Playwright User',
         photo_url: null,
