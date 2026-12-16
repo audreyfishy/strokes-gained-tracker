@@ -247,7 +247,6 @@ def get_collection_name(base_name: str) -> str:
 |---------|-----|------|
 | POST | `/admin/import-excel` | Excelインポート |
 | GET | `/admin/download-users-xlsx` | ユーザー一覧ダウンロード |
-| POST | `/admin/rounds/prune` | ラウンド削除（Prune） |
 
 ---
 
@@ -641,8 +640,8 @@ app.add_middleware(
         "http://localhost:5173",
         "http://localhost:5174",
         "http://localhost:3000",
-        "https://sg-tracker-prod.web.app",
-        "https://sg-tracker-prod.firebaseapp.com"
+        "https://your-project-id.web.app",
+        "https://your-project-id.firebaseapp.com"
     ],
     allow_credentials=True,
     allow_methods=["*"],

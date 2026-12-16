@@ -249,7 +249,7 @@ export default function Home() {
             </p>
           </div>
           <Link
-            to="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin"
+            to="/admin"
             className="primary-btn home-admin-callout__btn"
           >
             管理者トップへ

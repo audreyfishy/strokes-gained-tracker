@@ -82,12 +82,12 @@
 **変更前:** `<head>` タグ内で即時読み込み
 ```html
 <head>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BLM9FFDN37"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
-    gtag('config', 'G-BLM9FFDN37');
+    gtag('config', 'G-XXXXXXXXXX');
   </script>
 </head>
 ```
@@ -101,13 +101,13 @@
       setTimeout(function() {
         var script = document.createElement('script');
         script.async = true;
-        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BLM9FFDN37';
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX';
         document.head.appendChild(script);
         
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-        gtag('config', 'G-BLM9FFDN37');
+        gtag('config', 'G-XXXXXXXXXX');
       }, 2000);
     });
   </script>
@@ -182,7 +182,7 @@ Firebase Hosting の料金:
 
 ```bash
 # Firebase Console にアクセス
-https://console.firebase.google.com/project/sg-tracker-prod/hosting
+https://console.firebase.google.com/project/your-project-id/hosting
 ```
 
 **確認項目:**
@@ -194,7 +194,7 @@ https://console.firebase.google.com/project/sg-tracker-prod/hosting
 
 ```bash
 # GCP Console にアクセス
-https://console.cloud.google.com/monitoring?project=sg-tracker-prod
+https://console.cloud.google.com/monitoring?project=your-project-id
 ```
 
 **メトリクス:**
@@ -206,7 +206,7 @@ https://console.cloud.google.com/monitoring?project=sg-tracker-prod
 ```bash
 # Firebase プロジェクトを設定
 cd /path/to/frontend
-firebase use sg-tracker-prod
+firebase use your-project-id
 
 # Hosting の使用状況を確認
 firebase hosting:channel:list
@@ -218,9 +218,9 @@ firebase hosting:channel:list
 
 ```bash
 # キャッシュヘッダーが正しく設定されているか確認
-curl -I https://sg-tracker-prod.web.app/
-curl -I https://sg-tracker-prod.web.app/jga_ratings.json
-curl -I https://sg-tracker-prod.web.app/assets/index-*.js
+curl -I https://your-project-id.web.app/
+curl -I https://your-project-id.web.app/jga_ratings.json
+curl -I https://your-project-id.web.app/assets/index-*.js
 ```
 
 **期待されるヘッダー:**
@@ -232,7 +232,7 @@ curl -I https://sg-tracker-prod.web.app/assets/index-*.js
 
 1. **変更内容の確認**
    ```bash
-   cd /Users/user/Applications/SG\ Tracker/SG-Tracker-New
+   cd strokes-gained-tracker
    git status
    ```
 
@@ -268,10 +268,10 @@ curl -I https://sg-tracker-prod.web.app/assets/index-*.js
 7. **デプロイ後の確認**
    ```bash
    # レスポンスヘッダーの確認
-   curl -I https://sg-tracker-prod.web.app/
+   curl -I https://your-project-id.web.app/
    
    # ブラウザで実際にアクセスして動作確認
-   open https://sg-tracker-prod.web.app/
+   open https://your-project-id.web.app/
    ```
 
 ## 今後の推奨事項
@@ -315,7 +315,7 @@ du -sh *.png
 # Chrome: Cmd+Shift+Delete
 
 # curl で確認（キャッシュなし）
-curl -I https://sg-tracker-prod.web.app/ | grep -i cache-control
+curl -I https://your-project-id.web.app/ | grep -i cache-control
 ```
 
 ### デプロイ後もキャッシュヘッダーが変わらない場合

@@ -1,11 +1,8 @@
-import sys
 from datetime import datetime, timedelta
 from decimal import Decimal
 from typing import List, Optional
 
 import pytest
-
-sys.path.insert(0, '/Users/user/Applications/SG Tracker/SG-Tracker-New/backend')
 
 from app.models.rounds import Round  # noqa: E402
 from app.models.stats import UserStatsSummary, UserStatsSummaryRound  # noqa: E402

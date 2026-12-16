@@ -28,7 +28,7 @@ export default function AdminUsers() {
   const fetchUsers = async () => {
     setLoading(true);
     try {
-      const response = await apiClient.get('/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users');
+      const response = await apiClient.get('/admin/users');
       setUsers(response.data.users);
     } catch (error: any) {
       console.error('ユーザー取得エラー:', error);
@@ -57,7 +57,7 @@ export default function AdminUsers() {
     <div className="admin-users-container">
       <div className="admin-users-header">
         <h1>ユーザー管理</h1>
-        <Link to="/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/import" className="btn-secondary">
+        <Link to="/admin/import" className="btn-secondary">
           インポートページへ
         </Link>
       </div>
@@ -79,7 +79,7 @@ export default function AdminUsers() {
           {filteredUsers.map((user) => (
             <Link
               key={user.id}
-              to={`/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users/${user.id}`}
+              to={`/admin/users/${user.id}`}
               className="user-card"
             >
               <div className="user-card-header">

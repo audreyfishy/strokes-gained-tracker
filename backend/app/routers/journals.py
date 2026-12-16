@@ -287,23 +287,3 @@ async def get_practice_stats(
         end_date=end_date,
     )
     return stats
-
-
-# 公開日誌
-@router.get("/public/timeline", response_model=List[JournalEntry])
-async def get_public_timeline(
-    limit: int = Query(20, ge=1, le=50),
-    offset: int = Query(0, ge=0),
-    db: FirestoreClient = Depends(get_firestore_client),
-) -> List[JournalEntry]:
-    """公開日誌のタイムラインを取得"""
-    journal_repo = JournalEntryRepository(db)
-    journals = await journal_repo.list_public_entries(
-        limit=limit,
-        offset=offset,
-    )
-    
-    # 公開タイムラインでも朝の機微情報は隠す
-    filtered_journals = [filter_journal_fields(j) for j in journals]
-    
-    return filtered_journals

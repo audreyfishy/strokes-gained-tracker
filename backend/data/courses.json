@@ -1,17 +1,17 @@
 [
   {
     "id": "course_706",
-    "name": "GDO茅ヶ崎ゴルフリンクス（旧茅ヶ崎ゴルフ倶楽部）",
+    "name": "サンプルゴルフリンクス",
     "short_name": "",
-    "gora_course_id": "1407",
+    "gora_course_id": "",
     "prefecture": "神奈川県",
     "prefecture_code": "JP-14",
     "country_code": "JPN",
-    "postal_code": "253-0037",
-    "address": "茅ヶ崎市菱沼海岸9-38",
+    "postal_code": "",
+    "address": "",
     "address_note": "",
     "phone_number": "",
-    "memo": "Imported via course sync (ref=1407)",
+    "memo": "",
     "loops": [
       {
         "id": "loop_706_1564",
@@ -125,17 +125,17 @@
   },
   {
     "id": "course_1262",
-    "name": "TOSHIN Lake Wood Golf Club（閉鎖）",
+    "name": "サンプルカントリークラブ",
     "short_name": "",
-    "gora_course_id": "240006",
+    "gora_course_id": "",
     "prefecture": "三重県",
     "prefecture_code": "JP-24",
     "country_code": "JPN",
-    "postal_code": "515-2601",
-    "address": "※",
+    "postal_code": "",
+    "address": "",
     "address_note": "",
     "phone_number": "",
-    "memo": "Imported via course sync (ref=240006)",
+    "memo": "",
     "loops": [
       {
         "id": "loop_1262_2822",
@@ -425,7 +425,7 @@
   },
   {
     "id": "course_1972",
-    "name": "Tmp Course",
+    "name": "サンプルゴルフ倶楽部",
     "short_name": "",
     "gora_course_id": "",
     "prefecture": "",

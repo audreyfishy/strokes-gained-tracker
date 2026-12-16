@@ -12,6 +12,10 @@ interface ImportMetaEnv {
   readonly VITE_ADMIN_EMAIL?: string
   /** Group whose members see the practice journal feature (optional) */
   readonly VITE_JOURNAL_GROUP_NAME?: string
+  /** Public URL of this deployment, used for canonical / OGP links (optional) */
+  readonly VITE_SITE_URL?: string
+  /** GA4 measurement ID. Analytics is off when empty (optional) */
+  readonly VITE_GA_MEASUREMENT_ID?: string
 }
 
 interface ImportMeta {

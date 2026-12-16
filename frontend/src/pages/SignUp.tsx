@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
+import { AUTH_EMAIL_SENDER } from '../lib/site';
 
 export default function SignUp() {
   const { user, signInWithGoogle, signUpWithEmail, loading } = useAuth();
@@ -106,7 +107,7 @@ export default function SignUp() {
             marginTop: '0.5rem'
           }}>
             <p style={{ marginBottom: '0.25rem' }}>
-              📧 送信元: <strong>noreply@sg-tracker-prod.firebaseapp.com</strong>
+              📧 送信元: <strong>{AUTH_EMAIL_SENDER}</strong>
             </p>
             <p style={{ margin: 0 }}>
               ⚠️ メールが届かない場合は<strong>迷惑メールフォルダ</strong>もご確認ください

@@ -240,15 +240,15 @@ export function Header() {
             {user?.is_admin && (
               <div className={styles.menuSection}>
                 <h3 className={`${styles.menuSectionTitle} ${styles.adminSectionTitle}`}>管理者</h3>
-                <button onClick={() => handleNavigation('/0879b553-2792-44e7-866f-b8ed1f0eab06/admin')} className={`${styles.menuItem} ${styles.adminMenuItem}`}>
+                <button onClick={() => handleNavigation('/admin')} className={`${styles.menuItem} ${styles.adminMenuItem}`}>
                   <i className="bi bi-gear-wide-connected"></i>
                   <span>管理画面</span>
                 </button>
-                <button onClick={() => handleNavigation('/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/import')} className={`${styles.menuItem} ${styles.adminMenuItem}`}>
+                <button onClick={() => handleNavigation('/admin/import')} className={`${styles.menuItem} ${styles.adminMenuItem}`}>
                   <i className="bi bi-file-earmark-arrow-up"></i>
                   <span>Excelインポート</span>
                 </button>
-                <button onClick={() => handleNavigation('/0879b553-2792-44e7-866f-b8ed1f0eab06/admin/users')} className={`${styles.menuItem} ${styles.adminMenuItem}`}>
+                <button onClick={() => handleNavigation('/admin/users')} className={`${styles.menuItem} ${styles.adminMenuItem}`}>
                   <i className="bi bi-person-lines-fill"></i>
                   <span>ユーザー管理</span>
                 </button>

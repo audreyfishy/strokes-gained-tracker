@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { useAuth } from '../contexts/AuthContext';
 import apiClient from '../lib/apiClient';
 import './Landing.css';
+import { SITE_URL } from '../lib/site';
 
 export function Landing() {
   const { user, loading } = useAuth();
@@ -61,9 +62,9 @@ export function Landing() {
     "name": "SG Tracker",
     "alternateName": ["Strokes Gained Tracker", "SGトラッカー", "ストロークスゲインドトラッカー"],
     "description": "SG Tracker（SGトラッカー／ストロークスゲインドトラッカー）は競技ゴルファーのためのStrokes Gained分析ウェブアプリ。PGAツアーでも使われるデータ分析手法で、ゴルフの弱点を数値化し効率的なスコアアップを実現。",
-    "url": "https://sg-tracker-prod.web.app/",
-    "logo": "https://sg-tracker-prod.web.app/SGTan.png",
-    "image": "https://sg-tracker-prod.web.app/SGTan.png",
+    "url": `${SITE_URL}/`,
+    "logo": `${SITE_URL}/SGTan.png`,
+    "image": `${SITE_URL}/SGTan.png`,
     "applicationCategory": "SportsApplication",
     "operatingSystem": "Web",
     "offers": {
@@ -85,7 +86,7 @@ export function Landing() {
       "name": "SG Tracker",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://sg-tracker-prod.web.app/SGTan.png",
+        "url": `${SITE_URL}/SGTan.png`,
         "width": 512,
         "height": 512
       }
@@ -96,10 +97,10 @@ export function Landing() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "SG Tracker",
-    "url": "https://sg-tracker-prod.web.app/",
-    "logo": "https://sg-tracker-prod.web.app/SGTan.png",
+    "url": `${SITE_URL}/`,
+    "logo": `${SITE_URL}/SGTan.png`,
     "sameAs": [
-      "https://sg-tracker-prod.web.app/"
+      `${SITE_URL}/`
     ],
     "contactPoint": {
       "@type": "ContactPoint",
@@ -115,21 +116,21 @@ export function Landing() {
         <meta name="description" content="SG Tracker（SGトラッカー／ストロークスゲインドトラッカー）は競技ゴルファーのためのStrokes Gained分析ウェブアプリ。PGAツアーでも使われるデータ分析手法で、ゴルフの弱点を数値化し効率的なスコアアップを実現。散布図・距離別SG分析・トレンド分析など多彩な機能で上達をサポート。" />
         <meta name="keywords" content="SG Tracker, SGトラッカー, Strokes Gained, ストロークスゲインド, ストロークスゲインドトラッカー, SG Tracker golf, ゴルフ, 競技ゴルフ, SG分析, スコア分析, ゴルフ上達, ゴルフアプリ, 散布図, 距離別SG" />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://sg-tracker-prod.web.app/" />
+        <link rel="canonical" href={`${SITE_URL}/`} />
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://sg-tracker-prod.web.app/" />
+        <meta property="og:url" content={`${SITE_URL}/`} />
         <meta property="og:title" content="SG Tracker | 競技ゴルファーのためのSG分析ウェブアプリ" />
         <meta property="og:description" content="SG Tracker（SGトラッカー／ストロークスゲインドトラッカー）は競技ゴルファーのためのStrokes Gained分析ウェブアプリ。ゴルフの弱点を数値化し効率的なスコアアップを実現。" />
-        <meta property="og:image" content="https://sg-tracker-prod.web.app/SGTan.png" />
+        <meta property="og:image" content={`${SITE_URL}/SGTan.png`} />
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:url" content="https://sg-tracker-prod.web.app/" />
+        <meta name="twitter:url" content={`${SITE_URL}/`} />
         <meta name="twitter:title" content="SG Tracker | 競技ゴルファーのためのSG分析ウェブアプリ" />
         <meta name="twitter:description" content="SG Tracker（SGトラッカー／ストロークスゲインドトラッカー）は競技ゴルファーのためのStrokes Gained分析ウェブアプリ。ゴルフの弱点を数値化し効率的なスコアアップを実現。" />
-        <meta name="twitter:image" content="https://sg-tracker-prod.web.app/SGTan.png" />
+        <meta name="twitter:image" content={`${SITE_URL}/SGTan.png`} />
       </Helmet>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} />

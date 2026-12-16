@@ -19,28 +19,28 @@
 
 ```bash
 # venvをアクティベート
-cd /Users/user/Applications/SG\ Tracker/SG-Tracker-New/backend
+cd backend
 source venv/bin/activate
 
 # テスト実行（デフォルト設定）
-python tests/test_create_round_selenium.py
+python tests/e2e/test_create_round_selenium.py
 ```
 
 ### オプション付き実行
 
 ```bash
 # ヘッドレスモードで実行（ブラウザを表示しない）
-python tests/test_create_round_selenium.py --headless
+python tests/e2e/test_create_round_selenium.py --headless
 
 # 特定のコースを検索
-python tests/test_create_round_selenium.py --course "東ノ宮"
+python tests/e2e/test_create_round_selenium.py --course "東ノ宮"
 
 # プレー日を指定（今日から+/-N日）
-python tests/test_create_round_selenium.py --date-offset -7  # 7日前
-python tests/test_create_round_selenium.py --date-offset 3   # 3日後
+python tests/e2e/test_create_round_selenium.py --date-offset -7  # 7日前
+python tests/e2e/test_create_round_selenium.py --date-offset 3   # 3日後
 
 # 複数オプション組み合わせ
-python tests/test_create_round_selenium.py --course "鳴沢" --date-offset -1 --headless
+python tests/e2e/test_create_round_selenium.py --course "鳴沢" --date-offset -1 --headless
 ```
 
 ### 環境変数での設定
@@ -50,7 +50,7 @@ python tests/test_create_round_selenium.py --course "鳴沢" --date-offset -1 --
 BASE_URL=http://localhost:5173 \
 TEST_EMAIL=test@sgtracker.com \
 TEST_PASSWORD=test123456 \
-python tests/test_create_round_selenium.py
+python tests/e2e/test_create_round_selenium.py
 ```
 
 ## テストフロー
@@ -168,7 +168,7 @@ GitHub Actionsなどで使用する場合：
   run: |
     cd SG-Tracker-New/backend
     source venv/bin/activate
-    python tests/test_create_round_selenium.py --headless
+    python tests/e2e/test_create_round_selenium.py --headless
 ```
 
 ## テストアカウント

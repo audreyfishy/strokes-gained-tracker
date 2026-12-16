@@ -4,7 +4,7 @@
 
 set -e
 
-PROJECT_ID="sg-tracker-prod"
+PROJECT_ID="your-project-id"
 REGION="asia-northeast1"
 FUNCTION_NAME="budget-enforcer"
 TOPIC="projects/${PROJECT_ID}/topics/budget-alerts"

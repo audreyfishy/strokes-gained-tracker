@@ -1,6 +1,3 @@
-import sys
-sys.path.insert(0, '/Users/user/Applications/SG Tracker/SG-Tracker-New/backend')
-
 from fastapi.testclient import TestClient
 from app.main import app
 

@@ -19,11 +19,10 @@ from fastapi import FastAPI, Request, Depends
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 import logging
-import firebase_admin
-from firebase_admin import credentials
 
 from app.config import get_settings
 from app.core.exceptions import AppException
+from app.dependencies import initialize_firebase
 from app.routers import (
     auth,
     users,
@@ -139,18 +138,8 @@ async def startup_event():
     logger.info(f"Debug mode: {settings.debug}")
     logger.info(f"CORS origins: {settings.cors_origins}")
 
-    # Firebase Admin SDK初期化
-    if not firebase_admin._apps:
-        if settings.firebase_credentials_path:
-            cred = credentials.Certificate(settings.firebase_credentials_path)
-            firebase_admin.initialize_app(cred, {
-                'projectId': settings.firebase_project_id,
-            })
-        else:
-            firebase_admin.initialize_app(options={
-                'projectId': settings.firebase_project_id,
-            })
-        logger.info("Firebase Admin SDK initialized")
+    initialize_firebase()
+    logger.info("Firebase Admin SDK initialized")
 
 
 @app.on_event("shutdown")

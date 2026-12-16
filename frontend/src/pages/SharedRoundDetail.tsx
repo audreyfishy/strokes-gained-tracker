@@ -10,6 +10,7 @@ import apiClient from '../lib/apiClient';
 import { normalizeLie } from '../utils/golfUtils';
 import './RoundDetail.css';
 import useMediaQuery from '../hooks/useMediaQuery';
+import { SITE_URL } from '../lib/site';
 
 
 interface Shot {
@@ -690,11 +691,11 @@ const SharedRoundDetail: React.FC = () => {
           <title>{`${round.user_name || 'Player'}のラウンド: ${round.round_name} | SG Tracker`}</title>
           <meta name="description" content={`Strokes Gained Trackerで${round.user_name || 'プレイヤー'}のラウンド「${round.round_name}」（${new Date(round.played_at).toLocaleDateString()}）の分析データを確認できます。`} />
           <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={`https://sg-tracker-prod.web.app/public/rounds/share/${token}`} />
+          <link rel="canonical" href={`${SITE_URL}/public/rounds/share/${token}`} />
 
           <meta property="og:title" content={`${round.user_name || 'Player'}のラウンド分析 | SG Tracker`} />
           <meta property="og:description" content={`コース: ${round.round_name} | スコア: ${round.total_strokes} (${getToParSymbol(round.to_par)}${Math.abs(round.to_par)})`} />
-          <meta property="og:url" content={`https://sg-tracker-prod.web.app/public/rounds/share/${token}`} />
+          <meta property="og:url" content={`${SITE_URL}/public/rounds/share/${token}`} />
           <meta property="og:type" content="article" />
 
           <meta name="twitter:card" content="summary" />

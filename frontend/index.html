@@ -110,24 +110,6 @@
 <body>
   <div id="root"></div>
   <script type="module" src="/src/main.tsx"></script>
-
-  <!-- Google Analytics - Deferred Loading -->
-  <script>
-    // Load Google Analytics after page is interactive
-    window.addEventListener('load', function () {
-      setTimeout(function () {
-        var script = document.createElement('script');
-        script.async = true;
-        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BLM9FFDN37';
-        document.head.appendChild(script);
-
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-BLM9FFDN37');
-      }, 2000); // Wait 2 seconds after page load
-    });
-  </script>
 </body>
 
 </html>

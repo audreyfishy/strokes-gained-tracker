@@ -7,7 +7,7 @@ Gmailなどのメールサービスでスパム扱いされることがありま
 
 ## 原因
 
-デフォルトの送信元アドレス `noreply@sg-tracker-prod.firebaseapp.com` は：
+デフォルトの送信元アドレス `noreply@your-project-id.firebaseapp.com` は：
 - カスタムドメインではないため信頼性が低い
 - SPF/DKIM 認証がユーザーのドメインと一致しない
 
@@ -17,7 +17,7 @@ Gmailなどのメールサービスでスパム扱いされることがありま
 
 #### ステップ 1: Firebase Console でカスタムドメインを設定
 1. [Firebase Console](https://console.firebase.google.com) にアクセス
-2. **sg-tracker-prod** プロジェクトを選択
+2. **your-project-id** プロジェクトを選択
 3. **Authentication** > **Templates** を選択
 4. **SMTP設定をカスタマイズ** をクリック
 
@@ -54,7 +54,7 @@ SendGrid が生成したCNAMEレコードを追加
 ### 方法 3: ユーザーへの案内（現在実装済み）
 
 アプリ内で以下を表示:
-- 送信元メールアドレス: `noreply@sg-tracker-prod.firebaseapp.com`
+- 送信元メールアドレス: `noreply@your-project-id.firebaseapp.com`
 - 迷惑メールフォルダの確認を促すメッセージ
 
 ## 現在の実装状態

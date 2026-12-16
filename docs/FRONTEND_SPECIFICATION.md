@@ -128,10 +128,10 @@ frontend/
 
 | パス | ページ | 説明 |
 |-----|--------|------|
-| `/0879b553-.../admin` | AdminHome | 管理者ホーム |
-| `/0879b553-.../admin/import` | AdminImport | Excelインポート |
-| `/0879b553-.../admin/users` | AdminUsers | ユーザー管理 |
-| `/0879b553-.../admin/users/:userId` | AdminUserDetail | ユーザー詳細 |
+| `/admin` | AdminHome | 管理者ホーム |
+| `/admin/import` | AdminImport | Excelインポート |
+| `/admin/users` | AdminUsers | ユーザー管理 |
+| `/admin/users/:userId` | AdminUserDetail | ユーザー詳細 |
 | `/courses` | Courses | コース管理（管理者のみ） |
 
 ---

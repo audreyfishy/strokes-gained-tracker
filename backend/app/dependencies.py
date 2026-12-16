@@ -7,6 +7,7 @@ from typing import Optional
 
 import firebase_admin
 from firebase_admin import credentials, firestore
+from google.auth.credentials import AnonymousCredentials
 from google.cloud.firestore_v1 import Client as FirestoreClient
 
 from app.config import get_settings
@@ -55,9 +56,15 @@ def get_firestore_client() -> FirestoreClient:
 
     initialize_firebase()
 
-    # エミュレータ設定
-    if settings.firestore_emulator_host:
-        os.environ["FIRESTORE_EMULATOR_HOST"] = settings.firestore_emulator_host
+    # エミュレータ使用時は認証情報なしで接続する（Firebase プロジェクトがなくても動く）
+    emulator_host = settings.firestore_emulator_host or os.environ.get("FIRESTORE_EMULATOR_HOST")
+    if emulator_host:
+        os.environ["FIRESTORE_EMULATOR_HOST"] = emulator_host
+        _firestore_client = FirestoreClient(
+            project=settings.gcp_project_id,
+            credentials=AnonymousCredentials(),
+        )
+        return _firestore_client
 
     # GOOGLE_CLOUD_PROJECT が未設定の場合は設定から補完
     if not os.environ.get("GOOGLE_CLOUD_PROJECT"):
