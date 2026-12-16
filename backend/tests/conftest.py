@@ -10,3 +10,16 @@ for key, value in {
     "FIRESTORE_ENV": "test",
 }.items():
     os.environ.setdefault(key, value)
+
+import pytest  # noqa: E402
+
+from app.dependencies import get_firestore_client  # noqa: E402
+from app.main import app  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def no_real_firestore():
+    """Never build a real Firestore client, even when the machine has Google credentials."""
+    app.dependency_overrides[get_firestore_client] = lambda: None
+    yield
+    app.dependency_overrides.pop(get_firestore_client, None)
